@@ -22,7 +22,7 @@
   .doc .row { height: 22px; background: #d8d3c8; border-radius: 6px; margin: 18px 0; }
   .stamp { position: absolute; font: 900 70px Inter; color: var(--accent); border: 8px solid var(--accent); padding: 14px 30px; border-radius: 16px; transform: rotate(-8deg); background: rgba(7,7,7,.85); white-space: nowrap; }
   .card { width: 920px; background: #141414; border: 2px solid #262626; border-radius: 28px; padding: 34px 40px; margin: 16px 0; text-align: left; position: relative; }
-  .card .nm { font: 800 46px Inter; letter-spacing: -1px; }
+  .card .nm { font: 800 46px Inter; letter-spacing: -1px; max-width: 540px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .card .mt { font: 500 32px Inter; color: #a3a3a3; margin-top: 10px; }
   .card .ex { font: 600 30px Inter; color: #d4d4d4; margin-top: 14px; }
   .card .amt { position: absolute; right: 40px; top: 30px; font: 900 64px Inter; color: var(--accent); }
@@ -104,7 +104,7 @@ const builders = {
   },
   cards(s) {
     const root = el(`<div class="scene"><div class="center">${s.cards.map(c => `
-      <div class="card"><div class="amt">${c.amount}</div><div class="nm">${c.name}</div><div class="mt">${c.meta}</div><div class="ex">${c.extra}</div></div>`).join('')}</div></div>`);
+      <div class="card"><div class="amt" style="${String(c.amount).length > 7 ? 'font-size:46px;top:38px' : ''}">${c.amount}</div><div class="nm">${c.name}</div><div class="mt">${c.meta}</div><div class="ex">${c.extra}</div></div>`).join('')}</div></div>`);
     const cards = [...root.querySelectorAll('.card')];
     return { root, update(lt, dur) {
       cards.forEach((c, i) => { const a = easeOut(p(lt, 0.15 + i * (dur * 0.22), .55)); c.style.opacity = a; c.style.transform = `translateX(${(1 - a) * (i % 2 ? -1 : 1) * 700}px)`; });
