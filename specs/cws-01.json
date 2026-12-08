@@ -23,7 +23,7 @@
       "count": {
         "from": 0,
         "to": 11000000,
-        "format": "int"
+        "format": "money"
       },
       "line": "users on one extension"
     },

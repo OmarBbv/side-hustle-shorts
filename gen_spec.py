@@ -87,7 +87,7 @@ def fresh_data(actor):
 
 
 SCHEMA = """A video spec is JSON: {"id","actor","actorUrl","ctaUrl","icon","accent","title","description","tags":[...],
-"hashtags":[5 strings without #],"scenes":[...]}. Scene types (pick 5 or 6 scenes, first is hook, last is cta):
+"hashtags":[5 strings without #],"scenes":[...]}. Scene types (pick 5 or 6 scenes, first is hook, last is cta). Big numbers: use format "money" (shows 11M, $6.9M, $22K) when the number has more than 6 digits:
 - hook: {"type":"hook","vo","kicker","count":{"from":0,"to":NUMBER,"prefix":"$" optional,"format":"int"|"money"},"line"}
 - vs: {"type":"vs","vo","kicker","left":{"label","price","note"},"right":{"label","price","note"}}  (left price is drawn struck-through: use it only for an expensive alternative vs a cheaper/free one)
 - cards: {"type":"cards","vo","cards":[3 x {"name","amount","meta","extra"}]}

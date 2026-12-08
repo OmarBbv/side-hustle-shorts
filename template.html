@@ -66,12 +66,14 @@ const easeBack = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 
 const p = (lt, delay, dur) => clamp((lt - delay) / dur);
 const fmt = (v, c) => {
   if (c.format === 'money') {
-    if (v >= 1e6) return (c.prefix || '') + (v / 1e6).toFixed(1) + 'M';
+    if (v >= 1e6) return (c.prefix || '') + (v / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
     if (v >= 1e3) return (c.prefix || '') + Math.round(v / 1e3) + 'K';
     return (c.prefix || '') + Math.round(v);
   }
   return (c.prefix || '') + Math.round(v).toLocaleString('en-US');
 };
+// shrink the big number so its final value fits the 1080px frame
+const fit = (big, c) => { const n = fmt(c.to, c).length; big.style.fontSize = Math.min(230, Math.floor(940 / (0.6 * n))) + 'px'; };
 const el = (html) => { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstChild; };
 const stage = document.getElementById('stage');
 
@@ -80,7 +82,7 @@ const builders = {
   hook(s) {
     const root = el(`<div class="scene"><div class="center">
       <div class="kicker">${s.kicker}</div><div class="big">$0</div><div class="line">${s.line}</div></div></div>`);
-    const [k, big, line] = root.querySelectorAll('.kicker,.big,.line');
+    const [k, big, line] = root.querySelectorAll('.kicker,.big,.line'); fit(big, s.count);
     return { root, update(lt) {
       const a = easeOut(p(lt, 0, .5)); k.style.opacity = a; k.style.transform = `translateY(${(1 - a) * 30}px)`;
       const c = easeOut(p(lt, .1, 1.6)); big.textContent = fmt(s.count.from + (s.count.to - s.count.from) * c, s.count);
@@ -111,7 +113,7 @@ const builders = {
   stat(s) {
     const root = el(`<div class="scene"><div class="center"><div class="big">0</div><div class="line">${s.line}</div>
       <div class="chips">${s.chips.map(c => `<div class="chip">${c}</div>`).join('')}</div></div></div>`);
-    const big = root.querySelector('.big'), line = root.querySelector('.line'), chips = [...root.querySelectorAll('.chip')];
+    const big = root.querySelector('.big'), line = root.querySelector('.line'), chips = [...root.querySelectorAll('.chip')]; fit(big, s.count);
     return { root, update(lt, dur) {
       const c = easeOut(p(lt, 0, 1.4)); big.textContent = fmt(s.count.from + (s.count.to - s.count.from) * c, s.count);
       const l = easeOut(p(lt, .4, .5)); line.style.opacity = l;
