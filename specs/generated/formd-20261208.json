@@ -1,0 +1,111 @@
+{
+  "id": "formd-20261208",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "One free search found 60 companies that just filed funding paperwork #shorts",
+  "description": "Side hustle idea: companies that just filed a funding round often have fresh budget for websites, apps, ads and hiring help. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, industry, location and the people listed.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from 8 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Want freelance clients who just got funded? One free search pulled sixty fresh funding filings from the last three days.",
+      "kicker": "Freelance lead idea",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "funding filings in one search"
+    },
+    {
+      "type": "vs",
+      "vo": "Funding data usually costs money. Crunchbase Pro is ninety nine dollars a month. SEC Form D filings are public and free.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Here are real filings from today. A health care company in Chicago, a tech company in Mountain View, and a biotech in New Jersey.",
+      "cards": [
+        {
+          "name": "KeyCare, Inc.",
+          "amount": "Just filed",
+          "meta": "Other Health Care · Chicago, IL",
+          "extra": "19 investors · CEO listed"
+        },
+        {
+          "name": "SkyCool Systems Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · Mountain View, CA",
+          "extra": "10 investors · CEO listed"
+        },
+        {
+          "name": "Linus Biotechnology Inc.",
+          "amount": "Just filed",
+          "meta": "Biotechnology · North Brunswick, NJ",
+          "extra": "13 investors · CEO listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then offer what a growing company needs. Websites, ads, or help with hiring. Pitch them directly.",
+      "title": "What you can sell",
+      "tags": [
+        "Websites",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each lead shows the industry, address, phone, and who runs it. Crunchbase charges ninety nine a month for data like this.",
+      "count": {
+        "from": 0,
+        "to": 99,
+        "prefix": "$",
+        "format": "int"
+      },
+      "line": "per month for Crunchbase Pro",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Investor count",
+        "Who runs it"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "leadgeneration",
+    "coldoutreach"
+  ]
+}
