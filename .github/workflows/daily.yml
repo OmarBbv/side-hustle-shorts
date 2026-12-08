@@ -89,6 +89,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_SERVICES: ${{ matrix.services }}
+          BUFFER_CHANNEL_MATCH: side hustles
           BUFFER_DELAY_MIN: ${{ matrix.delay }}
         run: |
           if [ -z "$BUFFER_API_KEY" ]; then echo "::warning::BUFFER_API_KEY not set, not posting"; exit 0; fi

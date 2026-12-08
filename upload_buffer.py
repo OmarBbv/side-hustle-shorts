@@ -1,6 +1,7 @@
 """Post a rendered Short to TikTok + YouTube Shorts through Buffer's API (free plan works).
 
-Env: BUFFER_API_KEY (scopes: posts write, assets:write/read), BUFFER_SERVICES (default "tiktok,youtube"),
+Env: BUFFER_CHANNEL_MATCH (part of the channel name, e.g. "side hustles"; needed once several accounts share a network),
+     BUFFER_API_KEY (scopes: posts write, assets:write/read), BUFFER_SERVICES (default "tiktok,youtube"),
      BUFFER_DELAY_MIN (minutes from now to publish, default 3)
 Usage: python upload_buffer.py specs/x.json out/x/video.mp4
        python upload_buffer.py --schema     (print metadata input types, for debugging)
@@ -117,7 +118,9 @@ def main(spec_path, video):
         ... on PostActionSuccess { post { id text } } ... on MutationError { message } } }"""
     ok = True
     for service in want:
-        ch = next((c for c in chans if c["service"].lower() == service), None)
+        match = os.environ.get("BUFFER_CHANNEL_MATCH", "").lower().replace(".", " ").replace("_", " ")
+        ch = next((c for c in chans if c["service"].lower() == service
+                   and (not match or match in c["name"].lower().replace(".", " ").replace("_", " "))), None)
         if not ch:
             print(f"skip {service}: no connected channel"); ok = False; continue
         text = caption(service, spec)
