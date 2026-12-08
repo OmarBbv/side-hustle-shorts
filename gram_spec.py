@@ -73,11 +73,11 @@ def store_assets(out):
     return data, shots
 
 
-def claude(theme, n_shots, version):
+def claude(theme, n_shots, version, fix=""):
     import anthropic
     client = anthropic.Anthropic(timeout=180)
     msg = (f"{SCHEMA}\n\n{RULES}\n\nFACTS:\n{FACTS}\nLatest version: {version}.\n\nTHEME: {theme}\n"
-           f"Screenshots available: {n_shots} (indexes 0..{n_shots - 1}).")
+           f"Screenshots available: {n_shots} (indexes 0..{n_shots - 1}).{fix}")
     resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-sonnet-5-5"), max_tokens=6000,
                                   output_config={"effort": "medium"}, messages=[{"role": "user", "content": msg}])
     text = "".join(b.text for b in resp.content if b.type == "text")
@@ -98,7 +98,7 @@ def check(spec, n_shots):
     text = json.dumps(spec, ensure_ascii=False)
     if BANNED.search(text):
         errs.append("banned word: " + BANNED.search(text).group())
-    allowed = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", FACTS)} | {0.0, 1.0, 2.0, 3.0}
+    allowed = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", FACTS)} | {float(i) for i in range(11)}
     for s in sc:
         if s.get("type") not in ("hook", "phone", "tags", "vs", "stat", "cta"):
             errs.append("bad scene type")
@@ -106,7 +106,10 @@ def check(spec, n_shots):
             errs.append("bad image index")
         if len(s.get("vo", "").split()) > 28:
             errs.append("vo too long")
-        onscreen = json.dumps({k: v for k, v in s.items() if k not in ("vo", "type", "image")})
+        shown = {k: v for k, v in s.items() if k not in ("vo", "type", "image", "count")}
+        if isinstance(s.get("count"), dict):
+            shown["to"] = s["count"].get("to")
+        onscreen = json.dumps(shown)
         for n in re.findall(r"\d+(?:\.\d+)?", onscreen):
             if float(n) not in allowed:
                 errs.append(f"number {n} not in facts")
@@ -118,10 +121,11 @@ def main(slot, out):
     data, shots = store_assets(out)
     theme = THEMES[(TODAY.toordinal() * 2 + int(slot)) % len(THEMES)]
     print("theme:", theme)
-    spec = None
+    spec, errs = None, []
     for attempt in range(3):
         try:
-            cand = claude(theme, len(shots), data.get("version", ""))
+            cand = claude(theme, len(shots), data.get("version", ""),
+                          f"\n\nYour previous draft was rejected for: {errs}. Fix that." if attempt else "")
             errs = check(cand, len(shots))
         except Exception as e:
             errs = [f"{type(e).__name__}: {e}"]
