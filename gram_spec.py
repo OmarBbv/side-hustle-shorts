@@ -136,6 +136,9 @@ def main(slot, out):
         "iconPath": os.path.join(out, "icon.png"), "images": shots,
         "ctaUrl": "Free on the App Store", "link": STORE, "tags": ["iphone", "browser", "adblock", "privacy"],
     })
+    base_tags = ["iphonetips", "iosapps"]
+    extra = [t.lstrip("#").lower().replace(" ", "") for t in spec.get("hashtags", []) if t.lstrip("#").lower() not in base_tags]
+    spec["hashtags"] = base_tags + (extra or ["adblocker", "privacy", "safari"])[:3]
     spec["description"] = spec.get("description", "").strip() + f"\n\n{STORE}"
     if "AI-generated" not in spec["description"]:
         spec["description"] += "\nVoiceover is AI-generated."
