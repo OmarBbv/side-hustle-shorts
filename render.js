@@ -8,13 +8,14 @@ const path = require('path');
   const [specPath, outDir] = process.argv.slice(2);
   const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
   const timing = JSON.parse(fs.readFileSync(path.join(outDir, 'timing.json'), 'utf8'));
-  const icon = 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'assets/icons', spec.icon)).toString('base64');
-  const FPS = 30, W = 1080, H = 1920;
+  const icon = 'data:image/png;base64,' + fs.readFileSync((spec.iconPath ? path.resolve(spec.iconPath) : path.join(__dirname, 'assets/icons', spec.icon))).toString('base64');
+  const images = (spec.images || []).map(f => 'data:image/' + (/\.png$/i.test(f) ? 'png' : 'jpeg') + ';base64,' + fs.readFileSync(path.resolve(f)).toString('base64'));
+const FPS = 30, W = 1080, H = 1920;
   const frames = Math.ceil(timing.duration * FPS);
 
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
-  await page.addInitScript(([s, t, i]) => { window.__SPEC = s; window.__TIMING = t; window.__ICON = i; }, [spec, timing, icon]);
+  await page.addInitScript(([s, t, i, im]) => { window.__SPEC = s; window.__TIMING = t; window.__ICON = i; window.__IMAGES = im; }, [spec, timing, icon, images]);
   await page.goto('file://' + path.join(__dirname, 'template.html'));
   await page.waitForFunction(() => window.__ready === true);
   await page.evaluate(() => document.fonts.ready);

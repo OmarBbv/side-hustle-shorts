@@ -1,0 +1,78 @@
+name: gram tiktok
+on:
+  schedule:
+    - cron: '37 9 * * *'   # 13:37 Baku; posts ~15:10 and ~19:10 Baku
+  workflow_dispatch:
+    inputs:
+      slots:
+        description: 'how many videos (default 2)'
+        required: false
+        default: '2'
+      publish:
+        description: '1 = post via Buffer'
+        required: false
+        default: '0'
+permissions:
+  contents: write
+concurrency: { group: gram-tiktok, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          N="${{ github.event.inputs.slots }}"; N=${N:-2}
+          PUB=0; if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.publish }}" = "1" ]; then PUB=1; fi
+          python3 -c "import json;print('matrix='+json.dumps({'include':[{'slot':i,'delay':30+240*i,'publish':'$PUB'} for i in range($N)]}))" >> "$GITHUB_OUTPUT"
+  make:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: System deps
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-jetbrains-mono
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+            ~/.cache/ms-playwright
+          key: shorts-v1-${{ hashFiles('requirements.txt') }}
+      - name: Python deps
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt anthropic requests
+      - name: Playwright
+        run: npm i --no-save playwright@1.50.1 && npx playwright install --with-deps chromium
+      - name: Script (App Store facts + Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python gram_spec.py ${{ matrix.slot }} out && cat out/spec.json
+      - name: Voiceover + music
+        run: python audio.py out/spec.json out/v
+      - name: Render video
+        run: node render.js out/spec.json out/v
+      - name: Preview (git blob)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          python3 -c "import base64,json,sys;print(json.dumps({'content':base64.b64encode(open(sys.argv[1],'rb').read()).decode(),'encoding':'base64'}))" out/v/video.mp4 > /tmp/blob.json
+          sha=$(gh api repos/${{ github.repository }}/git/blobs --input /tmp/blob.json --jq .sha)
+          echo "::notice title=preview-gram-${{ matrix.slot }}::$sha"
+      - name: Publish via Buffer (TikTok)
+        if: matrix.publish == '1'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_SERVICES: tiktok
+          BUFFER_CHANNEL_MATCH: ${{ vars.GRAM_TIKTOK_MATCH || 'gram' }}
+          BUFFER_DELAY_MIN: ${{ matrix.delay }}
+        run: python upload_buffer.py out/spec.json out/v/video.mp4

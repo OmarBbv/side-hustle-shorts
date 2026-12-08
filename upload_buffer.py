@@ -97,6 +97,8 @@ def caption(service, spec):
     if spec.get("caption_" + service):
         return spec["caption_" + service]
     tags = " ".join("#" + t.lstrip("#") for t in spec.get("hashtags", []))
+    if service == "tiktok" and spec.get("link"):
+        return f"{spec['title'].strip()}\n\n{spec['description'].strip()}\n\n{tags}".strip()
     if service == "tiktok":
         hook = spec["title"].replace("#shorts", "").strip()
         link = "https://" + spec["actorUrl"] if spec.get("actorUrl") else ""
