@@ -73,13 +73,21 @@ def store_assets(out):
     return data, shots
 
 
-def claude(theme, n_shots, version, fix=""):
-    import anthropic
+def claude(theme, shots, version, fix=""):
+    import anthropic, base64
+    n_shots = len(shots)
     client = anthropic.Anthropic(timeout=180)
     msg = (f"{SCHEMA}\n\n{RULES}\n\nFACTS:\n{FACTS}\nLatest version: {version}.\n\nTHEME: {theme}\n"
-           f"Screenshots available: {n_shots} (indexes 0..{n_shots - 1}).{fix}")
+           f"Screenshots available: {n_shots} (indexes 0..{n_shots - 1}), attached below in index order. "
+           f"A phone scene's kicker/claim MUST describe what its screenshot actually shows; never pick a "
+           f"screenshot about downloading or saving media.{fix}")
+    content = [{"type": "text", "text": msg}]
+    for i, pth in enumerate(shots):
+        content += [{"type": "text", "text": f"Screenshot {i}:"},
+                    {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                                 "data": base64.b64encode(open(pth, "rb").read()).decode()}}]
     resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-sonnet-5-5"), max_tokens=6000,
-                                  output_config={"effort": "medium"}, messages=[{"role": "user", "content": msg}])
+                                  output_config={"effort": "medium"}, messages=[{"role": "user", "content": content}])
     text = "".join(b.text for b in resp.content if b.type == "text")
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
 
@@ -124,7 +132,7 @@ def main(slot, out):
     spec, errs = None, []
     for attempt in range(3):
         try:
-            cand = claude(theme, len(shots), data.get("version", ""),
+            cand = claude(theme, shots, data.get("version", ""),
                           f"\n\nYour previous draft was rejected for: {errs}. Fix that." if attempt else "")
             errs = check(cand, len(shots))
         except Exception as e:

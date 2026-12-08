@@ -157,7 +157,7 @@ const builders = {
   },
   cta(s) {
     const root = el(`<div class="scene"><div class="center"><img class="cta-icon" src="${ICON}">
-      <div class="cta-title">${s.title}</div><div class="cta-sub">${s.sub}</div><div class="url">${SPEC.ctaUrl || 'Link in description'}</div></div></div>`);
+      <div class="cta-title">${s.title}</div><div class="cta-sub">${s.sub}</div>${(SPEC.ctaUrl || 'Link in description') === s.sub ? '' : `<div class="url">${SPEC.ctaUrl || 'Link in description'}</div>`}</div></div>`);
     const [ic, t, sb, u] = root.querySelectorAll('.cta-icon,.cta-title,.cta-sub,.url');
     return { root, update(lt) {
       const a = easeBack(p(lt, 0, .6)); ic.style.transform = `scale(${0.3 + 0.7 * a}) rotate(${(1 - a) * -20}deg)`; ic.style.opacity = clamp(a * 2);
