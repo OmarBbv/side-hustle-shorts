@@ -5,7 +5,7 @@
   "ctaUrl": "Link in description",
   "icon": "chrome-web-store.png",
   "accent": "#EAB308",
-  "title": "Chrome extensions with millions of users list their email publicly #shorts",
+  "title": "61 Chrome extension developers with public emails, in 30 seconds #shorts",
   "description": "Side hustle idea: offer services to Chrome extension developers: bug fixes, UI, support, translations, marketing. Their contact details are public on the Chrome Web Store. My Apify actor finds extensions by keyword or category and returns users, rating and the developer's public email, website and address.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 2026 (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
   "tags": [
     "side hustle",
@@ -18,42 +18,42 @@
   "scenes": [
     {
       "type": "hook",
-      "vo": "This Chrome extension has eleven million users, and the developer's email is public. Here's the side hustle.",
+      "vo": "Sixty one Chrome extension developers, with their emails, in about thirty seconds. Here's the side hustle.",
       "kicker": "Side hustle idea",
       "count": {
         "from": 0,
-        "to": 11000000,
-        "format": "money"
+        "to": 61,
+        "format": "int"
       },
-      "line": "users on one extension"
+      "line": "extension developers with public emails"
     },
     {
       "type": "cards",
-      "vo": "My Apify actor pulls extensions with their users, rating, and the developer's public contact.",
+      "vo": "It pulls each extension's rating and the developer's public contact. Low ratings mean real problems to fix.",
       "cards": [
         {
           "name": "GoFullPage",
-          "amount": "11M",
-          "meta": "users · rating 4.91",
+          "amount": "4.91★",
+          "meta": "Chrome extension · rating",
           "extra": "support email listed"
         },
         {
           "name": "Loom",
-          "amount": "8M",
-          "meta": "users · rating 2.67",
+          "amount": "2.67★",
+          "meta": "Chrome extension · rating",
           "extra": "support email listed"
         },
         {
           "name": "ColorZilla",
-          "amount": "4M",
-          "meta": "users · rating 4.69",
+          "amount": "4.69★",
+          "meta": "Chrome extension · rating",
           "extra": "info email listed"
         }
       ]
     },
     {
       "type": "tags",
-      "vo": "A low rating with millions of users means real problems to fix. Offer what they need.",
+      "vo": "A low rating means users are unhappy and the developer needs help. Offer what they need.",
       "title": "Pitch them",
       "tags": [
         "Bug fixes",
@@ -63,20 +63,14 @@
       ]
     },
     {
-      "type": "stat",
-      "vo": "One run found sixty one developer leads in about thirty seconds.",
-      "count": {
-        "from": 0,
-        "to": 61,
-        "format": "int"
-      },
-      "line": "developer leads in one run",
-      "chips": [
-        "Users",
-        "Rating",
-        "Email",
-        "Website",
-        "Address"
+      "type": "tags",
+      "vo": "Offer small paid fixes: a bug, a better store page, or a translation. Start with one client.",
+      "title": "Small paid fixes",
+      "tags": [
+        "Bug fixes",
+        "Store listing",
+        "Translations",
+        "UI polish"
       ]
     },
     {

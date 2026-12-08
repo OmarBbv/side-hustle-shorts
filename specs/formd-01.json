@@ -19,15 +19,14 @@
   "scenes": [
     {
       "type": "hook",
-      "vo": "Startups that just raised money are the easiest clients you will ever pitch. Here's how to find them for free.",
+      "vo": "Startups that just raised money are the easiest clients you will ever pitch. One search found three hundred sixty four of them.",
       "kicker": "Side hustle idea",
       "count": {
         "from": 0,
-        "to": 10013375,
-        "prefix": "$",
-        "format": "money"
+        "to": 364,
+        "format": "int"
       },
-      "line": "raised by 3 startups in a day"
+      "line": "startups that just filed a funding round"
     },
     {
       "type": "vs",
@@ -46,23 +45,23 @@
     },
     {
       "type": "cards",
-      "vo": "My Apify actor turns those filings into a lead list. Company, amount raised, location, and the founders.",
+      "vo": "My Apify actor turns those filings into a lead list. Company, industry, location, and who runs it.",
       "cards": [
         {
           "name": "Atlas Fusion Inc.",
-          "amount": "$6.9M",
+          "amount": "Just raised",
           "meta": "Other Technology · Seattle, WA",
           "extra": "31 investors · CEO listed"
         },
         {
           "name": "RapidFire AI, Inc.",
-          "amount": "$2.8M",
+          "amount": "Just raised",
           "meta": "Other Technology · Mountain View, CA",
           "extra": "3 investors · 4 founders & directors"
         },
         {
           "name": "MBW Technologies, LLC",
-          "amount": "$285K",
+          "amount": "Just raised",
           "meta": "SAFE round · Barrington, IL",
           "extra": "9 investors · CEO, CTO, CFO listed"
         }
@@ -81,13 +80,14 @@
     },
     {
       "type": "stat",
-      "vo": "One run found three hundred sixty four new filings.",
+      "vo": "You get the amount raised, industry, address, and who runs the company. Crunchbase charges ninety nine a month for less.",
       "count": {
         "from": 0,
-        "to": 364,
+        "to": 99,
+        "prefix": "$",
         "format": "int"
       },
-      "line": "new filings in one run",
+      "line": "per month for Crunchbase Pro",
       "chips": [
         "Amount raised",
         "Industry",

@@ -110,7 +110,11 @@ Hard rules:
    date and the source, the price source lines from BASE, and BASE's disclosures ("No income guarantee..." and
    "Voiceover is AI-generated (text-to-speech).") word for word. No hashtags inside description.
 6. hashtags: exactly 5: "sidehustle", "makemoneyonline", then 3 niche tags that real people search for this topic.
-7. Do not mention personal names of private individuals from the data (founders, reviewers). Company/app names are fine.
+7. REALISTIC NUMBERS ONLY (owner's firm rule): use modest, believable figures a beginner can relate to:
+   prices, fees, per-gig rates, counts from one run. Never millions, never totals like "$10M raised", never
+   follower/user counts in the millions, never income projections ("make $5,000/month"). The hook number must be
+   a price, a fee, a percentage or a small count (under 10,000).
+8. Do not mention personal names of private individuals from the data (founders, reviewers). Company/app names are fine.
 Return only the JSON object."""
 
 
@@ -164,6 +168,16 @@ def check(spec, base, data):
             errs.append("vo too long")
         if "count" in sc and not isinstance(sc["count"].get("to"), (int, float)):
             errs.append("count.to must be a number")
+    hook = spec["scenes"][0].get("count", {})
+    if isinstance(hook.get("to"), (int, float)) and hook["to"] >= 10000:
+        errs.append("hook number too big (realistic numbers only)")
+    screen = onscreen(spec) + " " + spec.get("title", "")
+    if re.search(r"\d\s*(M|B|million|billion)\b", screen, re.I):
+        errs.append("no millions/billions on screen or in title")
+    for sc in spec["scenes"]:
+        c = sc.get("count", {})
+        if isinstance(c.get("to"), (int, float)) and c["to"] >= 100000:
+            errs.append("count too big")
     allowed = nums(json.dumps(base, ensure_ascii=False) + json.dumps(data or {}, ensure_ascii=False) + TODAY.isoformat())
     allowed_k = allowed + [a / 1e3 for a in allowed] + [a / 1e6 for a in allowed] + [a * 100 for a in allowed]
     for n in nums(onscreen(spec)):
