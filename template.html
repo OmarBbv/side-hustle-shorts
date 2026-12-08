@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #070707; }
+  body { font-family: 'Inter', sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  #bg { position: absolute; inset: 0; background: radial-gradient(1200px 900px at 50% 30%, var(--glow) 0%, transparent 60%), linear-gradient(#0b0b0b, #050505); }
+  #grid { position: absolute; inset: 0; opacity: .07;
+    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+    background-size: 90px 90px; mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 75%); }
+  #progress { position: absolute; top: 0; left: 0; height: 10px; background: var(--accent); }
+  #brand { position: absolute; top: 70px; left: 70px; font: 600 34px Inter; color: #9a9a9a; letter-spacing: .5px; display: flex; gap: 14px; align-items: center; }
+  #brand img { width: 56px; height: 56px; border-radius: 12px; }
+  .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: none; }
+  .center { position: absolute; left: 80px; right: 80px; top: 300px; height: 900px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .kicker { font: 700 40px Inter; color: var(--accent); text-transform: uppercase; letter-spacing: 6px; }
+  .big { font: 900 230px 'Inter'; letter-spacing: -8px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .line { font: 700 64px Inter; color: #e9e9e9; margin-top: 18px; }
+  .doc { width: 760px; background: #f4f1ea; color: #111; border-radius: 18px; padding: 54px 56px; text-align: left; box-shadow: 0 40px 120px rgba(0,0,0,.6); }
+  .doc .hd { font: 900 92px Inter; letter-spacing: -2px; }
+  .doc .sb { font: 600 30px Inter; color: #555; margin: 8px 0 34px; }
+  .doc .row { height: 22px; background: #d8d3c8; border-radius: 6px; margin: 18px 0; }
+  .stamp { position: absolute; font: 900 70px Inter; color: var(--accent); border: 8px solid var(--accent); padding: 14px 30px; border-radius: 16px; transform: rotate(-8deg); background: rgba(7,7,7,.85); white-space: nowrap; }
+  .card { width: 920px; background: #141414; border: 2px solid #262626; border-radius: 28px; padding: 34px 40px; margin: 16px 0; text-align: left; position: relative; }
+  .card .nm { font: 800 46px Inter; letter-spacing: -1px; }
+  .card .mt { font: 500 32px Inter; color: #a3a3a3; margin-top: 10px; }
+  .card .ex { font: 600 30px Inter; color: #d4d4d4; margin-top: 14px; }
+  .card .amt { position: absolute; right: 40px; top: 30px; font: 900 64px Inter; color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 50px; }
+  .chip { font: 700 40px Inter; padding: 20px 34px; border-radius: 999px; border: 3px solid #2f2f2f; background: #151515; }
+  .chip.on { border-color: var(--accent); }
+  .tag { font: 800 78px Inter; margin: 14px 0; letter-spacing: -2px; }
+  .cta-icon { width: 300px; height: 300px; border-radius: 40px; box-shadow: 0 30px 100px rgba(0,0,0,.7); }
+  .cta-title { font: 900 96px Inter; letter-spacing: -3px; line-height: 1.02; margin-top: 50px; white-space: pre-line; }
+  .cta-sub { font: 600 44px Inter; color: #a3a3a3; margin-top: 18px; }
+  .url { margin-top: 40px; font: 700 38px 'JetBrains Mono', monospace; color: #070707; background: var(--accent); padding: 18px 30px; border-radius: 16px; }
+  .vs { display: flex; gap: 30px; width: 940px; }
+  .vs .col { flex: 1; border-radius: 28px; padding: 46px 30px; background: #141414; border: 3px solid #2a2a2a; }
+  .vs .col.win { border-color: var(--accent); background: #0f1a12; }
+  .vs .lbl { font: 700 40px Inter; color: #bdbdbd; }
+  .vs .price { font: 900 120px Inter; letter-spacing: -4px; margin-top: 20px; }
+  .vs .col.lose .price { color: #8a8a8a; text-decoration: line-through; text-decoration-thickness: 8px; }
+  .vs .col.win .price { color: var(--accent); }
+  .vs .note { font: 600 30px Inter; color: #8f8f8f; margin-top: 14px; }
+  #caption { position: absolute; left: 70px; right: 70px; top: 1290px; text-align: center; font: 900 76px Inter; line-height: 1.1; letter-spacing: -1px;
+    text-shadow: 0 6px 30px rgba(0,0,0,.9); text-transform: uppercase; }
+  #caption span.hl { color: var(--accent); }
+  #noise { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .05; pointer-events: none; }
+</style></head>
+<body>
+<div id="bg"></div><div id="grid"></div>
+<div id="stage"></div>
+<div id="caption"></div>
+<div id="brand"></div>
+<div id="progress"></div>
+<canvas id="noise" width="540" height="960"></canvas>
+<script>
+const SPEC = window.__SPEC, TIMING = window.__TIMING, ICON = window.__ICON;
+document.documentElement.style.setProperty('--accent', SPEC.accent);
+document.documentElement.style.setProperty('--glow', SPEC.accent + '33');
+document.getElementById('brand').innerHTML = `<img src="${ICON}"><span>${SPEC.brand || 'Data Side Hustles'}</span>`;
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const easeOut = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeBack = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const p = (lt, delay, dur) => clamp((lt - delay) / dur);
+const fmt = (v, c) => {
+  if (c.format === 'money') {
+    if (v >= 1e6) return (c.prefix || '') + (v / 1e6).toFixed(1) + 'M';
+    if (v >= 1e3) return (c.prefix || '') + Math.round(v / 1e3) + 'K';
+    return (c.prefix || '') + Math.round(v);
+  }
+  return (c.prefix || '') + Math.round(v).toLocaleString('en-US');
+};
+const el = (html) => { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstChild; };
+const stage = document.getElementById('stage');
+
+// Build scenes. Each returns {root, update(lt, dur)}
+const builders = {
+  hook(s) {
+    const root = el(`<div class="scene"><div class="center">
+      <div class="kicker">${s.kicker}</div><div class="big">$0</div><div class="line">${s.line}</div></div></div>`);
+    const [k, big, line] = root.querySelectorAll('.kicker,.big,.line');
+    return { root, update(lt) {
+      const a = easeOut(p(lt, 0, .5)); k.style.opacity = a; k.style.transform = `translateY(${(1 - a) * 30}px)`;
+      const c = easeOut(p(lt, .1, 1.6)); big.textContent = fmt(s.count.from + (s.count.to - s.count.from) * c, s.count);
+      const sc = easeBack(p(lt, .05, .6)); big.style.transform = `scale(${0.6 + 0.4 * sc})`; big.style.opacity = clamp(sc * 2);
+      const l = easeOut(p(lt, .9, .5)); line.style.opacity = l; line.style.transform = `translateY(${(1 - l) * 40}px)`;
+    } };
+  },
+  doc(s) {
+    const root = el(`<div class="scene"><div class="center">
+      <div class="doc"><div class="hd">${s.title}</div><div class="sb">${s.sub}</div>
+      <div class="row" style="width:90%"></div><div class="row" style="width:70%"></div><div class="row" style="width:82%"></div><div class="row" style="width:55%"></div><div class="row" style="width:76%"></div></div>
+      <div class="stamp">${s.badge}</div></div></div>`);
+    const doc = root.querySelector('.doc'), stamp = root.querySelector('.stamp');
+    return { root, update(lt, dur) {
+      const a = easeOut(p(lt, 0, .7)); doc.style.opacity = a; doc.style.transform = `translateY(${(1 - a) * 120}px) rotate(${(1 - a) * -4}deg)`;
+      const b = easeBack(p(lt, dur * 0.55, .35)); stamp.style.opacity = clamp(b * 3); stamp.style.transform = `rotate(-8deg) scale(${2.2 - 1.2 * b})`;
+      stamp.style.top = '620px';
+    } };
+  },
+  cards(s) {
+    const root = el(`<div class="scene"><div class="center">${s.cards.map(c => `
+      <div class="card"><div class="amt">${c.amount}</div><div class="nm">${c.name}</div><div class="mt">${c.meta}</div><div class="ex">${c.extra}</div></div>`).join('')}</div></div>`);
+    const cards = [...root.querySelectorAll('.card')];
+    return { root, update(lt, dur) {
+      cards.forEach((c, i) => { const a = easeOut(p(lt, 0.15 + i * (dur * 0.22), .55)); c.style.opacity = a; c.style.transform = `translateX(${(1 - a) * (i % 2 ? -1 : 1) * 700}px)`; });
+    } };
+  },
+  stat(s) {
+    const root = el(`<div class="scene"><div class="center"><div class="big">0</div><div class="line">${s.line}</div>
+      <div class="chips">${s.chips.map(c => `<div class="chip">${c}</div>`).join('')}</div></div></div>`);
+    const big = root.querySelector('.big'), line = root.querySelector('.line'), chips = [...root.querySelectorAll('.chip')];
+    return { root, update(lt, dur) {
+      const c = easeOut(p(lt, 0, 1.4)); big.textContent = fmt(s.count.from + (s.count.to - s.count.from) * c, s.count);
+      const l = easeOut(p(lt, .4, .5)); line.style.opacity = l;
+      chips.forEach((ch, i) => { const a = easeBack(p(lt, 1.0 + i * .25, .4)); ch.style.opacity = clamp(a * 2); ch.style.transform = `scale(${0.5 + 0.5 * a})`; ch.classList.toggle('on', a > .9); });
+    } };
+  },
+  tags(s) {
+    const root = el(`<div class="scene"><div class="center"><div class="kicker">${s.title}</div><div style="height:30px"></div>
+      ${s.tags.map(t => `<div class="tag">${t}</div>`).join('')}</div></div>`);
+    const k = root.querySelector('.kicker'), tags = [...root.querySelectorAll('.tag')];
+    return { root, update(lt, dur) {
+      k.style.opacity = easeOut(p(lt, 0, .4));
+      tags.forEach((t, i) => { const a = easeOut(p(lt, .2 + i * (dur * 0.12), .45)); t.style.opacity = a; t.style.transform = `translateY(${(1 - a) * 60}px)`; t.style.color = a > .99 && i === tags.length - 1 ? SPEC.accent : '#fff'; });
+    } };
+  },
+  vs(s) {
+    const root = el(`<div class="scene"><div class="center"><div class="kicker">${s.kicker}</div><div style="height:50px"></div><div class="vs">
+      <div class="col lose"><div class="lbl">${s.left.label}</div><div class="price">${s.left.price}</div><div class="note">${s.left.note}</div></div>
+      <div class="col win"><div class="lbl">${s.right.label}</div><div class="price">${s.right.price}</div><div class="note">${s.right.note}</div></div></div></div></div>`);
+    const k = root.querySelector('.kicker'), [a, b] = root.querySelectorAll('.col');
+    return { root, update(lt, dur) {
+      k.style.opacity = easeOut(p(lt, 0, .4));
+      const x = easeOut(p(lt, .1, .5)); a.style.opacity = x; a.style.transform = `translateY(${(1 - x) * 80}px)`;
+      const y = easeBack(p(lt, dur * 0.5, .5)); b.style.opacity = clamp(y * 2); b.style.transform = `scale(${0.7 + 0.3 * y})`;
+    } };
+  },
+  cta(s) {
+    const root = el(`<div class="scene"><div class="center"><img class="cta-icon" src="${ICON}">
+      <div class="cta-title">${s.title}</div><div class="cta-sub">${s.sub}</div><div class="url">${SPEC.ctaUrl || 'Link in description'}</div></div></div>`);
+    const [ic, t, sb, u] = root.querySelectorAll('.cta-icon,.cta-title,.cta-sub,.url');
+    return { root, update(lt) {
+      const a = easeBack(p(lt, 0, .6)); ic.style.transform = `scale(${0.3 + 0.7 * a}) rotate(${(1 - a) * -20}deg)`; ic.style.opacity = clamp(a * 2);
+      [t, sb, u].forEach((x, i) => { const b = easeOut(p(lt, .3 + i * .2, .5)); x.style.opacity = b; x.style.transform = `translateY(${(1 - b) * 40}px)`; });
+      u.style.textAlign = 'center';
+    } };
+  },
+};
+
+const scenes = SPEC.scenes.map((s, i) => { const b = builders[s.type](s); stage.appendChild(b.root); return { ...b, t: TIMING.scenes[i] }; });
+const cap = document.getElementById('caption'), prog = document.getElementById('progress');
+const noise = document.getElementById('noise').getContext('2d');
+const img = noise.createImageData(540, 960);
+
+window.renderFrame = (t) => {
+  scenes.forEach((s, i) => {
+    const on = t >= s.t.start && t < s.t.end;
+    s.root.style.display = on ? 'block' : 'none';
+    if (on) {
+      const lt = t - s.t.start, dur = s.t.end - s.t.start;
+      s.update(lt, dur);
+      // scene exit: quick fade/zoom in last 0.18s (not on last scene)
+      const out = i < scenes.length - 1 ? clamp((t - (s.t.end - 0.18)) / 0.18) : 0;
+      s.root.style.opacity = 1 - out; s.root.style.transform = `scale(${1 + out * 0.06})`;
+      const c = s.t.captions.find(c => t >= c.start - 0.05 && t < c.end + 0.15) || null;
+      if (c) {
+        const words = c.text.split(' ');
+        cap.innerHTML = words.map((w, j) => `<span class="${j === words.length - 1 && /\d|\$/.test(c.text) ? 'hl' : ''}">${w}</span>`).join(' ');
+        const a = easeBack(p(t, c.start - 0.05, .18)); cap.style.transform = `scale(${0.85 + 0.15 * a})`; cap.style.opacity = 1;
+      } else cap.style.opacity = 0;
+    }
+  });
+  prog.style.width = (100 * t / TIMING.duration) + '%';
+  // film grain, seeded by frame
+  if (window.__grainDone) return; window.__grainDone = true; let seed = 49297;
+  for (let i = 0; i < img.data.length; i += 4) { seed = (seed * 9301 + 49297) % 233280; const v = seed / 233280 * 255; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; }
+  noise.putImageData(img, 0, 0);
+};
+window.__ready = true;
+</script>
+</body></html>

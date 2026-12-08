@@ -1,0 +1,112 @@
+{
+  "id": "formd-01",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "Startups that just raised money are the easiest clients. Find them free #shorts",
+  "description": "Side hustle idea: startups that just raised money have fresh budget for websites, apps, ads and hiring. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, amount raised, industry, location and founders.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from 7 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Startups that just raised money are the easiest clients you will ever pitch. Here's how to find them for free.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 10013375,
+        "prefix": "$",
+        "format": "money"
+      },
+      "line": "raised by 3 startups in a day"
+    },
+    {
+      "type": "vs",
+      "vo": "Every US funding round is filed with the SEC as a Form D. Crunchbase charges ninety nine dollars a month for this kind of data. The SEC gives it away.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "My Apify actor turns those filings into a lead list. Company, amount raised, location, and the founders.",
+      "cards": [
+        {
+          "name": "Atlas Fusion Inc.",
+          "amount": "$6.9M",
+          "meta": "Other Technology · Seattle, WA",
+          "extra": "31 investors · CEO listed"
+        },
+        {
+          "name": "RapidFire AI, Inc.",
+          "amount": "$2.8M",
+          "meta": "Other Technology · Mountain View, CA",
+          "extra": "3 investors · 4 founders & directors"
+        },
+        {
+          "name": "MBW Technologies, LLC",
+          "amount": "$285K",
+          "meta": "SAFE round · Barrington, IL",
+          "extra": "9 investors · CEO, CTO, CFO listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then pitch what they need next. A website, an app, ads, or hiring help. New money means new budget.",
+      "title": "Pitch them",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One run found three hundred sixty four new filings.",
+      "count": {
+        "from": 0,
+        "to": 364,
+        "format": "int"
+      },
+      "line": "new filings in one run",
+      "chips": [
+        "Amount raised",
+        "Industry",
+        "Address & phone",
+        "Founders"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "startups",
+    "leadgeneration"
+  ]
+}

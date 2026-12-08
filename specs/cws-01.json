@@ -1,0 +1,96 @@
+{
+  "id": "cws-01",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "Chrome extensions with millions of users list their email publicly #shorts",
+  "description": "Side hustle idea: offer services to Chrome extension developers: bug fixes, UI, support, translations, marketing. Their contact details are public on the Chrome Web Store. My Apify actor finds extensions by keyword or category and returns users, rating and the developer's public email, website and address.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 2026 (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "lead generation",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "This Chrome extension has eleven million users, and the developer's email is public. Here's the side hustle.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 11000000,
+        "format": "int"
+      },
+      "line": "users on one extension"
+    },
+    {
+      "type": "cards",
+      "vo": "My Apify actor pulls extensions with their users, rating, and the developer's public contact.",
+      "cards": [
+        {
+          "name": "GoFullPage",
+          "amount": "11M",
+          "meta": "users · rating 4.91",
+          "extra": "support email listed"
+        },
+        {
+          "name": "Loom",
+          "amount": "8M",
+          "meta": "users · rating 2.67",
+          "extra": "support email listed"
+        },
+        {
+          "name": "ColorZilla",
+          "amount": "4M",
+          "meta": "users · rating 4.69",
+          "extra": "info email listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "A low rating with millions of users means real problems to fix. Offer what they need.",
+      "title": "Pitch them",
+      "tags": [
+        "Bug fixes",
+        "UI redesign",
+        "Translations",
+        "Store listing"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One run found sixty one developer leads in about thirty seconds.",
+      "count": {
+        "from": 0,
+        "to": 61,
+        "format": "int"
+      },
+      "line": "developer leads in one run",
+      "chips": [
+        "Users",
+        "Rating",
+        "Email",
+        "Website",
+        "Address"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "webdev"
+  ]
+}

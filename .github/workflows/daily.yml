@@ -1,0 +1,133 @@
+name: daily shorts
+on:
+  schedule:
+    - cron: '7 10 * * *'   # 14:07 Baku; posts go out 11:00-21:00 UTC, spaced 2 h
+  workflow_dispatch:
+    inputs:
+      actors:
+        description: 'comma list (empty = all 6): formd,pagespeed,jobs,cws,reviews,rank'
+        required: false
+        default: ''
+      publish:
+        description: '1 = post via Buffer'
+        required: false
+        default: '0'
+      youtube:
+        description: 'comma list of actors that also go to YouTube (empty = 2 by rotation)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency: { group: daily-shorts, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import datetime, json, os
+          all_ = ["formd", "pagespeed", "jobs", "cws", "reviews", "rank"]
+          want = [a.strip() for a in "${{ github.event.inputs.actors }}".split(",") if a.strip()] or all_
+          day = datetime.date.today().toordinal()
+          yt_in = [a.strip() for a in "${{ github.event.inputs.youtube }}".split(",") if a.strip()]
+          yt = yt_in or [all_[day % 3], all_[day % 3 + 3]]   # Buffer Free: 2 YouTube posts/day
+          publish = "${{ github.event_name }}" == "schedule" or "${{ github.event.inputs.publish }}" == "1"
+          inc = []
+          for i, a in enumerate(want):
+              svc = "tiktok,youtube" if a in yt else "tiktok"
+              inc.append({"actor": a, "services": svc, "delay": 30 + 120 * i, "publish": "1" if publish else "0"})
+          print("matrix=" + json.dumps({"include": inc}))
+          EOF
+  make:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: System deps
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-jetbrains-mono
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+            ~/.cache/ms-playwright
+          key: shorts-v1-${{ hashFiles('requirements.txt') }}
+      - name: Python deps
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt anthropic requests
+      - name: Playwright
+        run: npm i --no-save playwright@1.50.1 && npx playwright install --with-deps chromium
+      - name: Script (fresh data + Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: mkdir -p out && python gen_spec.py ${{ matrix.actor }} out/spec.json && cat out/spec.json
+      - name: Voiceover + music
+        run: python audio.py out/spec.json out/v
+      - name: Render video
+        run: node render.js out/spec.json out/v
+      - name: Preview (git blob)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          python3 -c "import base64,json,sys;print(json.dumps({'content':base64.b64encode(open(sys.argv[1],'rb').read()).decode(),'encoding':'base64'}))" out/v/video.mp4 > /tmp/blob.json
+          sha=$(gh api repos/${{ github.repository }}/git/blobs --input /tmp/blob.json --jq .sha)
+          echo "::notice title=preview-${{ matrix.actor }}::$sha"
+      - name: Publish via Buffer
+        if: matrix.publish == '1'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_SERVICES: ${{ matrix.services }}
+          BUFFER_DELAY_MIN: ${{ matrix.delay }}
+        run: |
+          if [ -z "$BUFFER_API_KEY" ]; then echo "::warning::BUFFER_API_KEY not set, not posting"; exit 0; fi
+          python upload_buffer.py out/spec.json out/v/video.mp4
+          touch out/published
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ matrix.actor }}
+          path: |
+            out/spec.json
+            out/published
+            out/v/video.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+  record:
+    needs: make
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: arts, pattern: 'short-*' }
+      - name: Save scripts and published list
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os
+          pub = json.load(open("state/published.json"))
+          os.makedirs("specs/generated", exist_ok=True)
+          for d in glob.glob("arts/short-*"):
+              p = os.path.join(d, "spec.json")
+              if not os.path.exists(p):
+                  continue
+              s = json.load(open(p))
+              json.dump(s, open(f"specs/generated/{s['id']}.json", "w"), indent=2, ensure_ascii=False)
+              if os.path.exists(os.path.join(d, "published")) and s["id"] not in pub:
+                  pub.append(s["id"])
+          json.dump(pub, open("state/published.json", "w"), indent=1)
+          EOF
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add specs/generated state/published.json
+          git diff --cached --quiet || (git commit -m "daily shorts $(date -u +%F)" && git push)

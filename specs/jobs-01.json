@@ -1,0 +1,110 @@
+{
+  "id": "jobs-01",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "Recruiters earn 18-25% of a salary per hire. Find who's hiring, free #shorts",
+  "description": "Side hustle idea: freelance recruiting. Agency recruiters typically charge 18-25% of the hire's first-year salary (Upwork). Companies that are hiring right now are your leads. My Apify actor pulls every open job from company career sites on 14 applicant tracking systems: Workday, Greenhouse, Lever, Ashby and more.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run, Dec 2026. Fee range from upwork.com recruiter fee guide; $120K salary is an example.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "recruiting",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Recruiters can earn eighteen to twenty five percent of a salary for one hire. Here's how to find who's hiring.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 21600,
+        "prefix": "$",
+        "format": "int"
+      },
+      "line": "18% fee on a $120K hire"
+    },
+    {
+      "type": "cards",
+      "vo": "On a hundred twenty thousand dollar role, that fee is twenty one to thirty thousand dollars. And the job lists are public.",
+      "cards": [
+        {
+          "name": "18% fee",
+          "amount": "$21,600",
+          "meta": "on a $120K salary",
+          "extra": "low end of the range"
+        },
+        {
+          "name": "25% fee",
+          "amount": "$30,000",
+          "meta": "on a $120K salary",
+          "extra": "high end of the range"
+        },
+        {
+          "name": "Job lists",
+          "amount": "$0",
+          "meta": "public career sites",
+          "extra": "Workday, Greenhouse, Lever"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "My Apify actor reads company career sites directly. One run returned six thousand five hundred forty four open jobs.",
+      "count": {
+        "from": 0,
+        "to": 6544,
+        "format": "int"
+      },
+      "line": "open jobs in one run",
+      "chips": [
+        "Title",
+        "Salary",
+        "Location",
+        "Remote",
+        "Date posted"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "It works on fourteen hiring systems, and can return only the new jobs each day.",
+      "title": "14 job systems",
+      "tags": [
+        "Workday",
+        "Greenhouse",
+        "Lever",
+        "Ashby",
+        "SmartRecruiters"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Find roles that have been open for weeks, and offer the hiring team your candidates.",
+      "title": "Pitch them",
+      "tags": [
+        "Hard-to-fill roles",
+        "Open 30+ days",
+        "Remote teams",
+        "New departments"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "recruiting",
+    "recruiter",
+    "hiring"
+  ]
+}

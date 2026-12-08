@@ -1,0 +1,95 @@
+{
+  "id": "rank-01",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "Apps pay $79/month to track keyword ranks. Sell rank reports instead #shorts",
+  "description": "Side hustle idea: weekly app store keyword rank reports for indie app developers (ASO). ASO tools like AppTweak start at $79/month. My Apify actor checks where any app ranks for each keyword on the App Store and Google Play, in any country, with rank changes and the top 10 competitors.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 2026 (Google Play, keyword \"music\"). AppTweak price from apptweak.com (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "App developers pay seventy nine dollars a month just to see their keyword ranks. Here's a cheaper way to sell that.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 79,
+        "prefix": "$",
+        "format": "int"
+      },
+      "line": "per month for an ASO tool"
+    },
+    {
+      "type": "vs",
+      "vo": "AppTweak starts at seventy nine a month. This actor charges per rank check, a fifth of a cent.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Example. Spotify ranks fourth for music in the US, and third in the UK. You also get the top ten competitors.",
+      "cards": [
+        {
+          "name": "Spotify · US",
+          "amount": "#4",
+          "meta": "keyword: music · Google Play",
+          "extra": "#1 YouTube Music"
+        },
+        {
+          "name": "Spotify · UK",
+          "amount": "#3",
+          "meta": "keyword: music · Google Play",
+          "extra": "#1 YouTube Music"
+        },
+        {
+          "name": "Any app",
+          "amount": "Top 10",
+          "meta": "competitors per keyword",
+          "extra": "rank change since last run"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell indie developers a weekly report: where they rank, who beats them, and which keywords to try.",
+      "title": "Sell this",
+      "tags": [
+        "Weekly rank report",
+        "Competitor list",
+        "Keyword ideas",
+        "Any country"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "appmarketing",
+    "indiedev"
+  ]
+}
