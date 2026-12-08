@@ -8,9 +8,11 @@ import datetime as dt, json, os, re, sys, urllib.request
 APP_ID = "6826197449"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
 TODAY = dt.date.today()
+# Gram Plus prices change on 2026-12-10 (scheduled in App Store Connect).
+MONTH, YEAR = ("5.99", "29.99") if TODAY >= dt.date(2026, 12, 10) else ("2.99", "19.99")
 
 FACTS = """Gram Browser – Private Adblock (iPhone and iPad, iOS 16.4 or later). Free to download.
-Optional Gram Plus subscription: $2.99 per month or $19.99 per year, free trial for new subscribers.
+Optional Gram Plus subscription: $__M__ per month or $__Y__ per year, free trial for new subscribers.
 Features (App Store listing):
 - Blocks ads, trackers, pop-ups and cookie banners.
 - Private tabs keep no history, cache or cookies.
@@ -30,7 +32,7 @@ THEMES = [
     "Reader view and page translation for reading foreign articles.",
     "Send what you are watching to the TV with Chromecast or AirPlay.",
     "Three small iPhone tips: QR scanner, reader view, translation, all in one browser.",
-    "What the free version does vs Gram Plus at $2.99 a month, honestly.",
+    "What the free version does vs Gram Plus at $" + MONTH + " a month, honestly.",
 ]
 
 SCHEMA = """A video spec is JSON: {"title","description","hashtags":[5 strings without #],"scenes":[...]}.
@@ -51,12 +53,15 @@ Hard rules:
    brands, and never suggest saving content you don't own. "Your own files" or "files you save" is fine.
 3. No absolute promises ("100% private", "never tracked", "unhackable"). Say "blocks ads and trackers".
 4. title: max 90 characters, no hashtags. description: 2 short lines: what it does + "Free on the App Store. Optional
-   Gram Plus $2.99/month." then "Voiceover is AI-generated."
+   Gram Plus $__M__/month." then "Voiceover is AI-generated."
 5. hashtags: exactly 5 real, commonly searched tags for this theme (e.g. iphonetips, adblocker, privacy, iosapps).
 7. A count (hook or stat "to") must be a price from FACTS, $0 (free to download, prefix "$"), or 3 (app languages).
    Never invent counts like "9 ads blocked" or "0 pop-ups".
 6. Use phone scenes with images 0..N-1 only; pick screenshots that plausibly match the line.
 Return only the JSON object."""
+FACTS = FACTS.replace("__M__", MONTH).replace("__Y__", YEAR)
+RULES = RULES.replace("__M__", MONTH)
+
 
 
 def get(url):
