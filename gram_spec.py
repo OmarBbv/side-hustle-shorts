@@ -53,6 +53,8 @@ Hard rules:
 4. title: max 90 characters, no hashtags. description: 2 short lines: what it does + "Free on the App Store. Optional
    Gram Plus $2.99/month." then "Voiceover is AI-generated."
 5. hashtags: exactly 5 real, commonly searched tags for this theme (e.g. iphonetips, adblocker, privacy, iosapps).
+7. A count (hook or stat "to") must be a price from FACTS, $0 (free to download, prefix "$"), or 3 (app languages).
+   Never invent counts like "9 ads blocked" or "0 pop-ups".
 6. Use phone scenes with images 0..N-1 only; pick screenshots that plausibly match the line.
 Return only the JSON object."""
 
@@ -117,6 +119,14 @@ def check(spec, n_shots):
         shown = {k: v for k, v in s.items() if k not in ("vo", "type", "image", "count")}
         if isinstance(s.get("count"), dict):
             shown["to"] = s["count"].get("to")
+            ok = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", FACTS)} | {3.0}  # 3 = app languages
+            if s["count"].get("prefix") == "$":
+                ok.add(0.0)  # $0 = free to download
+            try:
+                if float(s["count"].get("to")) not in ok:
+                    errs.append(f"count {s['count'].get('to')} is not a FACTS number (use a price, $0 free, or 3 languages)")
+            except (TypeError, ValueError):
+                errs.append("count.to must be a number")
         onscreen = json.dumps(shown)
         for n in re.findall(r"\d+(?:\.\d+)?", onscreen):
             if float(n) not in allowed:
