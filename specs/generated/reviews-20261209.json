@@ -1,0 +1,111 @@
+{
+  "id": "reviews-20261209",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "Pinterest had 400 review rows in one run. Sell the cleanup to app owners #shorts",
+  "description": "Side hustle idea: sell a review report and reply service to small app developers who have no time to read every review. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor pulls Google Play reviews with star rating, topics, app version and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Pinterest, Dec 9, 2026, from the Google Play store in the US and UK. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "customer support",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One run on Pinterest gave me four hundred review rows. Small app developers would love that sorted for them.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "review rows in one run"
+    },
+    {
+      "type": "stat",
+      "vo": "Each review shows its star rating, topics like bug or crash, the app version, and whether the developer replied.",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "rows from the US and UK",
+      "chips": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "cards",
+      "vo": "In the sample, the bug, crash and ads reviews had no developer reply. That is the work you can offer to do.",
+      "cards": [
+        {
+          "name": "Bug",
+          "amount": "1 star",
+          "meta": "No reply yet",
+          "extra": "Needs a response"
+        },
+        {
+          "name": "Crash",
+          "amount": "3 stars",
+          "meta": "No reply yet",
+          "extra": "Version 7.43.0"
+        },
+        {
+          "name": "Bug + ads",
+          "amount": "3 stars",
+          "meta": "No reply yet",
+          "extra": "Version 14.46.0"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Tools like AppFollow start at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Review monitoring",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small app developers a weekly bug summary, one star alerts, and drafted replies they can approve.",
+      "title": "Sell this",
+      "tags": [
+        "Bug summary",
+        "1-star alerts",
+        "Reply drafts",
+        "Crash reports"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "appdeveloper",
+    "customersupport",
+    "freelancing"
+  ]
+}

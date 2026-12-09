@@ -1,0 +1,110 @@
+{
+  "id": "rank-20261209",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "One keyword, three countries, three different ranks. Sell that report for apps #shorts",
+  "description": "Side hustle idea: sell country-by-country app rank reports to fitness and indie app developers (ASO). The same app can rank very differently from one country to the next. My Apify actor checks where any app ranks for a keyword on the App Store and Google Play, in any country, with the top competitors listed.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 9, 2026 (Google Play, keyword \"running\", US, UK and Germany). AppTweak price from apptweak.com (Dec 2026): starts at $79/month.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Same app, same keyword, three countries. Three different ranks. Developers will want to see that.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 3,
+        "format": "int"
+      },
+      "line": "countries, 3 different ranks"
+    },
+    {
+      "type": "cards",
+      "vo": "Strava, searching running on Google Play. Third in the US, second in the UK, fourth in Germany.",
+      "cards": [
+        {
+          "name": "Strava · US",
+          "amount": "#3",
+          "meta": "keyword: running · Google Play",
+          "extra": "#1 adidas Running"
+        },
+        {
+          "name": "Strava · UK",
+          "amount": "#2",
+          "meta": "keyword: running · Google Play",
+          "extra": "#1 adidas Running"
+        },
+        {
+          "name": "Strava · DE",
+          "amount": "#4",
+          "meta": "keyword: running · Google Play",
+          "extra": "#1 adidas Running"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppTweak starts at seventy nine a month. This actor charges per rank check, a fifth of a cent.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "stat",
+      "vo": "Each check also lists the top competitors, like Nike Run Club and Map My Run, so clients see who beats them.",
+      "count": {
+        "from": 0,
+        "to": 5,
+        "format": "int"
+      },
+      "line": "top competitors shown per keyword",
+      "chips": [
+        "adidas Running",
+        "Nike Run Club",
+        "Map My Run",
+        "Runkeeper"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell small app teams a report: rank by country, who is ahead, and which keywords to test next.",
+      "title": "Sell this",
+      "tags": [
+        "Rank by country",
+        "Competitor list",
+        "Keyword ideas",
+        "Weekly updates"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "appmarketing",
+    "freelancing"
+  ]
+}

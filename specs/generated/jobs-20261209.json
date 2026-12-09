@@ -1,0 +1,112 @@
+{
+  "id": "jobs-20261209",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "I pulled 285 open jobs from just 2 company career sites in one run #shorts",
+  "description": "Side hustle idea: freelance recruiting. Companies with open roles are your leads, and you can sell candidate introductions to the hiring team. My Apify actor reads company career sites directly, so you can see who is hiring without checking each site by hand.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run, Dec 9, 2026, on two companies' Greenhouse career boards (Asana and Robinhood). Agency recruiters typically charge 18-25% of the hire's first-year salary (upwork.com recruiter fee guide).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "recruiting",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "recruiting",
+    "freelancerecruiter",
+    "jobsearch"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Two company career sites. One run. Two hundred eighty five open jobs, each one a company that is hiring right now.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 285,
+        "format": "int"
+      },
+      "line": "open jobs from 2 companies, one run"
+    },
+    {
+      "type": "cards",
+      "vo": "Here are real roles from today's run: a contract negotiator at Asana, an AML investigator at Robinhood, and a benefits partner.",
+      "cards": [
+        {
+          "name": "Asana",
+          "amount": "Contract Negotiator",
+          "meta": "Commercial Legal",
+          "extra": "San Francisco"
+        },
+        {
+          "name": "Robinhood",
+          "amount": "AML Investigator",
+          "meta": "Financial Crimes",
+          "extra": "Denver, New York, Westlake"
+        },
+        {
+          "name": "Robinhood",
+          "amount": "Benefits Partner",
+          "meta": "Total Rewards",
+          "extra": "Chicago, Menlo Park, New York"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each job comes with its title, department, location, remote flag and date posted, so you can spot the roles that have been open a while.",
+      "count": {
+        "from": 0,
+        "to": 285,
+        "format": "int"
+      },
+      "line": "jobs, all from public career sites",
+      "chips": [
+        "Title",
+        "Department",
+        "Location",
+        "Remote",
+        "Date posted"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Agency recruiters typically charge eighteen to twenty five percent of a first year salary. Finding the open roles yourself costs nothing.",
+      "kicker": "Where to find leads",
+      "left": {
+        "label": "Agency recruiter fee",
+        "price": "18-25%",
+        "note": "of first-year salary"
+      },
+      "right": {
+        "label": "Public career sites",
+        "price": "$0",
+        "note": "open roles, no paywall"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Pick one niche you understand, like legal, finance or people operations, and offer the hiring team a few good candidates.",
+      "title": "Pick a niche",
+      "tags": [
+        "Legal",
+        "Finance",
+        "People Ops",
+        "Sales"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ]
+}

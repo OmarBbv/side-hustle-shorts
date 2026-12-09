@@ -1,0 +1,95 @@
+{
+  "id": "cws-20261209",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "I searched \"color picker\" and found 23 extension developers with emails #shorts",
+  "description": "Side hustle idea: sell small fixes to Chrome extension developers whose tools have weak ratings: bug fixes, a cleaner store page, translations or UI polish. Their contact details are public on the Chrome Web Store. My Apify actor searches by keyword and returns users, rating and the developer's public email.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor on Dec 9, 2026, keyword \"color picker\", only extensions with an email and at least 10,000 users (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "lead generation",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "I searched one keyword, color picker, and got twenty three extension developers with public emails.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 23,
+        "format": "int"
+      },
+      "line": "color picker developers with public emails"
+    },
+    {
+      "type": "cards",
+      "vo": "Each result shows users and rating. Some popular tools have low ratings, which means unhappy users.",
+      "cards": [
+        {
+          "name": "Color Picker - Eyedropper Tool",
+          "amount": "3.41★",
+          "meta": "Chrome extension · rating",
+          "extra": "email listed"
+        },
+        {
+          "name": "Hex Color Picker",
+          "amount": "3.07★",
+          "meta": "Chrome extension · rating",
+          "extra": "email listed"
+        },
+        {
+          "name": "Color Picker (devjah)",
+          "amount": "2.59★",
+          "meta": "Chrome extension · rating",
+          "extra": "email listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "I filtered for at least ten thousand users, so every lead has a tool people actually install.",
+      "count": {
+        "from": 0,
+        "to": 10000,
+        "format": "int"
+      },
+      "line": "minimum users per extension",
+      "chips": [
+        "Keyword search",
+        "Public email",
+        "Rating",
+        "Users"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small paid fixes: a bug, a better store page, or a translation. Start with one client.",
+      "title": "Small paid fixes",
+      "tags": [
+        "Bug fixes",
+        "Store listing",
+        "Translations",
+        "UI polish"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "webdev"
+  ]
+}

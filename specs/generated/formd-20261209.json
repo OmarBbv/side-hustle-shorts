@@ -1,0 +1,112 @@
+{
+  "id": "formd-20261209",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "One free search pulled 60 fresh startup funding filings. Here's who to pitch #shorts",
+  "description": "Side hustle idea: companies that just filed a funding round are worth a cold email. Freelancers can offer websites, ads, apps or hiring help. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, industry, location and who runs it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from 9 Dec 2026, the last 3 days, 60 results in one run. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "coldemail",
+    "leadgeneration"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Want freelance clients? One free search of the last three days returned sixty companies that just filed a funding round.",
+      "kicker": "Freelance lead idea",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "fresh funding filings in one run"
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase charges ninety nine dollars a month for funding data. SEC Form D filings are public and free.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Here are three from today's run. Freckle.io in San Francisco, ThoughtLead Technologies in Washington, and Budner Performance Group in Austin.",
+      "cards": [
+        {
+          "name": "Freckle.io, Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · San Francisco, CA",
+          "extra": "7 investors · President listed"
+        },
+        {
+          "name": "ThoughtLead Technologies Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · Newcastle, WA",
+          "extra": "4 investors · 3 founders listed"
+        },
+        {
+          "name": "Budner Performance Group, LLC",
+          "amount": "Just filed",
+          "meta": "Business Services · Austin, TX",
+          "extra": "3 investors · 2 founders listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then pitch what a young company needs next. A website, an app, ads, or hiring help. Send a short, honest email.",
+      "title": "Pitch them",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each lead shows the industry, address, phone and who runs the company. Crunchbase charges ninety nine a month for less.",
+      "count": {
+        "from": 0,
+        "to": 99,
+        "prefix": "$",
+        "format": "int"
+      },
+      "line": "per month for Crunchbase Pro",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Founders",
+        "Filing date"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}
