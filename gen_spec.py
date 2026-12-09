@@ -37,7 +37,8 @@ ACTORS = {
     "formd": ("sec-form-d-funding-leads-scraper", "formd-01",
               lambda: {"daysBack": 3, "excludeFunds": True, "maxResults": 60}),
     "pagespeed": ("pagespeed-core-web-vitals-monitor", "pagespeed-01",
-                  lambda: {"urls": rot(SITES, 6), "strategy": "mobile", "compareWithPreviousRun": False}),
+                  lambda: {"urls": rot(SITES, 5), "strategy": "mobile", "compareWithPreviousRun": False,
+                          "timeoutSecs": 70, "maxConcurrency": 5}),
     "jobs": ("career-site-jobs-scraper", "jobs-01",
              lambda: {"companies": rot(COMPANIES, 2), "maxJobsPerCompany": 400, "onlyNew": False}),
     "cws": ("chrome-web-store-developer-leads-scraper", "cws-01",
@@ -78,7 +79,8 @@ def fresh_data(actor):
         with urllib.request.urlopen(req, timeout=300) as r:
             items = json.loads(r.read().decode())
     except Exception as e:
-        print(f"apify run failed: {e}", file=sys.stderr)
+        body = e.read().decode(errors="replace")[:500] if hasattr(e, "read") else ""
+        print(f"apify run failed: {e} {body}", file=sys.stderr)
         return None
     items = [i for i in items if not i.get("error")]
     if not items:
