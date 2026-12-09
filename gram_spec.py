@@ -24,19 +24,27 @@ Features (App Store listing):
   a country proxy (covers Gram's own browser only), userscripts.
 - Languages: English, German, Turkish."""
 
-THEMES = [
-    "Pop-ups, cookie banners and ads on recipe/news sites: show a cleaner page.",
-    "Private tabs that leave no history, cache or cookies, locked with Face ID.",
-    "Keep your own saved files private: Face ID lock on downloads.",
-    "Listen in the background and change playback speed for saved lectures or podcasts.",
-    "Reader view and page translation for reading foreign articles.",
-    "Send what you are watching to the TV with Chromecast or AirPlay.",
-    "Three small iPhone tips: QR scanner, reader view, translation, all in one browser.",
+THEMES = [  # most people install Gram for saving videos, so 6 of 8 themes are about downloads
+    "Save a video from a web page in one tap and watch it offline on a flight or the subway.",
+    "Pick the quality before saving (720p or audio only) and keep phone storage under control.",
+    "Your downloads are private: lock them with Face ID, they stay out of your photo gallery.",
+    "Private tabs + private downloads: no history, cache or cookies, and a Face ID lock.",
+    "Saved lectures and podcasts: background playback and playback speed in the offline player.",
+    "All your saved videos, audio and files in one Downloads tab, sorted by day, ready offline.",
+    "Watch saved videos on the TV with Chromecast or AirPlay.",
     "What the free version does vs Gram Plus at $" + MONTH + " a month, honestly.",
 ]
 
 SCHEMA = """A video spec is JSON: {"title","description","hashtags":[5 strings without #],"scenes":[...]}.
-Scene types (5 or 6 scenes; first is hook, last is cta; use 2 or 3 phone scenes):
+Scene types (5 or 6 scenes; first is save or hook, last is cta). Look: black background, a big two-line UPPERCASE
+headline per scene ("title" in white + "accent" in blue, each 1-3 words), like App Store screenshots.
+- save: {"type":"save","vo","title","accent","badge"}  animated: a phone shows a video page, a hand taps the big
+  download button, the quality sheet (720p / Audio only) opens, the progress bar fills, "Saved · watch offline".
+  badge = 2-4 words pill. Prefer "save" as the FIRST scene for download themes (its first frame is the cover).
+- library: {"type":"library","vo","title","accent","stickers":[2 short strings, e.g. "Face ID lock","Works offline"]}
+  animated Downloads tab (All/Video/Audio/Files, list of saved videos).
+- steps: {"type":"steps","vo","title","accent","steps":[3 short strings, max 4 words each]}
+- phone: {"type":"phone","vo","title","accent","image":INDEX}  shows App Store screenshot number INDEX (0-based)
 - hook: {"type":"hook","vo","kicker","count":{"from":N,"to":N,"prefix":"$" optional,"format":"int" or "price" (price shows cents, e.g. 2.99)},"line"}
 - phone: {"type":"phone","vo","kicker","image":INDEX}  shows App Store screenshot number INDEX (0-based)
 - tags: {"type":"tags","vo","title","tags":[3-4 short strings]}
@@ -46,14 +54,16 @@ Scene types (5 or 6 scenes; first is hook, last is cta; use 2 or 3 phone scenes)
 "vo" is the spoken line for that scene, plain English, numbers as words, max 22 words. Kickers: 1-3 words."""
 
 RULES = """Write a 20-30 second TikTok for this iPhone app about the THEME. Hook in the first line: a relatable
-everyday annoyance or wish, then show the app solving it. Friendly, concrete, not salesy.
+everyday wish (e.g. "Want to watch that video later, with no signal?"), then show the app solving it. Short punchy
+lines, friendly, not salesy. Say "save videos from web pages", never "any/all websites".
 Hard rules:
 1. Only claim what FACTS says. Every number and price must appear in FACTS (prices exactly as written).
 2. Never say the app downloads videos from Instagram, YouTube, TikTok or any other site, never mention those
    brands, and never suggest saving content you don't own. "Your own files" or "files you save" is fine.
 3. No absolute promises ("100% private", "never tracked", "unhackable"). Say "blocks ads and trackers".
 4. title: max 90 characters, no hashtags. description: 2 short lines: what it does + "Free on the App Store. Optional
-   Gram Plus $__M__/month." then "Voiceover is AI-generated."
+   Gram Plus $__M__/month." then "Save only videos you have the right to save. Voiceover is AI-generated."
+8. Nothing sexual or suggestive, no adult sites, no hints about what kind of videos people save.
 5. hashtags: exactly 5 real, commonly searched tags for this theme (e.g. iphonetips, adblocker, privacy, iosapps).
 7. A count (hook or stat "to") must be a price from FACTS, $0 (free to download, prefix "$"), or 3 (app languages).
    Never invent counts like "9 ads blocked" or "0 pop-ups".
@@ -100,14 +110,14 @@ def claude(theme, shots, version, fix=""):
 
 
 BANNED = re.compile(r"instagram|youtube|tik ?tok|facebook|netflix|spotify|100 ?%|unhackable|never track|completely private"
-                    r"|any website|from any site", re.I)
+                    r"|any website|from any site|all websites|every site|porn|adult|nsfw|xxx|onlyfans", re.I)
 
 
 def check(spec, n_shots):
     errs = []
     sc = spec.get("scenes", [])
-    if not sc or sc[0].get("type") != "hook" or sc[-1].get("type") != "cta":
-        errs.append("hook first, cta last")
+    if not sc or sc[0].get("type") not in ("hook", "save") or sc[-1].get("type") != "cta":
+        errs.append("save or hook first, cta last")
     if not 4 <= len(sc) <= 7:
         errs.append("4-7 scenes")
     text = json.dumps(spec, ensure_ascii=False)
@@ -115,7 +125,7 @@ def check(spec, n_shots):
         errs.append("banned word: " + BANNED.search(text).group())
     allowed = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", FACTS)} | {float(i) for i in range(11)}
     for s in sc:
-        if s.get("type") not in ("hook", "phone", "tags", "vs", "stat", "cta"):
+        if s.get("type") not in ("hook", "phone", "tags", "vs", "stat", "cta", "save", "library", "steps"):
             errs.append("bad scene type")
         if s.get("type") == "phone" and not (isinstance(s.get("image"), int) and 0 <= s["image"] < max(n_shots, 1)):
             errs.append("bad image index")
@@ -142,7 +152,8 @@ def check(spec, n_shots):
 def main(slot, out):
     os.makedirs(out, exist_ok=True)
     data, shots = store_assets(out)
-    theme = THEMES[(TODAY.toordinal() * 2 + int(slot)) % len(THEMES)]
+    ti = os.environ.get("THEME_INDEX")
+    theme = THEMES[int(ti) % len(THEMES) if ti else (TODAY.toordinal() * 2 + int(slot)) % len(THEMES)]
     print("theme:", theme)
     spec, errs = None, []
     for attempt in range(3):
@@ -167,6 +178,8 @@ def main(slot, out):
     extra = [t.lstrip("#").lower().replace(" ", "") for t in spec.get("hashtags", []) if t.lstrip("#").lower() not in base_tags]
     spec["hashtags"] = base_tags + (extra or ["adblocker", "privacy", "safari"])[:3]
     spec["description"] = spec.get("description", "").strip() + f"\n\n{STORE}"
+    if "right to save" not in spec["description"]:
+        spec["description"] += "\nSave only videos you have the right to save."
     if "AI-generated" not in spec["description"]:
         spec["description"] += "\nVoiceover is AI-generated."
     json.dump(spec, open(os.path.join(out, "spec.json"), "w"), indent=2, ensure_ascii=False)
