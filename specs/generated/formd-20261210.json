@@ -1,0 +1,112 @@
+{
+  "id": "formd-20261210",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "Crunchbase costs $99 a month. SEC funding filings cost $0. Find clients free #shorts",
+  "description": "Side hustle idea: companies that just filed a funding round have fresh budget. Freelancers can pitch them websites, ads, apps or hiring help. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, industry, location and who runs it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from 10 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One run today pulled sixty fresh funding filings. Each one is a company with new money and a possible budget for your services.",
+      "kicker": "Freelance lead idea",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "fresh funding filings in one run"
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase charges ninety nine dollars a month for funding data. The SEC publishes Form D filings for free.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Here are three from this week. Observity in Virginia, Layr Holdings in Atlanta, and Bevrly in New York, all tech companies.",
+      "cards": [
+        {
+          "name": "Observity, Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · Brambleton, VA",
+          "extra": "1 investor · CEO listed"
+        },
+        {
+          "name": "Layr Holdings, Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · Atlanta, GA",
+          "extra": "5 investors · CFO listed"
+        },
+        {
+          "name": "Bevrly Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · New York, NY",
+          "extra": "1 investor · President listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Offer what a young company needs. A simple website, ad setup, a mobile app, or help hiring. Message the person who runs it.",
+      "title": "What to sell them",
+      "tags": [
+        "Websites",
+        "Ad setup",
+        "Apps",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each lead shows industry, address, phone and who runs it. Crunchbase charges ninety nine dollars a month for this kind of data.",
+      "count": {
+        "from": 0,
+        "to": 99,
+        "prefix": "$",
+        "format": "int"
+      },
+      "line": "per month for Crunchbase Pro",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Executives",
+        "Filing date"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "leadgeneration",
+    "startupclients"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "jobs-20261210",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "I pulled 452 open jobs from just 2 companies in one run. Free leads #shorts",
+  "description": "Side hustle idea: freelance recruiting. Companies with open roles are your leads, and a recruiter's pitch starts with knowing who is hiring. I ran my Apify actor on two company career sites, Robinhood and Brex, and it returned 452 open jobs with title, department, location and date posted.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run, Dec 10, 2026, from the Greenhouse career boards of Robinhood and Brex. Fee range from upwork.com recruiter fee guide: agency recruiters typically charge 18-25% of the hire's first-year salary.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "recruiting",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One run, two companies, four hundred fifty two open jobs. That's a free lead list for a freelance recruiter.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 452,
+        "format": "int"
+      },
+      "line": "open jobs from 2 company career sites"
+    },
+    {
+      "type": "cards",
+      "vo": "Robinhood and Brex both list roles in sales, finance, engineering and legal. Each open role is a possible conversation.",
+      "cards": [
+        {
+          "name": "Robinhood",
+          "amount": "Legal",
+          "meta": "Assistant General Counsel",
+          "extra": "posted Nov 2026"
+        },
+        {
+          "name": "Brex",
+          "amount": "Sales",
+          "meta": "Account Executive, Mid Market",
+          "extra": "open in several cities"
+        },
+        {
+          "name": "Job lists",
+          "amount": "$0",
+          "meta": "public career sites",
+          "extra": "Greenhouse boards"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each job comes with a title, department, location and the date it was posted.",
+      "count": {
+        "from": 0,
+        "to": 452,
+        "format": "int"
+      },
+      "line": "jobs, one run",
+      "chips": [
+        "Title",
+        "Department",
+        "Location",
+        "Date posted",
+        "Apply link"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Look for roles that have been open a long time. One Brex sales role was posted back in twenty twenty four.",
+      "title": "Spot slow hires",
+      "tags": [
+        "Posted long ago",
+        "Same role, many cities",
+        "Niche roles",
+        "New teams"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Agency recruiters typically charge eighteen to twenty five percent of first year salary. You can start by pitching one role.",
+      "kicker": "Recruiter fee",
+      "left": {
+        "label": "Agency fee",
+        "price": "18-25%",
+        "note": "of first-year salary"
+      },
+      "right": {
+        "label": "Your lead list",
+        "price": "$0",
+        "note": "public career sites"
+      }
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancerecruiter",
+    "recruiting",
+    "jobsearch"
+  ]
+}

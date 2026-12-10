@@ -1,0 +1,87 @@
+{
+  "id": "reviews-20261210",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "Small app teams miss bad reviews. Sell 1-star alerts from $29 tools' gap #shorts",
+  "description": "Side hustle idea: a 1-star review alert and reply drafting service for small app developers. Review tools like AppFollow start at $29/month, so developers already see value in watching reviews. My Apify actor returns only the new App Store and Google Play reviews since the last run, with star filter, topics and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run, Dec 2026. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "app store",
+    "google play",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Small app teams often miss their angry reviews. You can offer to catch them every day.",
+      "kicker": "Freelance idea",
+      "count": {
+        "from": 0,
+        "to": 120,
+        "format": "int"
+      },
+      "line": "new reviews found in one run"
+    },
+    {
+      "type": "stat",
+      "vo": "One run on Duolingo returned a hundred and twenty fresh reviews, from two countries. That is a lot to read by hand.",
+      "count": {
+        "from": 0,
+        "to": 120,
+        "format": "int"
+      },
+      "line": "new reviews in one run",
+      "chips": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Review tools like AppFollow start at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Cost to run it",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small developers one star alerts, a daily summary, and drafted replies to reviews nobody answered yet.",
+      "title": "What you sell",
+      "tags": [
+        "1-star alerts",
+        "Daily summary",
+        "Reply drafts",
+        "Unreplied reviews"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "appreviews",
+    "freelanceservices",
+    "appdeveloper"
+  ]
+}

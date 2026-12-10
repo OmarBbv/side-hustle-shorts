@@ -1,0 +1,112 @@
+{
+  "id": "rank-20261210",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "MyFitnessPal ranks #1 in Germany but #2 in the US. Sell that rank report #shorts",
+  "description": "Side hustle idea: sell country-by-country keyword rank checks to fitness and nutrition app developers (ASO). The same app can rank differently in every market, and most small developers never check. My Apify actor checks where any app ranks for a keyword on Google Play and the App Store, in any country, with the top competitors.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 10, 2026 (Google Play, keyword \"calorie counter\", US, UK and Germany). AppTweak price from apptweak.com (Dec 2026): starts at $79/month.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "apify",
+    "freelancing"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "googleplay",
+    "appmarketing"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One app, three countries, three different ranks. Small app developers rarely check this, and you can sell it as a report.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 3,
+        "format": "int"
+      },
+      "line": "countries checked for one keyword"
+    },
+    {
+      "type": "cards",
+      "vo": "Keyword calorie counter on Google Play. MyFitnessPal ranks first in Germany, second in the US, and second in the UK.",
+      "cards": [
+        {
+          "name": "MyFitnessPal · DE",
+          "amount": "#1",
+          "meta": "keyword: calorie counter · Google Play",
+          "extra": "#2 MyNetDiary"
+        },
+        {
+          "name": "MyFitnessPal · US",
+          "amount": "#2",
+          "meta": "keyword: calorie counter · Google Play",
+          "extra": "#1 MyNetDiary"
+        },
+        {
+          "name": "MyFitnessPal · UK",
+          "amount": "#2",
+          "meta": "keyword: calorie counter · Google Play",
+          "extra": "#1 MyNetDiary"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppTweak starts at seventy nine a month. This actor charges per rank check, a fifth of a cent.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "stat",
+      "vo": "Each check also lists the top competitors, so your client sees exactly who they need to beat.",
+      "count": {
+        "from": 0,
+        "to": 5,
+        "format": "int"
+      },
+      "line": "top competitors listed per country",
+      "chips": [
+        "Cronometer",
+        "fatsecret",
+        "Lose It!",
+        "MyNetDiary",
+        "Foodvisor"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell fitness app developers a weekly report: rank per country, who beats them, and keywords to try next.",
+      "title": "Sell this",
+      "tags": [
+        "Weekly rank report",
+        "Country comparison",
+        "Competitor list",
+        "Keyword ideas"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ]
+}
