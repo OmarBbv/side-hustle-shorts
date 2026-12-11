@@ -47,7 +47,7 @@ jobs:
           want = [a.strip() for a in "${{ github.event.inputs.actors }}".split(",") if a.strip()] or all_
           day = datetime.date.today().toordinal()
           yt_in = [a.strip() for a in "${{ github.event.inputs.youtube }}".split(",") if a.strip()]
-          yt = yt_in or [all_[day % 3], all_[day % 3 + 3]]   # Buffer Free: 2 YouTube posts/day
+          yt = yt_in or [all_[day % 6]]   # Buffer counts 2 YouTube posts per rolling 24 h; cron start drifts, so 1/day
           publish = "${{ github.event_name }}" == "schedule" or "${{ github.event.inputs.publish }}" == "1"
           inc = []
           for i, a in enumerate(want):
