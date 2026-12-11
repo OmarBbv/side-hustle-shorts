@@ -90,21 +90,42 @@ def store_assets(out):
     return data, shots
 
 
+
+def growth_context(niche, channel_match):
+    """Today's trend brief + our own best/worst posts, as extra prompt text."""
+    parts = []
+    try:
+        brief = json.load(open(f"state/trends/{niche}-{TODAY:%Y%m%d}.json"))
+        if brief:
+            parts.append("TODAY'S TREND BRIEF for this niche (from web research; use its hook styles, first-second rule and "
+                         "retention tricks, but every number and claim must still follow the rules above):\n"
+                         + json.dumps({k: v for k, v in brief.items() if k != "evidence"}, ensure_ascii=False))
+    except Exception:
+        pass
+    try:
+        from stats import notes
+        n = notes(channel_match)
+        if n:
+            parts.append(n)
+    except Exception:
+        pass
+    return ("\n\n" + "\n\n".join(parts)) if parts else ""
+
 def claude(theme, shots, version, fix=""):
     import anthropic, base64
     n_shots = len(shots)
-    client = anthropic.Anthropic(timeout=180)
+    client = anthropic.Anthropic(timeout=600)
     msg = (f"{SCHEMA}\n\n{RULES}\n\nFACTS:\n{FACTS}\nLatest version: {version}.\n\nTHEME: {theme}\n"
            f"Screenshots available: {n_shots} (indexes 0..{n_shots - 1}), attached below in index order. "
            f"A phone scene's kicker/claim MUST describe what its screenshot actually shows; never pick a "
-           f"screenshot about downloading or saving media.{fix}")
+           f"screenshot about downloading or saving media.{fix}" + growth_context("gram", "gram"))
     content = [{"type": "text", "text": msg}]
     for i, pth in enumerate(shots):
         content += [{"type": "text", "text": f"Screenshot {i}:"},
                     {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                                  "data": base64.b64encode(open(pth, "rb").read()).decode()}}]
-    resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-sonnet-5-5"), max_tokens=6000,
-                                  output_config={"effort": "medium"}, messages=[{"role": "user", "content": content}])
+    resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-opus-5-5"), max_tokens=16000,
+                                  output_config={"effort": "high"}, messages=[{"role": "user", "content": content}])
     text = "".join(b.text for b in resp.content if b.type == "text")
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
 

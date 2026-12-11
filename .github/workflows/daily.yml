@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       actors:
-        description: 'comma list (empty = all 6): formd,pagespeed,jobs,cws,reviews,rank'
+        description: 'comma list (empty = best + 1 test): formd,pagespeed,jobs,cws,reviews,rank'
         required: false
         default: ''
       publish:
@@ -39,20 +39,51 @@ jobs:
             [ "$N" -gt 0 ] && SKIP=1
           fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Our results + today's trend research
+        if: steps.g.outputs.skip != '1'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q anthropic requests
+          mkdir -p state/trends
+          python stats.py || true
+          python research.py sidehustle "state/trends/sidehustle-$(date -u +%Y%m%d).json" || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state && git commit -qm "stats + trend brief $(date -u +%F)" && (git pull -q --rebase origin main; git push -q origin HEAD:main) || true
       - id: m
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import datetime, json, os
           all_ = ["formd", "pagespeed", "jobs", "cws", "reviews", "rank"]
-          want = [a.strip() for a in "${{ github.event.inputs.actors }}".split(",") if a.strip()] or all_
           day = datetime.date.today().toordinal()
+          slugs = {"formd": "sec-form-d", "pagespeed": "pagespeed", "jobs": "career-site-jobs", "cws": "chrome-web-store",
+                   "reviews": "review-monitor", "rank": "keyword-rank"}
+          # fewer, better videos (Omar 11.12): the actor whose TikToks get the most views + one rotating test
+          avg = {}
+          try:
+              perf = json.load(open("state/performance.json"))
+              posts = [p for k, ps in perf.items() if "side" in k.lower() for p in ps]
+              for a, sl in slugs.items():
+                  v = [p["views"] or 0 for p in posts if sl in p["text"]]
+                  if v: avg[a] = sum(v) / len(v)
+          except Exception:
+              pass
+          best = max(avg, key=avg.get) if avg else all_[day % 6]
+          others = [a for a in all_ if a != best]
+          auto = [best, others[day % len(others)]]
+          want = [a.strip() for a in "${{ github.event.inputs.actors }}".split(",") if a.strip()] or auto
           yt_in = [a.strip() for a in "${{ github.event.inputs.youtube }}".split(",") if a.strip()]
-          yt = yt_in or [all_[day % 6]]   # Buffer counts 2 YouTube posts per rolling 24 h; cron start drifts, so 1/day
+          yt = yt_in or [want[0]]   # Buffer counts 2 YouTube posts per rolling 24 h; cron start drifts, so 1/day
           publish = "${{ github.event_name }}" == "schedule" or "${{ github.event.inputs.publish }}" == "1"
           inc = []
           for i, a in enumerate(want):
               svc = "tiktok,youtube" if a in yt else "tiktok"
-              inc.append({"actor": a, "services": svc, "delay": 30 + 120 * i, "publish": "1" if publish else "0"})
+              inc.append({"actor": a, "services": svc, "delay": 30 + 360 * i, "publish": "1" if publish else "0"})
           print("matrix=" + json.dumps({"include": inc}))
           EOF
   make:
@@ -65,6 +96,7 @@ jobs:
       matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - uses: actions/setup-node@v4

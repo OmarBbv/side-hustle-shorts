@@ -120,13 +120,35 @@ Hard rules:
 Return only the JSON object."""
 
 
+
+def growth_context(niche, channel_match):
+    """Today's trend brief + our own best/worst posts, as extra prompt text."""
+    parts = []
+    try:
+        brief = json.load(open(f"state/trends/{niche}-{TODAY:%Y%m%d}.json"))
+        if brief:
+            parts.append("TODAY'S TREND BRIEF for this niche (from web research; use its hook styles, first-second rule and "
+                         "retention tricks, but every number and claim must still follow the rules above):\n"
+                         + json.dumps({k: v for k, v in brief.items() if k != "evidence"}, ensure_ascii=False))
+    except Exception:
+        pass
+    try:
+        from stats import notes
+        n = notes(channel_match)
+        if n:
+            parts.append(n)
+    except Exception:
+        pass
+    return ("\n\n" + "\n\n".join(parts)) if parts else ""
+
 def claude(base, data):
     import anthropic
-    client = anthropic.Anthropic(timeout=180)
+    client = anthropic.Anthropic(timeout=600)
     msg = (f"{SCHEMA}\n\n{RULES}\n\nTODAY: {TODAY.isoformat()}\n\nBASE:\n{json.dumps(base, ensure_ascii=False)}\n\n"
-           f"TODAY_DATA:\n{json.dumps(data, ensure_ascii=False) if data else 'none (use BASE facts only, new angle)'}")
-    resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-sonnet-5-5"), max_tokens=8000,
-                                  output_config={"effort": "medium"},
+           f"TODAY_DATA:\n{json.dumps(data, ensure_ascii=False) if data else 'none (use BASE facts only, new angle)'}"
+           + growth_context("sidehustle", "side"))
+    resp = client.messages.create(model=os.environ.get("SCRIPT_MODEL", "claude-opus-5-5"), max_tokens=16000,
+                                  output_config={"effort": "high"},
                                   messages=[{"role": "user", "content": msg}])
     text = "".join(b.text for b in resp.content if b.type == "text").strip()
     text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
