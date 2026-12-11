@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "You've been doing [X] wrong on your iPhone this whole time",
+   "why": "Calls out the viewer's own habit and makes them want to fix it. ROMINA's 'Stop doing these things with your new iPhone' runs on the same idea."
+  },
+  {
+   "template": "Your iPhone has a hidden [button/setting] that [benefit]",
+   "why": "Hidden-feature finds are still getting picked up by tech news. This week's Control Center shutdown video is an example."
+  },
+  {
+   "template": "[N] settings you NEED to change right after updating to iOS 27",
+   "why": "Ties the video to a recent update and promises a specific number of fixes. The mattykay iOS 26 version got about 185K likes."
+  },
+  {
+   "template": "Stop paying for [YouTube Premium/ad-free] — do this instead",
+   "why": "Makes the cost of the problem obvious, then shows an ad blocker or offline-saving app as the free or cheap fix."
+  },
+  {
+   "template": "Watch closely, most people completely miss this",
+   "why": "Tells viewers to keep looking. Captions like this are common under the #iphonehacks tag."
+  },
+  {
+   "template": "Nobody can see your browsing history after this",
+   "why": "Privacy outcomes like screen privacy and private browsing are going viral right now. Show the end result in the first frame."
+  },
+  {
+   "template": "Going on a flight? Save these videos to your iPhone first",
+   "why": "Ties the app to a real situation the viewer will run into, especially during holiday travel in December."
+  },
+  {
+   "template": "3 iPhone tricks you missed (number 3 is the best)",
+   "why": "A short numbered text hook that faceless-content guides recommend. Teasing the last item keeps people watching to the end."
+  }
+ ],
+ "formats": [
+  "Screen-recorded tutorial: result shown first (0-1s) > 3-5 fast taps with zoom-ins and arrow callouts > final result again > 'save this' CTA",
+  "Numbered hidden-features list: 'Part N' series, 3-5 tips at about 5s each, one burned-in caption per tip, best tip last, then 'follow for part N+1'",
+  "Problem/solution split screen: Safari covered in ads or a 'no internet' error on the left, the same page clean or the video playing offline in the app on the right, then the 3-step setup",
+  "Silent speed demo: text overlay plus trending or original audio, no voiceover, hands or screen only. The app does the task in under 10s, then the CTA to search the app name"
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "first_second": "Open on the payoff, not a menu or logo. Show the finished result (ad-free page, video playing in airplane mode, hidden setting turned on) with a short bold text hook in the top third. Make 2-3 quick cuts or zooms by about second 2-3.",
+ "retention": [
+  "Tease the order on screen ('#3 is the one nobody knows') and save the strongest tip or the app reveal for last",
+  "Cut or zoom on every tap and use a big cursor or arrow so viewers never have to search the screen. Show something new about every 1.5-2s",
+  "Leave the result off-screen for a moment ('wait for it') and show the before/after only at the end, then loop it back to the opening frame",
+  "End with a reason to rewatch or save ('save this before your next flight', 'part 2 tomorrow') and pin a comment that names the app so people don't leave the video to look for it"
+ ],
+ "topics": [
+  "Updates to the iOS 26 and iOS 27 hidden-settings series ('change these now')",
+  "Privacy: screen privacy from side angles, locked or hidden Private Browsing, apps that leave no history. Debunk fake features instead of repeating them",
+  "Blocking ads in Safari and video, positioned against paid ad-free subscriptions",
+  "Saving videos to watch offline for flights, commutes and holiday travel",
+  "New iPhone 18 / 18 Pro setup: camera, battery and Control Center tricks",
+  "Control Center and Action Button shortcuts (for example the new shutdown button found in Control Center)"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios27",
+  "ios26",
+  "iphone",
+  "applehacks",
+  "learnontiktok"
+ ],
+ "avoid": [
+  "Fake or staged 'features' (for example the fake iOS Privacy Display videos). Viewers call them out in the comments and the account loses trust",
+  "Slow intros: logos, 'hey guys', or opening on the Settings app before showing any result",
+  "Hard-sell app ads without branded-content disclosure, or pushing people to download pirated or ripped copyrighted videos. Show saving content you own or are allowed to save, and avoid promising anything you can't deliver",
+  "Reposting the same watermarked or recycled screen recordings or other creators' clips. Flagged as unoriginal content and reach drops (best practice, not verified in this research)"
+ ],
+ "evidence": [
+  {
+   "claim": "A TikTok showing a hidden iPhone shutdown control in Control Center was picked up as a viral discovery on 2026-12-08, so hidden-feature reveals are still getting attention.",
+   "source": "https://www.uniladtech.com/news/tech-news/iphone-users-discover-button-hiding-unlocks-shut-down-device-676746-20261208"
+  },
+  {
+   "claim": "@.mattykay's '5 Hidden Features & Settings you NEED to change right now' iOS video had about 184.9K likes, using #iOS26 #iPhoneTips.",
+   "source": "https://www.tiktok.com/@.mattykay/video/7551137247714692383"
+  },
+  {
+   "claim": "Active tip accounts such as @rominagafur (hidden iPhone 18 Pro camera feature, posted about 60 days ago) and 'Hidden iPhone tricks part 3' posts use #iphone #iphonetips #iphonehacks plus #ios27 and #iphone18promax.",
+   "source": "https://www.tiktok.com/tag/phonehack"
+  },
+  {
+   "claim": "Faceless slideshows and screen recordings with text and voiceover are common ways to promote apps on TikTok (2026 guide, about 30 days old).",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "Length: one analysis says many highly liked TikToks are 21-34s. Another says 7-15s is the easiest range for 70%+ retention and 7-30s overall is optimal.",
+   "source": "https://quso.ai/blog/best-video-length-for-tiktok"
+  },
+  {
+   "claim": "Caution: videos showing fake iOS 'Privacy Display' features went viral and were then debunked (article from early 2026, older than the 3-month window). Note: this research hit the search limit before finding view-count data specific to ad-blocker or private-browser apps.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  }
+ ]
+}
