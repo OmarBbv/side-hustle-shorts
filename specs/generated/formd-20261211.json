@@ -1,0 +1,111 @@
+{
+  "id": "formd-20261211",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "60 companies filed to raise money in 3 days. Here's how freelancers find them #shorts",
+  "description": "Side hustle idea: companies that file a funding round have fresh budget, and freelancers can pitch them websites, apps, ads and hiring help. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, industry, location and who runs it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from 11 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "coldoutreach",
+    "smallbusiness"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Sixty companies filed a funding round in just the last three days. Every one of them is a possible client for a freelancer.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "companies filed a funding round in 3 days"
+    },
+    {
+      "type": "cards",
+      "vo": "Here are a few from today. A restaurant brand in New York, a tech company in Austin, and a manufacturer in Missouri.",
+      "cards": [
+        {
+          "name": "Healthyish Brands LLC",
+          "amount": "Just filed",
+          "meta": "Restaurants · New York, NY",
+          "extra": "6 investors · CEO listed"
+        },
+        {
+          "name": "Convex Research, Inc.",
+          "amount": "Just filed",
+          "meta": "Other Technology · Austin, TX",
+          "extra": "2 investors · CEO and CFO listed"
+        },
+        {
+          "name": "Atropos composites, Inc",
+          "amount": "Just filed",
+          "meta": "Manufacturing · Hazelwood, MO",
+          "extra": "2 investors · 3 executives listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Pitch what a new company needs next. A website, social ads, a logo, or help with hiring.",
+      "title": "Pitch them",
+      "tags": [
+        "Websites",
+        "Social ads",
+        "Logos",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "This data is public. Crunchbase charges ninety nine dollars a month for similar data. SEC filings cost nothing.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "stat",
+      "vo": "Each lead has the industry, the address, a phone number and who signed the filing. You can start outreach from there.",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "fresh leads from one run",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Investor count",
+        "Who runs it"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}

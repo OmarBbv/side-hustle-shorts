@@ -1,0 +1,112 @@
+{
+  "id": "jobs-20261211",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "427 open jobs from just 2 companies, found in one run. Sell leads to recruiters #shorts",
+  "description": "Side hustle idea: sell hiring leads to freelance recruiters or small agencies. Companies with many open roles in one department are easy to spot, and recruiters need that list. My Apify actor reads company career sites directly, so you can build a clean list of open jobs by team and city.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run on Dec 11, 2026, for Brex and Figma career pages (Greenhouse). Agency recruiters typically charge 18-25% of the hire's first-year salary (upwork.com recruiter fee guide).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "hiring leads",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "leadgeneration",
+    "recruiting",
+    "jobsearch"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "I pulled four hundred twenty seven open jobs from just two companies in one run. Here's how to turn that into a side hustle.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 427,
+        "format": "int"
+      },
+      "line": "open jobs from 2 companies, one run"
+    },
+    {
+      "type": "cards",
+      "vo": "Look at what the list shows. Sales roles open in many cities at once. Recruiters need exactly this kind of lead.",
+      "cards": [
+        {
+          "name": "Figma",
+          "amount": "Account Executive",
+          "meta": "Sales, many cities",
+          "extra": "London, Tokyo, Berlin, Paris"
+        },
+        {
+          "name": "Brex",
+          "amount": "Mid Market AE",
+          "meta": "Sales, several offices",
+          "extra": "New York, Seattle, Vancouver"
+        },
+        {
+          "name": "Brex",
+          "amount": "Banking Specialist",
+          "meta": "Sales, posted Dec 2",
+          "extra": "San Francisco, New York"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each job comes with a title, department, location, posting date and apply link, all pulled straight from the company's career page.",
+      "count": {
+        "from": 0,
+        "to": 427,
+        "format": "int"
+      },
+      "line": "jobs, one tidy list",
+      "chips": [
+        "Title",
+        "Department",
+        "Location",
+        "Date posted",
+        "Apply link"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Agency recruiters typically charge eighteen to twenty five percent of a first year salary. A list of who's hiring costs you nothing to build.",
+      "kicker": "Recruiter fee vs lead list",
+      "left": {
+        "label": "Agency recruiter fee",
+        "price": "18-25%",
+        "note": "of first-year salary"
+      },
+      "right": {
+        "label": "Hiring lead list",
+        "price": "$0",
+        "note": "public career sites"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Package the list by team or city, then offer it to freelance recruiters or small agencies who work in that niche.",
+      "title": "Who to sell to",
+      "tags": [
+        "Freelance recruiters",
+        "Small agencies",
+        "Sales staffing",
+        "Niche job boards"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ]
+}

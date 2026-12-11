@@ -1,0 +1,111 @@
+{
+  "id": "rank-20261211",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "Canva ranks #5 for \"photo editor\" in the US but #7 in the UK. Sell this #shorts",
+  "description": "Side hustle idea: sell country-by-country app store rank checks to app developers who want to know where they stand. My Apify actor checks where any app ranks for a keyword on the App Store and Google Play, in any country, with the top competitors. ASO tools like AppTweak start at $79/month.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 11, 2026 (Google Play, keyword \"photo editor\", US, UK and Germany). AppTweak price from apptweak.com (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "googleplay",
+    "appmarketing"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Same app, same keyword, different rank in every country. Developers want to see that, and you can sell it.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 5,
+        "prefix": "#",
+        "format": "int"
+      },
+      "line": "Canva's rank for \"photo editor\" in the US"
+    },
+    {
+      "type": "cards",
+      "vo": "Today's run on Google Play. Canva ranks fifth in the US, seventh in the UK, and seventh in Germany.",
+      "cards": [
+        {
+          "name": "Canva · US",
+          "amount": "#5",
+          "meta": "keyword: photo editor · Google Play",
+          "extra": "#1 Photo Editor - Polish"
+        },
+        {
+          "name": "Canva · UK",
+          "amount": "#7",
+          "meta": "keyword: photo editor · Google Play",
+          "extra": "#1 Photo Editor - Polish"
+        },
+        {
+          "name": "Canva · DE",
+          "amount": "#7",
+          "meta": "keyword: photo editor · Google Play",
+          "extra": "#1 Photo Editor - Polish"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One run checked three countries and gave the top five competitors for each, like Picsart and Photoshop Express.",
+      "count": {
+        "from": 0,
+        "to": 3,
+        "format": "int"
+      },
+      "line": "countries checked in one run",
+      "chips": [
+        "Top 5 competitors",
+        "Picsart",
+        "Photoshop Express",
+        "InShot"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppTweak starts at seventy nine a month. This actor charges per rank check, a fifth of a cent.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Sell indie developers a weekly report: where they rank in each country, who beats them, and keywords to try.",
+      "title": "Sell this",
+      "tags": [
+        "Weekly rank report",
+        "Country comparison",
+        "Competitor list",
+        "Keyword ideas"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ]
+}

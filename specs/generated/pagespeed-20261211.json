@@ -1,0 +1,111 @@
+{
+  "id": "pagespeed-20261211",
+  "actor": "PageSpeed Insights & Core Web Vitals Monitor",
+  "actorUrl": "apify.com/omarbbv/pagespeed-core-web-vitals-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "pagespeed.png",
+  "accent": "#F97316",
+  "title": "Even bbc.com scores 38 on mobile speed. Sell the fix #shorts",
+  "description": "Side hustle idea: sell website speed fixes to small businesses. Freelancers offer speed optimization on Fiverr starting around $30 per gig. My Apify actor runs Google PageSpeed Insights on a whole list of sites, shows which ones are slow and lists the top fixes, so you know who to message and what to offer.\n\nTry it: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\n\nData: real PageSpeed Insights mobile scores from Dec 2026 (BASE data, 2026-12-11). Fiverr price from fiverr.com speed optimization gigs (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "website speed",
+    "pagespeed",
+    "core web vitals",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Even the BBC's website scores thirty eight on mobile speed. Slow sites are everywhere, and owners pay to fix them.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 100,
+        "to": 38,
+        "format": "int"
+      },
+      "line": "bbc.com mobile speed score"
+    },
+    {
+      "type": "cards",
+      "vo": "My Apify actor checks every site on your list with Google PageSpeed. Even famous sites score low on mobile.",
+      "cards": [
+        {
+          "name": "web.dev",
+          "amount": "37",
+          "meta": "Mobile performance score",
+          "extra": "Google's own dev site"
+        },
+        {
+          "name": "bbc.com",
+          "amount": "38",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals included"
+        },
+        {
+          "name": "apify.com",
+          "amount": "53",
+          "meta": "Mobile performance score",
+          "extra": "Top fixes listed"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Speed fixes sell on Fiverr starting around thirty dollars a gig. Finding slow sites to offer them to costs nothing.",
+      "kicker": "What it pays",
+      "left": {
+        "label": "Speed fix gig",
+        "price": "$30+",
+        "note": "on Fiverr"
+      },
+      "right": {
+        "label": "Finding leads",
+        "price": "$0",
+        "note": "Google's own data"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small local businesses the exact fixes in the report, in plain words.",
+      "title": "What you can sell",
+      "tags": [
+        "Image compression",
+        "Caching",
+        "Fewer scripts",
+        "Faster hosting"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Paste a sitemap and it audits every page. A thousand pages cost about three dollars.",
+      "count": {
+        "from": 0,
+        "to": 1000,
+        "format": "int"
+      },
+      "line": "pages audited for about $3",
+      "chips": [
+        "Lighthouse scores",
+        "Core Web Vitals",
+        "Top fixes",
+        "HTML report"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search PageSpeed and Core Web Vitals Monitor on Apify. Link in the description.",
+      "title": "PageSpeed &\nWeb Vitals Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "webdesign",
+    "seo"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "cws-20261211",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "Loom has a 2.67★ Chrome extension rating. Here's a side hustle in that #shorts",
+  "description": "Side hustle idea: find Chrome extensions with low ratings and offer their developers a paid fix, such as bug fixes, a better store page or translations. Their contact details are public on the Chrome Web Store, and my Apify actor returns the rating, the developer's public email, website and address.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 2026 (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "lead generation",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Loom's Chrome extension is rated two point six seven stars. Low ratings can be a freelancer's opening.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 2.67,
+        "format": "int"
+      },
+      "line": "star rating on a well-known extension"
+    },
+    {
+      "type": "cards",
+      "vo": "Pull ratings and public developer emails by keyword. Compare a low rating with higher ones like GoFullPage and ColorZilla.",
+      "cards": [
+        {
+          "name": "Loom",
+          "amount": "2.67★",
+          "meta": "Chrome extension · rating",
+          "extra": "support email listed"
+        },
+        {
+          "name": "ColorZilla",
+          "amount": "4.69★",
+          "meta": "Chrome extension · rating",
+          "extra": "info email listed"
+        },
+        {
+          "name": "GoFullPage",
+          "amount": "4.91★",
+          "meta": "Chrome extension · rating",
+          "extra": "support email listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "In one real run I found sixty one extension developers with public emails, in about thirty seconds.",
+      "count": {
+        "from": 0,
+        "to": 61,
+        "format": "int"
+      },
+      "line": "developers with public emails",
+      "chips": [
+        "Rating",
+        "Users",
+        "Public email",
+        "Website"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small paid fixes to the unhappy ones: a bug, a better store page, or a translation. Start with one client.",
+      "title": "What you can sell",
+      "tags": [
+        "Bug fixes",
+        "Store listing",
+        "Translations",
+        "UI polish"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "webdev"
+  ]
+}
