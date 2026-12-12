@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "I found [N] local businesses in [city] with no website in [X] minutes — here's the free method",
+   "why": "Opens with a specific number and a result you can see on screen. Very specific curiosity gaps beat vague ones in 2026."
+  },
+  {
+   "template": "Everyone says [common side-hustle advice]. That's why you're stuck.",
+   "why": "Contrarian and myth-busting openers are among the top hook types for faceless Shorts."
+  },
+  {
+   "template": "This side hustle fails for 90% of people because of one step: [step]",
+   "why": "The 'side hustle that fails because of X' angle is a proven faceless idea, and it reads as honest instead of hype."
+  },
+  {
+   "template": "No face. No camera. Here's the exact [tool] workflow I use to [task] for [type of business].",
+   "why": "Faceless 'process reveal' hooks work well in this niche, and the screen recording proves the point right away."
+  },
+  {
+   "template": "[Business type] owners are paying for [simple service], and most of them can't do it themselves",
+   "why": "A 'modernize boring businesses' angle (laundromats, car washes, booking and automation) is currently being pushed by big finance creators."
+  },
+  {
+   "template": "I tried [side hustle] for 30 days. Here are the real numbers: hours, cost, replies.",
+   "why": "'How much I made' and real-numbers videos spread well. Showing effort and cost data instead of income keeps it honest and believable."
+  },
+  {
+   "template": "Stop scrolling if you have a laptop and 1 free hour a day",
+   "why": "Names the viewer and their limitation in the first second. Rotate it with the others, because reusing one hook structure teaches viewers to swipe on reflex."
+  },
+  {
+   "template": "Here's the cold message that got [N] replies from [number] businesses (copy the structure)",
+   "why": "Starts at the payoff. A template people can save drives saves and rewatches, which feeds completion and loops."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: number-heavy hook (0–2s) → 3 fast steps in a tool such as Google Maps, a sheet or a CRM, with zoom-ins → result on screen → loop line back to the hook",
+  "Myth vs reality: 'Everyone says X' text card → 2–3 data points or screenshots that disprove it → the one thing that actually works → CTA to save",
+  "30-day experiment log: day counter on screen → hours spent, cost, outreach sent and reply rate shown in a running tally → honest takeaway, no income claims",
+  "Fictional business teardown (clearly labeled): 'This [business type] is losing customers because…' → 3 visible fixes such as booking, reviews and site speed → service you could offer → ending ties back to the opening"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "Show the payoff right away: a big on-screen number or result (a spreadsheet of leads, a reply count, a before-and-after of a business listing), with the voiceover starting mid-sentence. The spoken line should include the search phrase, and the same words should appear as on-screen text. No logo card, fade or 'hey guys' intro.",
+ "retention": [
+  "Cut every 1–2 seconds with a zoom, a highlight box or a new on-screen number so the screen never sits still. Use full vertical framing, not a letterboxed horizontal crop.",
+  "Promise a numbered payoff ('3 steps, the third one is the one nobody does') and show a progress counter so viewers stay for the last item.",
+  "Write the last line so it flows back into the first line. One rewatch can push a 25-second Short past 100% average percentage viewed.",
+  "Cut filler until nothing is left that doesn't land. Cutting 10 seconds often raises percentage viewed more than rewriting the hook."
+ ],
+ "topics": [
+  "Finding local businesses with weak or missing websites, reviews or booking systems, and offering a simple fix",
+  "Modernizing 'boring' businesses (laundromats, car washes, trades) with online booking, automated invoicing and AI receptionists",
+  "Lead lists and data: building and cleaning prospect lists from public directories with spreadsheets and AI",
+  "Cold outreach teardowns: message structures, reply rates and what got ignored",
+  "Honest side-hustle reality checks: which viral side hustles are overhyped and what each one really takes (time, cost, skills)",
+  "E-commerce and freelance services for small sellers, the most visible side-hustle category on TikTok by hashtag volume"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "digitalmarketing",
+  "facelessmarketing",
+  "freelancing",
+  "smallbusinesstips",
+  "moneytok"
+ ],
+ "avoid": [
+  "Reposted or lightly edited clips from other creators. YouTube's Oct 1, 2026 Shorts change cuts reach for copied content, and mass-produced or repetitive faceless uploads fall under the inauthentic-content policy.",
+  "Unverifiable income screenshots and '$X per day' claims. These are under growing scrutiny in side-hustle content, and they hurt trust and comments.",
+  "Slow intros (logo, fade, greeting, context first) and the same hook pattern on every upload.",
+  "Short, clever captions with no keywords. TikTok search reads on-screen text, spoken audio and the caption, so use one clear search phrase across all three, plus 3–5 relevant hashtags."
+ ],
+ "evidence": [
+  {
+   "claim": "On October 1, 2026, YouTube changed the Shorts algorithm to give original videos more visibility and limit reach for content copied from other creators.",
+   "source": "https://async.com/blog/youtube-monetization-update/"
+  },
+  {
+   "claim": "In Revid's analysis of 176,367 TikToks (Oct 2025 to Oct 2026), every length bucket had similar median views. The median TikTok with more than 100M views runs 22 seconds, and Shorts do best at about 45 seconds.",
+   "source": "https://www.revid.ai/blog/what-is-the-best-video-length"
+  },
+  {
+   "claim": "Most high-retention Shorts are 20–35 seconds. Loop endings can push average percentage viewed above 100%, and reusing one hook structure trains viewers to swipe.",
+   "source": "https://slushybros.com/how-to-improve-youtube-shorts-retention/"
+  },
+  {
+   "claim": "TikTok search indexes on-screen text, spoken audio and caption copy, so search is now a first-class discovery surface.",
+   "source": "https://shortgen.io/blog/tiktok-seo-2026"
+  },
+  {
+   "claim": "As of May 2026, e-commerce freelancing was the most visible side hustle on TikTok (about 3.59M posts across its top 3 hashtags), and concern about unverifiable income claims is growing.",
+   "source": "https://www.diyinvestor.net/report-ranks-tiktoks-most-popular-side-hustles-with-8-of-10-claiming-six-figure-annual-earnings/"
+  },
+  {
+   "claim": "TikTok's Discover page for faceless digital marketing (updated 2026-10-26) shows accounts such as @dirtywatermillionaire and @facelessearnings using #sidehustle, #facelessmarketing and #digitalmarketing.",
+   "source": "https://www.tiktok.com/discover/faceless-digital-marketing-videos"
+  }
+ ]
+}
