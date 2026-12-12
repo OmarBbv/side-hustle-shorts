@@ -1,0 +1,96 @@
+{
+  "id": "jobs-20261212",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "A Figma sales job has been posted for 771 days. That's a recruiting lead #shorts",
+  "description": "Side hustle idea: freelance recruiting. A Figma Account Executive role in Berlin was posted on Nov 1, 2024 and was still listed on Dec 12, 2026. Roles that stay open this long can be hard to fill, so they make good leads. Agency recruiters typically charge 18-25% of the hire's first-year salary (Upwork). My Apify actor pulls every open job from company career sites on 14 applicant tracking systems: Workday, Greenhouse, Lever, Ashby and more.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run, Dec 12, 2026: 500 jobs from the Figma and Stripe career sites (Greenhouse). Fee range from upwork.com recruiter fee guide.\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelance recruiting",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "This Figma sales job was posted in November twenty twenty four. Seven hundred seventy one days later, it's still up.",
+      "kicker": "Freelance recruiting lead",
+      "count": {
+        "from": 0,
+        "to": 771,
+        "format": "int"
+      },
+      "line": "days a Figma sales job has stayed posted"
+    },
+    {
+      "type": "cards",
+      "vo": "Figma London, open since January twenty twenty five. Stripe Chicago, since December twenty twenty five. Roles like these are freelance recruiting leads.",
+      "cards": [
+        {
+          "name": "Figma Berlin",
+          "amount": "Since Nov 2024",
+          "meta": "Account Executive, Mid-Market",
+          "extra": "still listed Dec 12, 2026"
+        },
+        {
+          "name": "Figma London",
+          "amount": "Since Jan 2025",
+          "meta": "Account Executive, Mid-Market",
+          "extra": "still listed Dec 12, 2026"
+        },
+        {
+          "name": "Stripe Chicago",
+          "amount": "Since Dec 2025",
+          "meta": "Account Executive, Commercial (Hunter)",
+          "extra": "still listed Dec 12, 2026"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "My Apify actor pulled five hundred jobs from both career sites in one run, each with its posting date.",
+      "count": {
+        "from": 0,
+        "to": 500,
+        "format": "int"
+      },
+      "line": "jobs from Figma + Stripe in one run",
+      "chips": [
+        "Title",
+        "Department",
+        "Location",
+        "Date posted",
+        "Apply link"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Agency recruiters typically charge eighteen to twenty five percent of first year salary. Your offer: candidates for the roles open longest.",
+      "title": "Recruiter fee: 18-25%",
+      "tags": [
+        "Roles open longest",
+        "Sales roles",
+        "Send candidates"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "recruiting",
+    "recruiter",
+    "sidehustleideas"
+  ]
+}

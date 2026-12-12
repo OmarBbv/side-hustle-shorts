@@ -1,0 +1,111 @@
+{
+  "id": "reviews-20261212",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "5 of 15 fresh Snapchat reviews were 1-star. Zero replies. Sell the fix #shorts",
+  "description": "Side hustle idea: a review reply service for small app developers. In 15 fresh Snapchat reviews from one run, 5 were 1-star and none had a developer reply. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor returns App Store and Google Play reviews with stars, topics, app version and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Snapchat (Google Play, US and UK), Dec 12, 2026, from the App Store & Google Play Review Monitor on Apify. AppFollow price from appfollow.io (Dec 2026, monthly billing).\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "snapchat",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "sidehustleideas",
+    "appdeveloper",
+    "appmarketing"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Fifteen fresh Snapchat reviews. Five were one star. Not one had a developer reply.",
+      "kicker": "15 fresh Snapchat reviews",
+      "count": {
+        "from": 0,
+        "to": 5,
+        "format": "int"
+      },
+      "line": "one-star reviews, zero replies"
+    },
+    {
+      "type": "cards",
+      "vo": "A one star review, a two star ads complaint, a four star UX note. All unanswered.",
+      "cards": [
+        {
+          "name": "1-star review",
+          "amount": "1★",
+          "meta": "US · v14.36.0.53",
+          "extra": "No reply"
+        },
+        {
+          "name": "Ads complaint",
+          "amount": "2★",
+          "meta": "Topic: ads · v14.36.0.53",
+          "extra": "No reply"
+        },
+        {
+          "name": "UX note",
+          "amount": "4★",
+          "meta": "Topic: UX · v14.36.0.53",
+          "extra": "No reply"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One run pulled four hundred rows from the US and UK, with stars, topics and reply status.",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "review rows in one run",
+      "chips": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppFollow starts at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Review monitoring",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Sell small app developers one star alerts, reply drafts and a daily summary with duplicates removed.",
+      "title": "Sell this",
+      "tags": [
+        "1-star alerts",
+        "Reply drafts",
+        "Daily summary",
+        "Duplicates removed"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
