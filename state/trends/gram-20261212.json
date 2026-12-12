@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "Stop scrolling if you still see ads on your iPhone",
+   "why": "It names a pain most viewers have and fits the 'question your video will answer' style of opener"
+  },
+  {
+   "template": "Your iPhone has a setting that [does X], and almost nobody uses it",
+   "why": "It opens a curiosity gap, and the payoff (the setting) comes right after the hook"
+  },
+  {
+   "template": "Turn this off on your iPhone right now",
+   "why": "Urgent privacy wording, with the Settings screen already open so the promise looks real"
+  },
+  {
+   "template": "This might be the craziest iPhone privacy trick I've found",
+   "why": "This wording is used on real #iphonehacks / #iphonetricks videos. It promises a surprise and leaves a question open"
+  },
+  {
+   "template": "3 iPhone apps I'd install before your next flight",
+   "why": "A numbered list with a countdown keeps people watching through to number 1, and the travel angle makes offline viewing relevant"
+  },
+  {
+   "template": "Did you know your iPhone can [result]?",
+   "why": "Proven 'Did you know' wording on #iphonetips videos. It's low-friction and makes people want to share it"
+  },
+  {
+   "template": "Watch: zero ads on the same website. Here's how",
+   "why": "Shows the end result (before/after) in the first frame, which is a recommended hook pattern"
+  },
+  {
+   "template": "You're browsing wrong on iPhone if you don't do this",
+   "why": "A surprising, against-the-grain claim. People stay to check it, and some comment to argue, which helps reach"
+  }
+ ],
+ "formats": [
+  "Screen-record teacher: on-screen hook text with the setting already open → 3–5 fast taps with zoom-ins → result → 'part 2?' ending (voiceover or captions)",
+  "Before/after split: page full of ads or pop-ups (0–2s) → turn on the app/blocker (2–8s) → same page clean (8–15s) → one-line how-to in the caption",
+  "Countdown list: 'X hidden iPhone features' with a number label for each item, 3–5s per item, best one saved for last, ending that loops back to item 1",
+  "Problem → app demo: relatable pain shown in text (no signal on a flight or commute, private tabs anyone can see) → 20s recording of the app solving exactly the problem the caption names → soft CTA"
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "first_second": "Show the result or the open setting immediately, not an intro or logo, with bold on-screen text stating the promise (e.g., an ad-filled page next to a clean one) and a cut or tap already happening",
+ "retention": [
+  "Stack 3+ quick actions in the first 2–3 seconds and cut on every tap so the pace signals 'no wasted time'",
+  "Deliver the hook's promise within a few seconds after the 3-second mark, then use a numbered countdown or progress label to carry viewers to the end",
+  "Zoom or circle every tap target and caption each step, since many people watch muted and need to follow exactly",
+  "Save the best tip or the final 'clean' result for last and end with a seamless loop or a 'part 2' open loop"
+ ],
+ "topics": [
+  "Privacy settings to turn off right now (tracking, location, analytics)",
+  "Blocking ads in Safari and inside apps, comparing free vs paid blockers honestly",
+  "Private browsing: locked private tabs, browsers with no history, tracker blocking",
+  "Watching videos offline for flights and commutes (show only your own or licensed content)",
+  "Hidden features in the latest iOS update and lesser-known gestures",
+  "Multitasking tricks like picture-in-picture and second-screen viewing"
+ ],
+ "hashtags": [
+  "iphonetricks",
+  "iphonetips",
+  "iphonetipsandtricks",
+  "iphonehack",
+  "techtok",
+  "techtips",
+  "adblocker",
+  "iphone"
+ ],
+ "avoid": [
+  "Showing other creators' videos, movies or music being downloaded or saved. It's a copyright and platform-rules risk, so demo with your own clips",
+  "Reposting the same recording, recycled footage or another platform's watermark, which reads as unoriginal and limits reach",
+  "Slow intros, logos or 'hey guys' before the payoff, and a hard 'download now' pitch in the first seconds",
+  "Overclaiming (e.g., 'blocks every ad everywhere'). Real blocker demos admit it doesn't work in every app, and false claims bring backlash in the comments"
+ ],
+ "evidence": [
+  {
+   "claim": "A Nov 2026 roundup lists the 'screen-record teacher' as a viral faceless archetype: phone capture with voiceover teaching one setting or shortcut. It notes that viewers comment asking for part 2 and that it suits tech tips.",
+   "source": "https://www.viibeo.com/blog/best-faceless-tiktok-accounts-2026"
+  },
+  {
+   "claim": "A faceless guide from about Aug 2026 says screen recordings convert best per view for app promotion. It recommends a ~20-second recording of the app solving exactly the problem the caption names.",
+   "source": "https://reelflood.com/blog/faceless-tiktok-account-guide-2026"
+  },
+  {
+   "claim": "Revid's analysis of 176,367 TikToks (Nov 2026) found median views of 58K–76K in every length bucket, so delivering one idea in the shortest length matters more than hitting a magic length. A separate 2026 guide (quso.ai) suggests starting at 21–34 seconds.",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "Hootsuite's 2026 algorithm guide (Nov 2026) recommends hooking in the first 3 seconds with a question the video answers, a timer or countdown overlay, or a quick preview of the end result.",
+   "source": "https://blog.hootsuite.com/tiktok-algorithm/"
+  },
+  {
+   "claim": "A Nov 2026 hooks guide advises stacking three or more quick actions in the first 2–3 seconds and cutting on every movement to signal pace.",
+   "source": "https://www.creatorsjet.com/blog/tiktok-hooks"
+  },
+  {
+   "claim": "TikTok's own pages show #iphonetricks with about 8.6B views (all-time, not just the last 3 months). Videos tagged #iphonehacks, such as one from Alex EZ Tech Tips, use 'craziest iPhone privacy trick' hooks with #iphonetips #iphonetricks #iphonetipsandtricks.",
+   "source": "https://www.tiktok.com/tag/iphonehacks?lang=en"
+  }
+ ],
+ "notes": "The evidence is thinner than you asked for. I hit the search tool's limit before finding named viral videos from the last 3 months with view counts, so the evidence is mostly dated 2026 strategy articles plus all-time hashtag figures. The hashtags and hooks come from TikTok tag pages without dates, so check them against what's currently trending in TikTok's Creative Center before relying on them."
+}
