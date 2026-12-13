@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Stop scrolling if you still watch ads on your iPhone",
+   "why": "It names exactly who the video is for and a problem they have every day. One 2026 hook library says hooks that call out a specific person scored best for retention."
+  },
+  {
+   "template": "Three iPhone tricks Apple won't tell you (iOS 26)",
+   "why": "The video promises a set number of tips, which hints at a payoff at the end, and the 'secret' angle adds curiosity. Versions of this show up across the top #iphonetricks / #ios26 videos."
+  },
+  {
+   "template": "This might be the craziest iPhone privacy trick I've found 👀",
+   "why": "Privacy and surprise together. Alex EZ Tech Tips uses this exact line, and it fits private browsers well."
+  },
+  {
+   "template": "This means your iPhone is being tracked…",
+   "why": "It creates worry, then the video fixes it. It works well as a lead-in to a private browser or tracker blocker. Only make claims the app can actually back up."
+  },
+  {
+   "template": "iPhone settings you need to change RIGHT NOW",
+   "why": "It sounds urgent, people save it as a checklist, and it gives you a natural spot to show the app as the last step."
+  },
+  {
+   "template": "Going on a flight? Do this before you lose signal",
+   "why": "A real situation (flights, the subway, no data) sets up saving your own or permitted videos to watch offline, and it ties in with holiday travel in December."
+  },
+  {
+   "template": "Your iPhone can do ALL of this… if you know where to look",
+   "why": "It promises a lot of tips in one video, so people tend to watch through all of them and rewatch."
+  },
+  {
+   "template": "Did you know your iPhone can [unexpected result]? 🤯",
+   "why": "Show the result before you explain it. The 2026 hook guides keep finding that opening on the transformation holds early viewers better."
+  }
+ ],
+ "formats": [
+  "Screen recording with a numbered list: hook text over the end result (0–1s), then 3–5 tips at about 3–5s each with tap highlights and zooms, with the app as the strongest last tip and a 'Follow for part 2' line.",
+  "Problem then fix: a screen recording of the pain point (ad pop-ups, pages tracking you, a video stuck buffering with no signal), then 'here's the fix', the app setup in 3 taps, a quick before/after, and a loop back to the start.",
+  "Photo slideshow: about 9 static screenshots (hook slide, 5–7 steps or settings, a proof slide, 'app name in comments'). This is the strongest faceless format for app marketing, and people save these.",
+  "Numbered series: 'iPhone tricks pt. 47', with the same opening card, music style and text layout every time, so returning viewers recognize it and binge it."
+ ],
+ "length_sec": [
+  15,
+  45
+ ],
+ "first_second": "Show the result on screen right away, with no intro, logo or 'hey guys'. Put large hook text in the top-middle safe zone over a zoomed-in, already-moving screen recording (ads disappearing, an Incognito-style screen, a downloaded video playing in airplane mode), so the viewer sees the payoff before you explain it.",
+ "retention": [
+  "Count it down out loud and on screen ('3 tips, the last one is the best') and save the strongest tip, usually the app, for last so people watch to the end.",
+  "Change something every 1–2 seconds: zoom, tap highlight, new text or a jump cut. Stacking several quick actions in the first 2–3 seconds tells viewers the video won't waste their time.",
+  "Make it loop: the last frame should match the first (the same 'before' screen), so people watch again without noticing. Viewers rewatching is now a ranking signal.",
+  "Put a CTA such as 'comment APP and I'll reply with the name' or 'save this for your next flight' near the end, not the start. It brings in comments and saves without causing people to drop off early."
+ ],
+ "topics": [
+  "Hidden iOS 26 features and settings people don't know about (on-device privacy, Safari tweaks)",
+  "'Your iPhone is tracking you': turn off trackers, plus a private browser app as the upgrade",
+  "No more ads in Safari: built-in tricks like Reader mode and Hide Distracting Items, then a content blocker app",
+  "Getting ready for holiday travel: save your own or permitted videos and podcasts to watch offline on flights",
+  "New iPhone 17 owner setup: 'settings to change on day one' (timely for gifts over the holidays)",
+  "Battery and storage fixes that bring in apps naturally (blocking ads uses less data and battery)"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonetipsandtricks",
+  "iphonehack",
+  "ios26",
+  "techtok",
+  "apple",
+  "iphone17"
+ ],
+ "avoid": [
+  "Claims you can't back up or that mislead people ('see someone's deleted texts', 'your iPhone is hacked'), or pushing people to download copyrighted videos from YouTube or TikTok. These can be reported, restricted, or break app store and TikTok rules.",
+  "Reusing other creators' screen recordings, reposting watermarked clips, or using templates that don't change. Unoriginal content gets less reach, so record your own screen every time.",
+  "Slow intros, logos, or showing the app name or price before you show the result. Viewers who leave in the first 3 seconds hurt how widely the video gets shown.",
+  "Blocks of generic hashtags (#fyp #viral #foryou ×10) instead of searchable keywords. Put 'iPhone ad blocker' or 'private browser iPhone' in the on-screen text, the caption and what you say aloud, because a lot of these videos are found through search."
+ ],
+ "evidence": [
+  {
+   "claim": "Captions and hooks on the #iphonetrick hashtag page include 'four iOS26 tips no one knows about' and 'five iPhone tricks Apple won't tell you!', tagged #iphonetricks #ios26 #apple #iphonetips. Note: the hashtag page did not show view counts for each video.",
+   "source": "https://www.tiktok.com/tag/iphonetrick?lang=en"
+  },
+  {
+   "claim": "Alex EZ Tech Tips uses privacy hooks like 'This might be the craziest iPhone privacy trick I've found 👀' with #iphonetips #iphonetricks #iphonehack #iphonetipsandtricks.",
+   "source": "https://www.tiktok.com/tag/iphonehacks?lang=en"
+  },
+  {
+   "claim": "A 2026 TikTok algorithm write-up (published around August 2026) says TikTok now favors about 70% completion and a 15–20% rewatch rate. This is a third-party estimate, not an official TikTok figure.",
+   "source": "https://celebfactory.com/articles/tiktok-algorithm-update-how-one/"
+  },
+  {
+   "claim": "A November 2026 guide recommends 7–15 seconds for the most looping and 30–60 seconds for most educational content.",
+   "source": "https://blitzcutai.com/blog/how-long-should-tiktok-videos-be"
+  },
+  {
+   "claim": "A November 2026 hooks guide recommends stacking three or more quick actions in the first 2–3 seconds and cutting on every movement.",
+   "source": "https://www.creatorsjet.com/blog/tiktok-hooks"
+  },
+  {
+   "claim": "Faceless pages using screen recordings, on-screen text and voiceovers are described (October 2026) as some of the fastest-growing accounts. Note: a separate guide from about mid-2026 called the 9-slide photo slideshow the strongest faceless format for software apps.",
+   "source": "https://www.godsnearth.com/blogs/news/how-to-start-a-faceless-tiktok-account-in-2026-without-ever-showing-your-face"
+  }
+ ]
+}
