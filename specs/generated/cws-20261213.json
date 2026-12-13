@@ -1,0 +1,95 @@
+{
+  "id": "cws-20261213",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "A 1.92-star VPN extension with a public dev email. Here's the side hustle #shorts",
+  "description": "Side hustle idea: offer small fixes to Chrome extension developers whose users are unhappy, such as bug fixes, better store pages and translations. My Apify actor searches the Chrome Web Store by keyword and returns each extension's rating, rating count, website and the developer's public email.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 13, 2026, keyword \"vpn\" (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone. No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "vpn",
+    "lead generation",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "leadgeneration"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "This VPN extension has three thousand six hundred forty four ratings, averaging one point nine two stars. And the developer's email is public.",
+      "kicker": "VPN Unlimited · Chrome Web Store",
+      "count": {
+        "from": 0,
+        "to": 3644,
+        "format": "int"
+      },
+      "line": "ratings · 1.92★ average · email public"
+    },
+    {
+      "type": "stat",
+      "vo": "One run with the keyword VPN returned thirty extensions, each with ten thousand plus users and a public developer email.",
+      "count": {
+        "from": 0,
+        "to": 30,
+        "format": "int"
+      },
+      "line": "VPN extensions with public emails",
+      "chips": [
+        "keyword: vpn",
+        "10K+ users each",
+        "email listed",
+        "rating + website"
+      ]
+    },
+    {
+      "type": "cards",
+      "vo": "Sort by rating. VPN Unlimited, Global VPN Theme and Troywell VPN Lite all sit under two and a half stars.",
+      "cards": [
+        {
+          "name": "VPN Unlimited",
+          "amount": "1.92★",
+          "meta": "3,644 ratings",
+          "extra": "support email listed"
+        },
+        {
+          "name": "Global VPN Theme",
+          "amount": "2.03★",
+          "meta": "301 ratings",
+          "extra": "last updated 2020"
+        },
+        {
+          "name": "Troywell VPN Lite",
+          "amount": "2.41★",
+          "meta": "184 ratings",
+          "extra": "support email listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Read the low reviews, find the repeated complaint, and pitch one small paid fix: a bug, a store page, or a translation.",
+      "title": "Pitch one small fix",
+      "tags": [
+        "Bug fix",
+        "Store page",
+        "Translation"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}
