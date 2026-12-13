@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Local businesses near you will pay for this, and you can do it from a laptop",
+   "why": "It names the buyer and the deliverable right away. Viewers want concrete, specific value, not vague claims."
+  },
+  {
+   "template": "I tested [viral side hustle] for 30 days. Here are the real numbers",
+   "why": "Testing and debunking hype is a strong angle right now. Real numbers on screen build trust and get saves."
+  },
+  {
+   "template": "Stop scrolling if you can use Google Sheets",
+   "why": "It calls out a specific audience and a skill they already have. It works when the payoff comes right after."
+  },
+  {
+   "template": "This is the exact message I send to a dentist who has no website",
+   "why": "It starts in the middle of the action with something specific people can copy, which drives saves and shares."
+  },
+  {
+   "template": "Most of the side hustles going viral right now are a lie. This one isn't (and here's why)",
+   "why": "It plays on curiosity and the current backlash against hype, and sets up a clear payoff."
+  },
+  {
+   "template": "[Business type] with 4.8 stars but no website: here's what that means for you",
+   "why": "It opens on a striking image (a Maps listing) and puts the stakes on screen in the first frame."
+  },
+  {
+   "template": "3 boring services small businesses pay for. #1 takes 20 minutes",
+   "why": "A numbered list with an open loop. 'Boring' feels believable and goes against the usual hype."
+  },
+  {
+   "template": "Here's what [number] cold emails actually got me (screen recording)",
+   "why": "It promises proof, and the number keeps people watching to the result."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook over the result screen (0-2s) → 3-4 fast steps with on-screen numbers → reveal the result → loop back to the first frame",
+  "Hype test/debunk: '[hustle] went viral' clip or text → what it really cost (time + money) → honest verdict tier (S-D) → 'save this before you try it'",
+  "Ranked list: 'X services local businesses pay for, ranked' → each item gets one caption line, a difficulty score and a deliverable → best one last",
+  "Copy-my-template: show the outreach message, sheet or prompt on screen → explain each line → CTA to comment a keyword for the template (pull search-term keywords into the caption)"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "The first frame has to be the hook itself: the specific result, screen or number shown big, with the voiceover already mid-sentence on the payoff. No logo, no fade, no 'hey guys', no context-setting. Vertical, sharp, with no letterbox bars.",
+ "retention": [
+  "Add a visual or audio change every 2-3 seconds (zoom, number counter, cursor highlight, sound hit)",
+  "Open a loop early ('step 3 is the one nobody does') and only pay it off in the last 3 seconds",
+  "Write the last line so it leads back into the first frame, which makes the video loop and replay",
+  "Change up your hook structure between uploads. Regular viewers learn the same pattern and swipe past it on reflex"
+ ],
+ "topics": [
+  "Honest tests and debunks of viral side hustles: real hours, costs and results",
+  "Faceless content and digital marketing as a service for small businesses",
+  "AI-assisted services sold to local businesses (websites, review replies, simple automations)",
+  "Lead generation from Google Maps / local listings: finding businesses with gaps",
+  "Freelancing skills that use spreadsheets and data (cleaning, dashboards, lead lists)",
+  "Beginner, from-home, low-startup-cost service ideas with realistic expectations"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustleideas",
+  "makemoneyonline",
+  "extraincome",
+  "sidehustlesforbeginners",
+  "facelessincome",
+  "moneytok",
+  "makemoneyfromhome2026"
+ ],
+ "avoid": [
+  "Income promises or 'passive income' hype. Side hustle is flagged as the most common term in misleading TikTok finance content, and the FTC is targeting influencers who promote income opportunities",
+  "Stock footage plus music with no original value or real proof (low-effort 'automation' content)",
+  "Slow intros, low-resolution or blurry uploads, and horizontal crops with letterbox bars",
+  "Optimizing for likes over saves, shares and completion. In 2026 TikTok puts more weight on completion and tests videos on followers first"
+ ],
+ "evidence": [
+  {
+   "claim": "Six side hustles featured in YouTube Shorts had more than 68M combined views as of 2026-09-15. The faceless 'Shorts automation' example ranked D tier, with about 94K views reported to have earned about $17",
+   "source": "https://selfmadesuccess.com/viral-side-hustles-ranked/"
+  },
+  {
+   "claim": "Across 176,367 TikToks (Oct 2025-Oct 2026), every length bucket had a median of 58K-76K views. The median TikTok with 100M+ views is 22s. Suggested Shorts length is about 45s",
+   "source": "https://www.revid.ai/blog/what-is-the-best-video-length"
+  },
+  {
+   "claim": "Most high-retention Shorts are 20-35s. Big drop-offs come from slow openings, logo cards and reusing the same hook structure every upload",
+   "source": "https://slushybros.com/how-to-improve-youtube-shorts-retention/"
+  },
+  {
+   "claim": "Retention fixes: make the first frame the hook, add a beat every 2-3s, and write endings that loop back to the start",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "Shorts views are up 127% year over year, and more than 6 in 10 organic YouTube views now come from the Shorts feed (Metricool 2026 study)",
+   "source": "https://metricool.com/faceless-youtube-channel/"
+  },
+  {
+   "claim": "Since early 2026, TikTok tests videos on followers before pushing them to the For You page, and it weights completion rate more heavily",
+   "source": "https://socialday.live/features/tiktoks-follower-first-algorithm-is-quietly-killing-reach-for-creators-with-dise"
+  }
+ ]
+}
