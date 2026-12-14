@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "hook": "If you have an iPhone, change this setting right now",
+   "why": "Direct callout plus urgency. It's a common opener on #phonetip and #iphonetricks videos, and anyone with an iPhone feels it applies to them."
+  },
+  {
+   "hook": "This means your iPhone is being tracked",
+   "why": "Privacy fear starts an open loop, and it leads naturally into a private browser or ad blocker demo. Seen recently under #iphonetricks."
+  },
+  {
+   "hook": "Apple never told you about this hidden feature",
+   "why": "Promises insider 'secret' knowledge. Hidden-feature videos are still being written up by tech news sites (UNILAD Tech, Dec 8 2026)."
+  },
+  {
+   "hook": "Turn off these settings on your iPhone 18 Pro",
+   "why": "Names the current model, so it rides new-iPhone search traffic. @rominagafur's iPhone 18 Pro settings video got about 62K likes."
+  },
+  {
+   "hook": "4 iPhone tricks on iOS 26 you didn't know",
+   "why": "The number tells viewers how long it will take and gets them to watch to the end. @neobyte76's '4 unknown tips' iOS 26 video got about 65K likes."
+  },
+  {
+   "hook": "Stop letting websites spam you with pop-ups — watch this",
+   "why": "Opens with a familiar annoyance. Show the bad pop-up page first, then the clean version with ads blocked."
+  },
+  {
+   "hook": "Going on a flight? Do this before you lose signal",
+   "why": "A real situation with a deadline, which suits holiday travel. Sets up saving articles or videos to watch offline."
+  },
+  {
+   "hook": "Double-tap the back of your iPhone and watch what happens",
+   "why": "Tells viewers to try something while they watch, so the payoff comes right after it. Fits Back Tap, Shortcuts and privacy-screen tricks."
+  }
+ ],
+ "formats": [
+  "Settings walkthrough: hook text over the Settings screen (0-2s) → tap path shown with a zoom or red circle → before/after result → 'save this' CTA",
+  "Pain → fix demo: screen recording of a cluttered site with pop-ups or tracking warnings (0-3s) → open the app or extension → same page clean → one line on the app's name/purpose",
+  "Numbered list: 'X iPhone tricks on iOS 26' → 3-5 quick tips of about 5s each → best tip saved for last, teased at the start",
+  "Comment reply: reply-to-comment sticker ('how do I block ads?') → fast screen-recorded answer → ask for the next question in comments"
+ ],
+ "length_sec": [
+  20,
+  35
+ ],
+ "first_second": "Show the payoff or the problem on screen right away, with large keyword-rich hook text (e.g., 'Block ads in Safari') and a spoken hook of 6-12 words starting on frame 1. No intros, logos or home-screen idling.",
+ "retention": [
+  "Tease the best tip at the start ('#3 is the one everyone saves') and show it last",
+  "Cut or zoom every 1-2 seconds; trim typing and loading, and circle or arrow each tap",
+  "Show the before state long enough to frustrate viewers, then a fast after reveal; keep the final result on screen 1-2s so the loop restarts cleanly",
+  "End mid-thought or with 'save this before you need it' instead of a goodbye, which helps rewatches and saves (a signal reported to matter more in 2026)"
+ ],
+ "topics": [
+  "Privacy: 'your iPhone is being tracked' settings, private browsing, a hidden privacy screen (Reduce White Point + Shortcut)",
+  "Blocking Safari ads and pop-ups, plus stopping in-app ads from opening Safari",
+  "Hidden iOS 26 features, such as the new power-off control in Control Center",
+  "iPhone 18 Pro setup: settings to turn off and camera settings",
+  "Offline prep for travel or holidays: Reading List, offline downloads in apps that allow them, saving your own videos",
+  "Shortcuts and Back Tap automations that make 'secret buttons'"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "iphone18pro",
+  "privacy"
+ ],
+ "avoid": [
+  "Reposting watermarked clips from other creators or reused footage; record your own screen on the current iOS version",
+  "Opening like an ad ('Download this app now') before showing any value; lead with the fix and mention the app as the tool",
+  "Promoting downloads of copyrighted or platform-protected videos, or misleading claims such as 'blocks all ads in every app'; frame offline saving around content you own or apps that allow downloads",
+  "Vague captions with only #fyp/#viral; write the caption as a search phrase (e.g., 'how to block ads in Safari on iPhone') and repeat the keyword in on-screen text"
+ ],
+ "evidence": [
+  {
+   "claim": "Hidden iPhone feature videos are still getting news coverage: a TikTok showing a new Control Center power-off method was reported on 2026-12-08.",
+   "source": "https://www.uniladtech.com/news/tech-news/iphone-users-discover-button-hiding-unlocks-shut-down-device-676746-20261208"
+  },
+  {
+   "claim": "@rominagafur's iPhone 18 Pro settings video got about 62.4K likes using #iphone #iphonetips #iphonehacks (TikTok discover page updated 2026-10-05).",
+   "source": "https://www.tiktok.com/discover/phone-tips-tricks"
+  },
+  {
+   "claim": "@amaspann.ai posted a hidden privacy screen trick (Reduce White Point + Shortcut) in late Nov 2026. @neobyte76's '4 unknown tips' iOS 26 video got about 65.4K likes, though the page was indexed around mid-2026, so that example is older than 3 months.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "Guide dated Aug 26, 2026: screen recordings convert best per view; recommends a ~20-second recording of the app solving the problem named in the caption.",
+   "source": "https://reelflood.com/blog/faceless-tiktok-account-guide-2026"
+  },
+  {
+   "claim": "Hooks should land within 3 seconds: a spoken line of 6-12 words plus on-screen text short enough to read at a glance.",
+   "source": "https://www.fastlane.ai/blog/tiktok-hooks"
+  },
+  {
+   "claim": "TikTok's systems read captions, spoken audio and on-screen text; advice is to write captions like search queries rather than witty one-liners.",
+   "source": "https://rankfactory.co/articles/tiktok-algorithm-updates-2026-what-actually-changed-and-how-to-adapt/"
+  }
+ ]
+}
