@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you can [simple skill, e.g. use Google Maps], you can sell [service] to [business type].",
+   "why": "It speaks to one type of viewer and makes the skill sound easy to start. Hook guides for 2026 say naming a specific situation works better than a broad 'if you're a creator'."
+  },
+  {
+   "template": "This [local business type] near me has no [website / Google reviews reply / booking link]. Here's what I'd pitch them.",
+   "why": "Shows a real problem on screen right away, so it reads as proof instead of a claim. It also fits the faceless screen-recording style."
+  },
+  {
+   "template": "Stop [common beginner habit, e.g. cold DMing 'need a website?'] if you want clients to actually reply.",
+   "why": "The 'Stop [habit] if you want [result]' warning shows up in current hook libraries. It tells the viewer they may be doing something wrong."
+  },
+  {
+   "template": "I found [number] businesses in [city] missing [X] in [time]. Here's the exact search.",
+   "why": "A specific number and time make it concrete, and putting numbers on screen suits voiceover videos."
+  },
+  {
+   "template": "What a [freelancer type] actually charges for [one deliverable], broken down.",
+   "why": "Viewers are curious about real pricing, which lead to comments and saves. Show costs and pricing logic, not earnings promises."
+  },
+  {
+   "template": "You've been told [common side hustle advice]. Here's what actually happens when you try it.",
+   "why": "This contrarian hook sets up a question that only the ending answers, so people keep watching."
+  },
+  {
+   "template": "3 things I'd tell myself before my first [freelance client / lead list sale]. The third one cost me time.",
+   "why": "A numbered list with a teased last point pulls viewers through to the end."
+  },
+  {
+   "template": "How I'd pitch a [business type] that has never heard of me.",
+   "why": "It promises a step-by-step method. Practical how-to videos get saved, and saves count as a strong signal."
+  }
+ ],
+ "formats": [
+  "Screen-recorded walkthrough: hook text over a Google Maps/search result → voiceover finds the gap → 3 quick steps on screen → a tool or template result → a closing line that loops back to the first frame.",
+  "Numbers breakdown: big on-screen figure (hours, cost, price, lead count) → voiceover explains where each number comes from → what the risk or effort is → a question to the viewer to get comments.",
+  "Tier list or ranking: 'side hustles for [type of person] ranked' → each tier gets 3–5 seconds with a reason → the top pick is saved for last → 'which one would you pick?'",
+  "Mistake/myth teardown: 'Stop doing X' → a short example of the bad pitch or DM → the fixed version shown side by side → one-line takeaway on screen."
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "The first frame is the hook: bold text with a specific number or situation, the voiceover starts with no intro, and something visibly changes in frame 1 (zoom, cursor click, a number appearing). No logo, greeting or empty screen.",
+ "retention": [
+  "Add a visual or audio change every 2–3 seconds: zoom, highlight, number counting up, cut to a new screen.",
+  "Open a question in the hook and only answer it in the last 3–5 seconds, e.g. 'the third one is the one that works'.",
+  "Write the last line so it leads back into the first line, which encourages replays and loops.",
+  "Put captions and numbers on screen throughout so people watching muted can follow, and drop any setup sentence that doesn't add a step or a number."
+ ],
+ "topics": [
+  "Finding local businesses with missing basics (no website, unanswered reviews, no booking link) and how to pitch fixing it",
+  "Small AI setups sold to small businesses, like chatbots or automated FAQ/booking replies",
+  "Building and selling simple lead lists or lead research for a specific niche (ethical sourcing, no spam)",
+  "Tier lists and honest reviews of AI side hustles, including what's oversold",
+  "Freelance pricing and pitching breakdowns: real cost, time and effort for one deliverable",
+  "Faceless content and short-video services for local businesses (captions, editing, posting) as a service to sell"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustleideas",
+  "makemoneyonline",
+  "moneytok",
+  "freelancing",
+  "smallbusinessowner",
+  "leadgeneration",
+  "aitools"
+ ],
+ "avoid": [
+  "Reposting the same file across platforms or recycling near-duplicate videos. TikTok's originality signals now cut distribution for repurposed content.",
+  "Income claims, screenshot-of-earnings 'guaranteed income' angles, or passive-income promises. They draw scrutiny and erode trust; stick to process and method.",
+  "Slow intros (greeting, 'so today...', logo) or a static first frame, which cause the drop-off between seconds 1 and 3.",
+  "Undisclosed realistic AI visuals or voice clones of real people, plus too many generic tags (#fyp #viral) instead of 3–5 niche tags."
+ ],
+ "evidence": [
+  {
+   "claim": "Current TikTok side-hustle videos use #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas. Example: @businessmindset543's 'Best Side Hustles to Make Money in 2026' on TikTok's trending side-hustle hashtag page (updated 2026-10-19, 75.5K shown).",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Shorts under 15 s get about 1.08x the views of similar Shorts; 90 s–3 min works only for full stories (Virlo data, updated Nov 20, 2026). Another 16,537-video study found 16–30 s had the highest median views.",
+   "source": "https://virlo.ai/data/how-long-should-a-youtube-short-be"
+  },
+  {
+   "claim": "Hook types worth testing: an open question, a specific number (time or cost), and a visual change in the first second so the frame doesn't feel static.",
+   "source": "https://blog.lunabloomai.com/how-to-go-viral-on-youtube-shorts/"
+  },
+  {
+   "claim": "Hooks currently being copied include 'How I'd pitch a brand that has never heard of me' and 'Stop [habit] if you want [result]'.",
+   "source": "https://www.creatorsjet.com/blog/tiktok-hooks"
+  },
+  {
+   "claim": "TikTok added a Manage Topics setting so users can see less AI-generated content and requires labels on realistic AI content; recycled posts get less reach.",
+   "source": "https://somin.ai/blog/social-media-algorithm-changes-2026-what-drives-organic-reach/"
+  },
+  {
+   "claim": "A September 2026 AI side-hustle tier list from an agency operator (X) puts AI small-business consulting in B tier and calls it arbitraging an information gap. This is the selling-services-to-small-businesses angle.",
+   "source": "https://x.com/aiedge_/status/2098214967627665444"
+  }
+ ],
+ "notes": "My search tool hit its usage limit before I could run searches specific to lead-gen and local-business accounts, so I couldn't confirm named competitor accounts beyond @businessmindset543 or exact view counts on individual videos. The topics, hooks and hashtags are partly informed estimates, not all directly sourced: 4 of the 8 hashtags (freelancing, smallbusinessowner, leadgeneration, aitools) and most of the 6 topics don't appear in any source. Sources also disagree on length (one study found 11–20 s strongest, another says 30–60 s), so 20–45 s is a compromise for voiceover breakdowns. Check these by searching the hashtags and keywords directly in TikTok and Shorts."
+}
