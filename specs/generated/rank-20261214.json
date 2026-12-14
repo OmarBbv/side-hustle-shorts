@@ -1,0 +1,95 @@
+{
+  "id": "rank-20261214",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "NordVPN ranks #8 for vpn in the US but #12 in Germany. Sell that report #shorts",
+  "description": "Side hustle idea: country-by-country keyword rank reports for app developers (ASO). ASO tools like AppTweak start at $79/month. My Apify actor checks where any app ranks for each keyword on the App Store and Google Play, in any country, with rank changes and the top competitors.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 14, 2026 (Google Play, keyword \"vpn\", US, UK and Germany). AppTweak price from apptweak.com (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "google play",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "appmarketing",
+    "indiedev"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "NordVPN ranks twelfth for VPN in Germany on Google Play. If you can type one keyword, you can sell this report.",
+      "kicker": "One keyword · Germany",
+      "count": {
+        "from": 0,
+        "to": 12,
+        "format": "int"
+      },
+      "line": "NordVPN's Google Play rank for \"vpn\" in Germany"
+    },
+    {
+      "type": "cards",
+      "vo": "Same keyword: eighth in the US, eighth in the UK, twelfth in Germany. You also see the top five competitors.",
+      "cards": [
+        {
+          "name": "NordVPN · US",
+          "amount": "#8",
+          "meta": "keyword: vpn · Google Play",
+          "extra": "#1 VPN - Super Unlimited Proxy"
+        },
+        {
+          "name": "NordVPN · UK",
+          "amount": "#8",
+          "meta": "keyword: vpn · Google Play",
+          "extra": "#1 Secure VPN"
+        },
+        {
+          "name": "NordVPN · Germany",
+          "amount": "#12",
+          "meta": "keyword: vpn · Google Play",
+          "extra": "out of the top 10"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppTweak starts at seventy nine a month. This actor charges a fifth of a cent per rank check.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Sell app developers a weekly report: rank per country, who beats them, and when they drop out of the top ten.",
+      "title": "Sell this",
+      "tags": [
+        "Rank per country",
+        "Top 5 competitors",
+        "Top 10 drop alerts",
+        "Weekly report"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "reviews-20261214",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "I pulled 400 Canva reviews in one run. Sell the summary to app devs #shorts",
+  "description": "Side hustle idea: if you can read app reviews, you can sell a review summary and reply-draft service to small app developers. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor returns App Store and Google Play reviews with stars, topics, app version and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Canva (Google Play, US and UK), Dec 14, 2026, via my Apify actor. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "canva",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "appdeveloper",
+    "sidehustleideas"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Four hundred Canva reviews in one run. If you can read reviews, you can sell the summary to small app developers.",
+      "kicker": "If you can read reviews...",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "Canva reviews in one run"
+    },
+    {
+      "type": "vs",
+      "vo": "Review tools like AppFollow start at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Review monitoring",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Each row shows stars, topics and app version. This one star review flagged an update and the user experience.",
+      "cards": [
+        {
+          "name": "5-star review",
+          "amount": "5★",
+          "meta": "Version 2.391.0",
+          "extra": "Positive"
+        },
+        {
+          "name": "4-star review",
+          "amount": "4★",
+          "meta": "Version 2.391.0",
+          "extra": "Positive"
+        },
+        {
+          "name": "1-star review",
+          "amount": "1★",
+          "meta": "Topics: update, UX",
+          "extra": "No developer reply"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "In the first twenty five rows, not one had a developer reply. That gap is what you sell.",
+      "count": {
+        "from": 0,
+        "to": 25,
+        "format": "int"
+      },
+      "line": "rows, zero developer replies",
+      "chips": [
+        "US",
+        "UK",
+        "Stars",
+        "Topics",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small app developers a weekly summary, one star alerts, and reply drafts they can post.",
+      "title": "Sell this",
+      "tags": [
+        "Weekly summary",
+        "1-star alerts",
+        "Reply drafts",
+        "Bug reports"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
