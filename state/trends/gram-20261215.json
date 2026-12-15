@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "Feels urgent and speaks directly to iPhone owners. This wording keeps showing up on top #phonetip and #iphonetips posts."
+  },
+  {
+   "template": "This means your iPhone is being tracked",
+   "why": "Privacy fear plus a direct callout. It leads straight into a private-browser or ad-blocker demo."
+  },
+  {
+   "template": "iPhone users: this buried setting is the whole reason my [videos/browsing] look/feel [better]",
+   "why": "Hidden-setting curiosity with the result shown up front. Faceless-format guides list it as a hook that works now."
+  },
+  {
+   "template": "[N] mistakes every iPhone user makes when watching videos/browsing",
+   "why": "Negative framing gets more views because people check whether they're making the mistake."
+  },
+  {
+   "template": "The iPhone tricks that should have come in the box but Apple never told you about",
+   "why": "The idea that Apple hid something creates curiosity. Top tip accounts use this framing."
+  },
+  {
+   "template": "You've been [turning off your iPhone / blocking ads] wrong this whole time",
+   "why": "Challenges a habit the viewer has. December 2026 news coverage of a viral TikTok shutdown hack shows these 'hidden in plain sight' reveals still spread."
+  },
+  {
+   "template": "Safari vs this app on the same website (watch the ads)",
+   "why": "A visual before/after comparison. The payoff is easy to see on a screen recording, and an 'X vs this app' hook is a known app-marketing pattern."
+  },
+  {
+   "template": "Your iPhone can do ALL of this... if you know where to look 👀",
+   "why": "Opens a loop that the list format pays off. It appears on #phonetricks posts that are doing well."
+  }
+ ],
+ "formats": [
+  "Screen-recorded hidden setting: on-screen text hook in second 0 → tap path (Settings > X > Y) with zoom-ins → result shown → 'one more' bonus tip → soft app mention",
+  "Ad-blocker/private-browser before/after: the same site in Safari full of ads (3–5s) → hard cut → the same site in the app, clean → one feature extra (background play/PiP/split screen) → 'name in caption/bio'",
+  "Numbered list '3–4 iOS 26 tips you didn't know': hook with the count → fast tips of 5–7s each → best tip saved for last → ask 'which one did you know?'",
+  "Faceless slideshow/carousel: slide 1 big hook → 5–7 slides each showing a useful step or screenshot → proof slide → CTA slide naming the app once"
+ ],
+ "length_sec": [
+  20,
+  40
+ ],
+ "first_second": "Show the payoff on screen right away, with a big text hook ('If you have an iPhone, do this now'). Don't open on a logo, intro, or blank home screen. The finger should already be tapping, or the ad-filled page should already be on screen, in frame 1.",
+ "retention": [
+  "Deliver what the hook promised within about 3–5 seconds, then stack 'but wait' bonus tips so the best tip lands last",
+  "Cut or zoom about every 1.5–2s on screen recordings, with a cursor or circle highlight on each tap and burned-in captions for viewers watching on mute",
+  "Leave out part of the tap path in the hook ('the setting is in an unexpected spot') and reveal it near the end",
+  "End the video in a way that loops back to frame 1 (the same screen state), and ask a question in the final second to get comments"
+ ],
+ "topics": [
+  "iOS 26 hidden features and settings to change (alarm, volume, battery health, Control Center tricks)",
+  "'Your iPhone is being tracked' privacy settings plus private browsing",
+  "Blocking ads in Safari and in video playback, shown as a before/after demo",
+  "Background play / Picture-in-Picture / watching videos offline on a plane or commute (use your own or royalty-free clips only)",
+  "Home Screen and widget customization for iPhone 17 Pro/Pro Max owners",
+  "New-model hidden camera and button features (iPhone 17/18 Pro rumors and discoveries)"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "techhacks",
+  "privacyawareness"
+ ],
+ "avoid": [
+  "Slow intros, logos, or 'hey guys'. TikTok weighs retention in the first 0–3s heavily, and completion benchmarks reportedly went up to about 70%.",
+  "Vague, punchline-only captions. Write the first line as a search query (e.g., 'how to block ads on iPhone Safari') because TikTok now ranks heavily on search.",
+  "Hard-sell ad-style videos or several app mentions. Native tips with one soft mention do better, and paid promotion needs TikTok's commercial content disclosure.",
+  "Copyrighted clips (movies, shows, other creators' videos) inside 'save videos offline' demos, reposts with watermarks, and claims that suggest bypassing paywalls or school/work blocks"
+ ],
+ "evidence": [
+  {
+   "claim": "A NeoByte (@neobyte76) video sharing 4 iOS 26 tips (alarm, volume, battery health) has 65.4K likes and 302 comments; top tags include #iphone #iphonetips #iphonehacks #ios26 #techtok",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "A TikTok showing a hidden way to shut down an iPhone from Control Center got news coverage (UNILAD Tech, Dec 8 2026), so 'hidden in plain sight' hacks are still spreading",
+   "source": "https://www.uniladtech.com/news/tech-news/iphone-users-discover-button-hiding-unlocks-shut-down-device-676746-20261208"
+  },
+  {
+   "claim": "Faceless slideshows and screen recordings with text and voiceover are common formats for promoting apps on TikTok (guide published about Nov 2026)",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "Completion-rate benchmark reportedly rose from about 50% (2024) to about 70% (2026); caption and search keywords are a rising ranking signal",
+   "source": "https://rankfactory.co/articles/tiktok-algorithm-updates-2026-what-actually-changed-and-how-to-adapt/?v=05c7c5a71e52"
+  },
+  {
+   "claim": "Data-backed sweet spot for TikTok length is 21–34s; under 15s is called a 'dead zone' for completion",
+   "source": "https://poppify.ai/research/tiktok-video-length-sweet-spot"
+  },
+  {
+   "claim": "Negative-framed 'mistakes' hooks do better than positive ones; example faceless hook: 'iPhone users: this buried setting is…'",
+   "source": "https://reelflood.com/blog/faceless-content-ideas-2026"
+  }
+ ]
+}
