@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you're [specific person, e.g. 'good at spreadsheets but broke'], watch this.",
+   "why": "Calling out a specific type of viewer works well right now. Hook libraries from 2026 lean on 'If you're getting X, watch this' openers because people stop when they feel the video is about them."
+  },
+  {
+   "template": "I tested [viral side hustle] for 30 days. Here's what actually happened.",
+   "why": "People are skeptical of side-hustle hype. Testing claims with real results gets saves and comments."
+  },
+  {
+   "template": "Most side hustles you see on here are lies. This one isn't, and here's why.",
+   "why": "Contrarian or 'myth-busting' openers do well. A late-2026 investigation into TikTok passive income made 'reality check' content timely."
+  },
+  {
+   "template": "Local businesses near you are missing [X]. Here's how to find them in 60 seconds.",
+   "why": "Opens with an action you can show on screen right away, like Google Maps or a search filter. The viewer sees a method, not a promise."
+  },
+  {
+   "template": "This spreadsheet found [N] businesses with no website / no reviews / no booking link.",
+   "why": "Showing a real number on screen right away gives proof in the first second without making any income claim."
+  },
+  {
+   "template": "Stop [common mistake, e.g. 'cold emailing with templates']. Do this instead.",
+   "why": "Pattern-break plus fixing a problem. It works because the viewer already feels the pain."
+  },
+  {
+   "template": "3 boring services small businesses will pay for (#3 is the easiest).",
+   "why": "Numbered lists with the best item held back give people a reason to watch to the end, which drives completion."
+  },
+  {
+   "template": "Here's my exact process from zero, step by step, no face, no followers.",
+   "why": "Low-barrier and faceless framing matches what's getting attention in the faceless side-hustle space. 'Exact process' content gets saved."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook with a result number on screen → 3–5 quick steps (Maps, spreadsheet, outreach) with a zoom-in on each → recap → loop back to the opening frame.",
+  "Numbered list: 'N services/tools' → one 4–6s beat per item, each with an on-screen number or price range → best item last → comment prompt.",
+  "Reality-check test: claim from a viral video → what you actually tried → numbers from the test (time spent, replies, costs) → honest verdict.",
+  "Before/after teardown: a real (anonymized) small-business listing or website → 3 gaps highlighted with arrows and text → the simple service that fixes each one."
+ ],
+ "length_sec": [
+  20,
+  40
+ ],
+ "first_second": "The frame must already be moving (screen scroll, cursor, zoom, or a hand), with burned-in text that says the payoff or the number. No logo, no intro, no still image, no 'hey guys'. The voiceover starts on frame one.",
+ "retention": [
+  "Cut or zoom every 1–2 seconds, and stack 2–3 quick visual actions in the first 3 seconds so the pace signals 'this won't waste your time.'",
+  "Use burned-in captions plus large on-screen numbers that change as the voiceover goes. A lot of viewers watch with the sound off.",
+  "Promise a ranked reveal ('#1 is the easiest') or a final number, and only show it in the last 3 seconds.",
+  "Make a seamless loop: the last line flows grammatically into the first line or matches the first frame, so replays raise completion."
+ ],
+ "topics": [
+  "Finding local businesses with fixable gaps (no website, bad reviews, no online booking) using Google Maps plus a spreadsheet",
+  "Small-business AI automation services: chatbots, review replies, appointment reminders, shown as screen demos",
+  "Reality checks: testing viral 'passive income' and side-hustle claims honestly, with time and cost receipts",
+  "Data and spreadsheet freelancing: cleaning lists, building dashboards, lead lists for local businesses",
+  "Cold-outreach teardowns: what message got a reply vs. what got ignored, with names and details blurred",
+  "Beginner faceless content as a service: editing or running short-form video for local shops"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustleideas",
+  "makemoneyonline",
+  "moneytok",
+  "extraincome",
+  "facelessincome",
+  "sidehustlesforbeginners",
+  "smallbusinessowner"
+ ],
+ "avoid": [
+  "Income promises or screenshots of earnings ('make $5k/month'). They trigger viewer distrust and regulatory and platform risk. The FTC is pursuing income claims, and that has implications for influencers promoting side-hustle programs.",
+  "Static openers, logo intros, or slow 'hey guys' starts. Almost all of the viral videos in a 2026 study were already moving in the first second.",
+  "Padding past 45–60s. Retention as a percentage drops, and TikTok's 2026 distribution reportedly needs about 70% completion for sustained For You page reach.",
+  "Recycled or unoriginal AI slideshows and stock footage with generic voiceovers. Show your own screen recordings, real numbers, and real process, and label AI-generated visuals where the platform requires it."
+ ],
+ "evidence": [
+  {
+   "claim": "An analysis of 46 viral short videos (9.7B combined views) found 43 of 46 already had motion in the first second rather than opening on a still (published about 4 days ago).",
+   "source": "https://cleancapture.co.uk/tiktok-hooks"
+  },
+  {
+   "claim": "Burned-in captions are said to raise Shorts retention by 15–25%, and 15–30s is called optimal for maximum retention (published about 3 weeks ago).",
+   "source": "https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention"
+  },
+  {
+   "claim": "An analysis of 5,400 Shorts found an average length of 33s, with 30–60s performing best.",
+   "source": "https://piktochart.com/blog/how-long-youtube-shorts/"
+  },
+  {
+   "claim": "The claimed 2026 TikTok threshold: about 70% completion is the floor for sustained For You page reach, up from about 50% in 2025 (third-party claim, not confirmed by TikTok).",
+   "source": "https://shortgen.io/blog/tiktok-algorithm-change-2026"
+  },
+  {
+   "claim": "An October 2026 investigation found TikTok-style passive income strategies can require hours of unpaid work and significant startup costs, which supports 'reality check' angles.",
+   "source": "https://www.savingadvice.com/articles/2026/10/22/10754228_tiktok-influencers-promise-easy-passive-income-a-real-world-test-reveals-how-much-people-actually-make.html"
+  },
+  {
+   "claim": "TikTok's side-hustle discover page (about 2 months old) shows top 2026 videos using #SideHustle, #MakeMoneyOnline, #PassiveIncome and #SideHustleIdeas.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  }
+ ]
+}
