@@ -1,0 +1,111 @@
+{
+  "id": "formd-20261215",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "If you build websites, 60 companies just filed to raise money in 3 days #shorts",
+  "description": "Side hustle idea for freelancers who build websites, apps or ads: companies that just raised money may need those services next. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list with company, amount raised, industry, location and the people who run it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR Form D filings, pulled 15 Dec 2026 (one search, last 3 days, 60 filings). Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "leadgeneration",
+    "startups"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "If you build websites or run ads for clients, watch this. Sixty companies filed to raise money with the SEC in just three days.",
+      "kicker": "Freelancers, watch this",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "funding filings in 3 days"
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase Pro charges ninety nine dollars a month for funding data. These SEC Form D filings are public and free.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "My Apify actor turns those filings into a lead list. Company, amount, industry, city, and who runs it.",
+      "cards": [
+        {
+          "name": "Copal, Inc.",
+          "amount": "$473K raised",
+          "meta": "Manufacturing · San Jose, CA",
+          "extra": "13 investors · CEO listed"
+        },
+        {
+          "name": "Newport News URS Solutions, LLC",
+          "amount": "$84.5K raised",
+          "meta": "Other Health Care · Round Rock, TX",
+          "extra": "4 investors · Manager listed"
+        },
+        {
+          "name": "Decato Inc.",
+          "amount": "$50K raised",
+          "meta": "Other Technology · Yerevan, Armenia",
+          "extra": "SAFE round · CEO listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "I searched just three days back and got sixty filings, each with amount, industry, address, phone, and who runs it.",
+      "count": {
+        "from": 0,
+        "to": 3,
+        "format": "int"
+      },
+      "line": "days searched, one run",
+      "chips": [
+        "60 filings",
+        "Amount raised",
+        "Address & phone",
+        "Founders"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then pitch what a newly funded company needs next. A website, an app, ads, or hiring help.",
+      "title": "Pitch them",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}

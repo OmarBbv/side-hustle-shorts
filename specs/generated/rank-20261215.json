@@ -1,0 +1,111 @@
+{
+  "id": "rank-20261215",
+  "actor": "App Store & Google Play Keyword Rank Tracker",
+  "actorUrl": "apify.com/omarbbv/app-store-play-keyword-rank-tracker",
+  "ctaUrl": "Link in description",
+  "icon": "rank.png",
+  "accent": "#8B5CF6",
+  "title": "Evernote ranks #19 for \"notes\" on Google Play. Sell that rank report #shorts",
+  "description": "Side hustle idea: country-by-country keyword rank reports for app developers (ASO). One keyword, three countries, three different results: Evernote ranks #19 for \"notes\" on Google Play in the US, #24 in the UK, and is outside the top 10 in Germany. ASO tools like AppTweak start at $79/month. My Apify actor checks where any app ranks for each keyword on the App Store and Google Play, in any country, with rank changes and the top competitors.\n\nTry it: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker\n\nData: real run, Dec 15, 2026 (Google Play, keyword \"notes\", US, UK and Germany). AppTweak price from apptweak.com (Dec 2026). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "ASO",
+    "app store optimization",
+    "keyword rank",
+    "google play",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Evernote ranks nineteenth for the keyword notes on Google Play in the US. That's a report you can sell to app developers.",
+      "kicker": "One keyword, three countries",
+      "count": {
+        "from": 0,
+        "to": 19,
+        "format": "int"
+      },
+      "line": "Evernote's US rank for \"notes\" on Google Play"
+    },
+    {
+      "type": "vs",
+      "vo": "Tools like AppTweak start at seventy nine dollars a month. This actor costs a fifth of a cent per rank check.",
+      "kicker": "Rank tracking",
+      "left": {
+        "label": "AppTweak",
+        "price": "$79",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.002",
+        "note": "per check"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "Same keyword, three countries. Nineteenth in the US, twenty fourth in the UK, outside the top ten in Germany. Samsung Notes is first everywhere.",
+      "cards": [
+        {
+          "name": "Evernote · US",
+          "amount": "#19",
+          "meta": "keyword: notes · Google Play",
+          "extra": "#1 Samsung Notes"
+        },
+        {
+          "name": "Evernote · UK",
+          "amount": "#24",
+          "meta": "keyword: notes · Google Play",
+          "extra": "#1 Samsung Notes"
+        },
+        {
+          "name": "Evernote · Germany",
+          "amount": "Not top 10",
+          "meta": "keyword: notes · Google Play",
+          "extra": "#1 Samsung Notes"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Each run also lists the top five competitors per country, like Samsung Notes, Google Keep and ColorNote.",
+      "count": {
+        "from": 0,
+        "to": 5,
+        "format": "int"
+      },
+      "line": "top competitors per country",
+      "chips": [
+        "Samsung Notes",
+        "Google Keep",
+        "ColorNote",
+        "Microsoft OneNote"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell app developers a weekly report: their rank in each country, who beats them, and what changed since last week.",
+      "title": "Sell this",
+      "tags": [
+        "Rank per country",
+        "Competitor list",
+        "Weekly changes",
+        "Any keyword"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Keyword Rank Tracker on Apify. Link in the description.",
+      "title": "App Store & Play\nRank Tracker",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "aso",
+    "appmarketing",
+    "indiedev"
+  ]
+}
