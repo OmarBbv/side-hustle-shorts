@@ -1,0 +1,106 @@
+{
+  "id": "cws-20261216",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "I searched seo on the Chrome Web Store: 30 public developer emails in one run #shorts",
+  "description": "Side hustle idea: one keyword search on the Chrome Web Store turns up extension developers with a public contact email. Some have low ratings, old updates or only one language. Offer them small paid fixes: bugs, a better store page or translations.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 16, 2026 (public Chrome Web Store listings, keyword seo, 30 results, minimum 10,000 users). Please follow anti-spam laws when you contact anyone.\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "seo tools",
+    "lead generation",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "seo",
+    "chromeextension"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "I searched seo on the Chrome Web Store and pulled thirty extensions, each with a public developer email, in one run.",
+      "kicker": "One keyword: seo",
+      "count": {
+        "from": 0,
+        "to": 30,
+        "format": "int"
+      },
+      "line": "extensions with a public developer email"
+    },
+    {
+      "type": "stat",
+      "vo": "Every result has at least ten thousand users, so these are live products with real people using them.",
+      "count": {
+        "from": 0,
+        "to": 10000,
+        "format": "int"
+      },
+      "line": "users minimum per extension in this run",
+      "chips": [
+        "30 results",
+        "Keyword: seo",
+        "Public emails",
+        "10,000+ users"
+      ]
+    },
+    {
+      "type": "cards",
+      "vo": "Some are struggling. WooRank sits at three point one nine stars, Sinbyte at three, Opace under four.",
+      "cards": [
+        {
+          "name": "WooRank",
+          "amount": "3.19★",
+          "meta": "612 ratings",
+          "extra": "public email listed"
+        },
+        {
+          "name": "Sinbyte Seo",
+          "amount": "3.0★",
+          "meta": "21 ratings",
+          "extra": "public email listed"
+        },
+        {
+          "name": "Opace SEO Toolkit",
+          "amount": "3.97★",
+          "meta": "30 ratings",
+          "extra": "info email listed"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "WooRank hasn't shipped an update since twenty twenty one. Sinbyte is listed in Vietnamese only. Both are openings.",
+      "title": "Spot the gap",
+      "tags": [
+        "No update since 2021",
+        "One language only",
+        "Low star rating"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Pitch one small paid fix: a bug, a clearer store page, or a translation. Start with one developer.",
+      "title": "Small paid fixes",
+      "tags": [
+        "Bug fixes",
+        "Store listing",
+        "Translations",
+        "UI polish"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}

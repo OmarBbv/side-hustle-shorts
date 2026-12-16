@@ -1,0 +1,111 @@
+{
+  "id": "pagespeed-20261216",
+  "actor": "PageSpeed Insights & Core Web Vitals Monitor",
+  "actorUrl": "apify.com/omarbbv/pagespeed-core-web-vitals-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "pagespeed.png",
+  "accent": "#F97316",
+  "title": "I ran eBay through PageSpeed: 41 on mobile. Speed fix gigs start around $30 #shorts",
+  "description": "Side hustle idea: website speed fixes. Freelancers sell speed optimization on Fiverr starting around $30 per gig. My Apify actor runs Google PageSpeed Insights on a list of sites, shows which ones score low on mobile and lists the top fixes, so you know who to pitch and what to say.\n\nTry it: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\n\nData: real PageSpeed Insights mobile scores for eBay, Yelp and Zillow from one run on Dec 16, 2026. Fiverr price from fiverr.com speed optimization gigs (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "website speed",
+    "pagespeed",
+    "core web vitals",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "eBay scored forty-one on mobile speed today. Website owners pay freelancers to fix scores like that.",
+      "kicker": "Checked today",
+      "count": {
+        "from": 100,
+        "to": 41,
+        "format": "int"
+      },
+      "line": "eBay's mobile speed score"
+    },
+    {
+      "type": "cards",
+      "vo": "Same run: eBay forty-one and failed Core Web Vitals, Yelp sixty-two, Zillow seventy-three.",
+      "cards": [
+        {
+          "name": "ebay.com",
+          "amount": "41",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals failed"
+        },
+        {
+          "name": "yelp.com",
+          "amount": "62",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals passed"
+        },
+        {
+          "name": "zillow.com",
+          "amount": "73",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals passed"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Speed fix gigs on Fiverr start around thirty dollars. Finding slow sites costs nothing.",
+      "kicker": "What it pays",
+      "left": {
+        "label": "Speed fix gig",
+        "price": "$30+",
+        "note": "on Fiverr"
+      },
+      "right": {
+        "label": "Finding leads",
+        "price": "$0",
+        "note": "Google's own data"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Pitch slow local business sites the exact fixes the report lists.",
+      "title": "Pitch these fixes",
+      "tags": [
+        "Unused JavaScript",
+        "Render-blocking requests",
+        "Image delivery",
+        "Unused CSS"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Paste a sitemap and it audits every page. A thousand pages cost about three dollars.",
+      "count": {
+        "from": 0,
+        "to": 1000,
+        "format": "int"
+      },
+      "line": "pages audited for about $3",
+      "chips": [
+        "Lighthouse scores",
+        "Core Web Vitals",
+        "Top fixes",
+        "HTML report"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search PageSpeed and Core Web Vitals Monitor on Apify. Link in the description.",
+      "title": "PageSpeed &\nWeb Vitals Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "webdesign",
+    "seo"
+  ]
+}
