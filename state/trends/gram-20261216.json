@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Every iPhone user should turn off this setting right now",
+   "why": "The urgency and the fear of missing something make people stay. Top iPhone tip creators use this wording on high-view videos."
+  },
+  {
+   "template": "Your iPhone can do this and nobody told you 😱",
+   "why": "Hidden-feature curiosity is still the biggest driver in iPhone tip videos. Show the result on screen at the same moment."
+  },
+  {
+   "template": "Stop watching videos with ads, do this instead",
+   "why": "It speaks to a pain point everyone has and leads straight into the ad blocker or private browser demo."
+  },
+  {
+   "template": "How to hide your screen from the person next to you",
+   "why": "Privacy-from-strangers videos get a lot of views. Only show a real feature or app, because fake versions get called out."
+  },
+  {
+   "template": "Going on a flight? Save your videos before you board",
+   "why": "It ties offline viewing to a moment viewers recognize, so the use case is obvious right away."
+  },
+  {
+   "template": "iPhone storage almost full? Start here first",
+   "why": "A common problem, and the phrase 'start here' promises a clear next step. Leading creators use this exact pattern."
+  },
+  {
+   "template": "You've been doing [common task] wrong on iPhone",
+   "why": "Being told you're doing something basic wrong makes people stay to check. Benchmarks put this style at roughly 60–67% retention at 3 seconds."
+  },
+  {
+   "template": "3 iPhone settings to change before [new iOS update or new iPhone]",
+   "why": "Tying a numbered list to a current event like iOS 26.x or the iPhone 18 adds timeliness, and the count keeps people watching."
+  }
+ ],
+ "formats": [
+  "Settings walkthrough: on-screen text hook, then a screen recording that taps through Settings with a zoomed, highlighted finger path, then the before/after result, then 'save this'",
+  "Problem → app fix: screen recording of the annoyance (pop-up ads or no signal), a hard cut to the app doing the fix, 2–3 quick taps showing setup, then the payoff shown full screen",
+  "Numbered hidden-features list: '3 hidden iPhone features' with a counter overlay, one feature every 5–8 seconds, and the strongest one saved for last",
+  "Use-case scenario: on-screen text sets the scene ('on the subway / on a plane'), then a phone screen recording shows the offline video or private browsing working, then the closing line names the app or search term"
+ ],
+ "length_sec": [
+  16,
+  34
+ ],
+ "first_second": "The payoff has to be visible on screen in the first second, such as the ad-free page, the hidden menu opening or the video playing in airplane mode. Pair it with large bold text overlaying the hook and a spoken first word, with no intro, logo or 'hey guys'.",
+ "retention": [
+  "Show the result first and then say 'here's how'. Deliver what the hook promised right after the 3-second mark so viewers don't swipe.",
+  "Zoom in on and highlight every tap, and cut the dead time between screens so something visibly changes every 1–2 seconds.",
+  "Use a numbered counter (1/3, 2/3) and save the best tip for last, saying 'the last one is the best' early on.",
+  "End on a loop, with the last frame matching the first and no outro, and add a 'save this so you don't forget' line to drive saves and rewatches."
+ ],
+ "topics": [
+  "Privacy screen and hiding your screen from people nearby (real methods only)",
+  "Blocking pop-ups and video ads on iPhone with a browser or content blocker",
+  "Saving videos to watch offline for flights, the subway and low data",
+  "Hidden features in the current iOS 26.x point releases and settings to change on the iPhone 18",
+  "Anti-theft and privacy settings ('thief-proof your iPhone', settings to turn off)",
+  "Freeing up storage and battery settings"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonehack",
+  "techtips",
+  "techtoktips",
+  "ios26",
+  "iphone",
+  "tutorials"
+ ],
+ "avoid": [
+  "Faking iPhone features that don't exist. Fake privacy-screen videos reached 10M+ views but got publicly debunked, which damages trust and invites reports.",
+  "Reposting or recycling other creators' videos, or cross-posting with watermarks. TikTok's improved originality detection holds back this kind of content.",
+  "Unlabeled realistic AI content and mass-produced robotic text-to-speech voiceovers. Labeling is required and users can now choose to see less AI content.",
+  "Slow intros, logos or explaining before showing anything. Losing more than 30% of viewers in the first 3 seconds stops distribution, and so does a hook that misrepresents the app (bait-and-switch)."
+ ],
+ "evidence": [
+  {
+   "claim": "TikTok video from Alex EZ Tech Tips (@alexeztechtips): Discover a hidden iPhone privacy screen trick to keep your screen invisible from prying eyes on the side. iPhone trick to hide your screen from the side 😱 📌 Save this and try this hidden iPhone privacy screen yourself #iphonetips #iphonetricks #iphonehack #techtips (TikTok Discover page, updated 2026-10-05)",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "Scott Polderman's caption pattern: \"iPhone storage almost full? Start here first. #iphonetips #iphonetricks #tutorials #techtoktips\" (Discover page updated 2026-10-19)",
+   "source": "https://www.tiktok.com/discover/iphone-tips-and-tricks?lang=en"
+  },
+  {
+   "claim": "Fake feature videos backfire: Macworld debunks viral TikTok videos with 10M+ views falsely claiming iPhones have Samsung's Privacy Display feature",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "Length: Best video length: 16 to 30 s on TikTok, based on data from 176,367 TikToks (updated Nov 2026)",
+   "source": "https://www.revid.ai/blog/what-is-the-best-video-length"
+  },
+  {
+   "claim": "Hook payoff timing: make sure your content delivers the hook promise within the first few seconds after the 3-second mark",
+   "source": "https://hypenest.ai/blogs/tiktok-algorithm-2026-video-hooks-retention"
+  },
+  {
+   "claim": "TikTok has announced a Manage Topics setting that lets users see less AI-generated content and requires creators to label realistic AI content",
+   "source": "https://somin.ai/blog/social-media-algorithm-changes-2026-what-drives-organic-reach/"
+  }
+ ]
+}
