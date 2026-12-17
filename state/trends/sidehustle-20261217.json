@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "I sent [200] cold emails to local businesses offering [service]. Here's how many replied.",
+   "why": "Hooks that open on a specific number, outcome or before/after got the most average views in OpusClip's 2026 sample. Your stat on screen is the result. It isn't an income claim."
+  },
+  {
+   "template": "Everyone says [common side-hustle advice]. The numbers say the opposite.",
+   "why": "Contrarian openings are one of the top-performing hook types in 2026. They make viewers want to win the argument, so they stay."
+  },
+  {
+   "template": "Stop scrolling if [your niche pain, e.g. you've applied to 50 freelance gigs and heard nothing].",
+   "why": "A self-diagnosis hook filters for the right viewers in the first second, so fewer people swipe away during the test phase."
+  },
+  {
+   "template": "This [plumber / dentist / salon] has [0 reviews replied to / no website]. Here's the $[small price] fix you could sell them.",
+   "why": "Showing a real-looking gap in a business gives viewers something concrete to look at. It works well faceless with a screen recording of a map or listing."
+  },
+  {
+   "template": "I tested [3] side hustles that went viral this year. Only one passed.",
+   "why": "Ranking and debunking side hustles is a proven 2026 format. Side-hustle Shorts reviewed in Sept 2026 had more than 68M views combined, and viewers stay to see the winner."
+  },
+  {
+   "template": "Here's the exact [spreadsheet / prompt / message] I use to find [clients / leads] in [10] minutes.",
+   "why": "When the payoff is something you can show on screen, people save the video. Saves and rewatches are strong ranking signals."
+  },
+  {
+   "template": "Nobody talks about this part of [freelancing / lead gen].",
+   "why": "It creates a curiosity gap and suggests insider knowledge. Answer it fast to avoid feeling like clickbait."
+  },
+  {
+   "template": "If I had to start [selling services to small businesses] from zero in 2027, I'd do this.",
+   "why": "This timely start-from-scratch framing fits the end-of-year planning mood in December and early January."
+  }
+ ],
+ "formats": [
+  "Screen-record teardown: hook stat on screen, then a scroll through a real business listing or website, 3 numbered fixes, the price of the service, and a loop back to the first frame.",
+  "Ranked or debunk list: 'I tested X side hustles' with a tier label (S/A/D) for each, one number-backed reason per item, and the best one held until last.",
+  "Spreadsheet or numbers reveal: the outreach tracker on screen (sent, replied, booked), a voiceover explaining one lesson per row, and the main takeaway at the end.",
+  "Step-by-step mini tutorial: 'How to find [X] leads in 10 min' in 3–5 fast steps, with a zoom-in on each click, a text overlay for each step number, and a save-this call to action."
+ ],
+ "length_sec": [
+  20,
+  40
+ ],
+ "first_second": "Make the first frame the hook. Open mid-action with a big number or result already on screen, bold text that says the payoff, and the voiceover starting immediately. No logo, no intro, no 'hey guys'. Viewers should understand the point within 3 seconds.",
+ "retention": [
+  "Change something on screen every 1.5–3 seconds: a zoom, cut, new number, highlight or circle. This works especially well on screen recordings.",
+  "Tease the payoff from the start ('number 3 is the one that worked') and keep the strongest stat for the last 20% of the video.",
+  "Make the last line flow back into the first frame so the video loops. This can push watch time above 100% of the video length.",
+  "Cut every pause and filler word. Say one idea per sentence, keep the text overlay in sync with the voiceover, and keep captions out of the platform UI zones."
+ ],
+ "topics": [
+  "Honest experiments and receipts: outreach numbers, reply rates and what failed, instead of income screenshots",
+  "Debunking viral side hustles: YouTube automation, faceless UGC and dropshipping rated with real data",
+  "Simple AI-assisted services for local businesses: review replies, Google Business Profile cleanup, missed-call text-back setups",
+  "Lead generation with public data: finding businesses with no website or weak listings on Maps, and building a lead sheet",
+  "Freelancing in an AI market: which small, specific services clients still pay for, and how to price a first offer",
+  "Faceless creation itself: how the video was made, including the tools and workflow, as meta content"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustles",
+  "sidehustleideas",
+  "sidehustlesforbeginners",
+  "makemoneyonline",
+  "facelessmarketing",
+  "digitalmarketing",
+  "entrepreneur"
+ ],
+ "avoid": [
+  "Income promises, 'passive income' bragging or earnings screenshots. They invite community-guideline and misleading-claim penalties, and audiences increasingly see them as hype.",
+  "Reused, barely changed stock footage with generic AI voiceovers. It creates policy and rights risk on YouTube and gets swiped away.",
+  "Slow intros, logos or explanations before the hook. Retention is mostly decided by the first frame and first second.",
+  "Padding to reach a target length or skipping the payoff. Completion rate drives the next distribution waves, so match length to substance."
+ ],
+ "evidence": [
+  {
+   "claim": "On YouTube Shorts, faceless channels had a median of 20K views per Short versus 14K for on-camera channels (1,790 channels tracked; data from Nov 17, 2026).",
+   "source": "https://www.vidio.ai/blog/article/faceless-youtube-channel-ideas-niches-ranked-by-views"
+  },
+  {
+   "claim": "Six side-hustle YouTube Shorts had over 68M combined views as of Sept 15, 2026. In one 'YouTube automation' example, about 94K Shorts views earned about $17.26 in 30 days, which supports an honest-receipts angle over income hype.",
+   "source": "https://selfmadesuccess.com/viral-side-hustles-ranked/"
+  },
+  {
+   "claim": "Hooks that show a product, outcome or number had the highest average views (6,037) of the hook types in OpusClip's 2026 sample; contrarian and specific-number hooks are also listed among the top types.",
+   "source": "https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026"
+  },
+  {
+   "claim": "In TikTok's 2026 algorithm, full-video watches are the key signal: above 60% completion is solid and above 80% is viral territory.",
+   "source": "https://brandlix.io/en/blog/tiktok-algorithmus-2026-erklaert"
+  },
+  {
+   "claim": "Short-form retention is mostly decided in the first frame and first second: open mid-action with a text hook, state the point within 3 seconds, cut pauses, and loop the ending.",
+   "source": "https://www.asendify.co/blog/short-form-retention-editing/"
+  },
+  {
+   "claim": "The TikTok sweet spot in 2026 is 21–34 seconds, with under 15 seconds as a dead zone because completion is rewarded. This data is older than 3 months.",
+   "source": "https://poppify.ai/research/tiktok-video-length-sweet-spot"
+  }
+ ]
+}
