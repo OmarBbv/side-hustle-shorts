@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It speaks to every iPhone owner and suggests something urgent. This exact opener shows up on top #iphonetips and #phonetip posts."
+  },
+  {
+   "template": "Turn this iPhone privacy setting ON 😱",
+   "why": "Privacy fear plus a quick fix works well. Alex EZ Tech Tips used it for an iOS 26 screen-privacy trick (TikTok page updated 2026-10-05)."
+  },
+  {
+   "template": "Hidden iPhone feature most people completely overlook",
+   "why": "Promises secret knowledge without a long setup. Hidden-feature wording runs through all the top #iphonehacks captions."
+  },
+  {
+   "template": "X unknown iOS 26 tips you need to try",
+   "why": "A numbered list tells people what they'll get and makes them count down to the end. Tying it to the current iOS version makes it feel new."
+  },
+  {
+   "template": "Stop doing this wrong on your iPhone",
+   "why": "Saying the viewer is making a mistake gets curiosity and comments. 2026 faceless-content guides recommend this kind of short text hook."
+  },
+  {
+   "template": "Websites with too many ads? Watch this",
+   "why": "Names a pain point that leads straight into an ad blocker or private browser demo. It fits the problem-then-solution app format."
+  },
+  {
+   "template": "How to watch videos with no Wi-Fi on a plane",
+   "why": "Ties the offline-video angle to a real situation that people search for, especially around holiday travel."
+  },
+  {
+   "template": "This only works IF you know where to look 👀",
+   "why": "Opens a curiosity gap that only pays off at the end, which helps completion. It appears as a caption on top #iphonetips posts."
+  }
+ ],
+ "formats": [
+  "Problem then app demo: 0–1.5s shows the broken result with a big text hook, 1.5–4s shows the annoying old way, 4–12s screen-records the shortest path through the app, 12–16s holds on the result.",
+  "Numbered hidden-features list: '3 iOS 26 tricks', about 5–7s of screen recording per tip with a zoom on the toggle, and the best tip saved for last.",
+  "Silent speed demo: one app solves one problem in 15–30s, with captions only, no voiceover, and fast cuts on a trending sound.",
+  "Side-by-side before/after: the same webpage or video player with and without the app (ads vs no ads, buffering vs offline playback), then a CTA to save the video."
+ ],
+ "length_sec": [
+  15,
+  34
+ ],
+ "first_second": "The result or the problem should be on screen right away, for example a page full of ads or a privacy screen turning on. Add a big text hook at the top of the frame and some movement (a zoom or tap) in the first second. No intro and no logo.",
+ "retention": [
+  "Promise a number in the hook ('4 tips') and save the strongest tip for last, so people stay until the end.",
+  "Zoom or punch in on each tap and toggle, and change the visual every 1–2 seconds so the screen recording never sits still.",
+  "Have the last frame lead back into the first so the video loops. Rewatches and completion are now major ranking signals.",
+  "Add a 'Save this and try it' prompt plus a question in the caption to get saves and comments, and pin a comment with the setting path."
+ ],
+ "topics": [
+  "iOS 26 hidden features and settings to change right away",
+  "iPhone privacy tricks: hiding the screen from people beside you, locking or hiding apps, private browsing",
+  "Blocking ads and pop-ups in Safari and apps",
+  "Offline video for flights and travel (holiday-season angle)",
+  "Home Screen and widget customization",
+  "Battery health, alarm, volume and camera settings people don't know about"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "iphonehack",
+  "ios26",
+  "iphone",
+  "techtok",
+  "iphonetipsandtricks"
+ ],
+ "avoid": [
+  "Slow intros, logos or 'hey guys' at the start: a static first second loses viewers before the hook lands.",
+  "Promo videos that don't disclose paid promotion, or claims like 'block TikTok ads' and 'download any video'. These can break platform and copyright rules and get the video suppressed or removed.",
+  "Screen-recording other people's copyrighted videos or movies to demo offline saving. Use your own or royalty-free footage.",
+  "Running videos well past what the content needs, and spamming generic tags (#fyp #viral #foryou) instead of niche tags. Low completion now hurts reach more than length helps it."
+ ],
+ "evidence": [
+  {
+   "claim": "iPhone privacy trick from Alex EZ Tech Tips (@alexeztechtips), hooked as 'Turn this iPhone Privacy Settings ON' with a 'Save this' CTA; TikTok discover page updated 2026-10-05.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "#iphonehack shows 5.8B total views, and top posts stack #iphonetrick #iphonetricks #iphonehack #iphonehacks.",
+   "source": "https://www.tiktok.com/tag/iphonehack?refer=embed"
+  },
+  {
+   "claim": "Third-party data recommends 21–34s for TikTok in 2026 and says retention matters more than runtime (published about 3 weeks ago).",
+   "source": "https://zellahq.com/blog/how-long-should-a-tiktok-reel-or-short-be/"
+  },
+  {
+   "claim": "Second-by-second structure for app videos: 0–1.5s broken result plus text hook, 4–12s screen-record of the shortest path through the app, 12–16s hold on the result.",
+   "source": "https://www.wade.so/blog/tiktok-video-ideas-for-app-marketing"
+  },
+  {
+   "claim": "A December 2026 guide says TikTok is putting more weight on retention, completion and rewatches/loops.",
+   "source": "https://www.socialchamp.com/blog/tiktok-algorithm/"
+  },
+  {
+   "claim": "Faceless screen recordings with text and voiceover are common for app promotion, so you don't need to show your face.",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  }
+ ],
+ "notes": "I hit the search limit before checking the offline-video and Safari ad-blocker angles and TikTok's disclosure rules, so those parts are best practice rather than checked against sources. Individual view counts for these exact subniches weren't available. The NeoByte (@neobyte76) iOS 26 tips video (65.4K likes) appears on a TikTok page indexed about 171 days ago, which is outside the 3-month window, so I didn't use it as evidence."
+}
