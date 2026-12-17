@@ -1,0 +1,95 @@
+{
+  "id": "jobs-20261217",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "239 open jobs at Duolingo and Reddit in one run. Each is a recruiting lead #shorts",
+  "description": "Side hustle idea: freelance recruiting. Agency recruiters typically charge 18-25% of the hire's first-year salary (Upwork). One run of my Apify actor on just two career sites, Duolingo and Reddit, returned 239 open jobs with department, location, remote flag and date posted. Roles that have been open for months are the ones to pitch.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run on Dec 17, 2026, Duolingo and Reddit career sites (Greenhouse). Fee range from upwork.com recruiter fee guide. No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "recruiting",
+    "freelance recruiter",
+    "job scraper",
+    "greenhouse",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "recruiting",
+    "recruiter",
+    "hiring"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One run found two hundred thirty nine open jobs at Duolingo and Reddit. For a freelance recruiter, each one is a lead.",
+      "kicker": "Freelance recruiting",
+      "count": {
+        "from": 0,
+        "to": 239,
+        "format": "int"
+      },
+      "line": "open jobs at Duolingo + Reddit, one run"
+    },
+    {
+      "type": "cards",
+      "vo": "Duolingo has been hiring a Head of Influencers since May. Its Corporate Counsel since June. Reddit's startup client partner since August.",
+      "cards": [
+        {
+          "name": "Head of Influencers",
+          "amount": "Since May",
+          "meta": "Duolingo · New York / Pittsburgh",
+          "extra": "posted May 13, 2026"
+        },
+        {
+          "name": "Corporate Counsel",
+          "amount": "Since June",
+          "meta": "Duolingo · Pittsburgh",
+          "extra": "posted Jun 3, 2026"
+        },
+        {
+          "name": "Client Partner, Startups",
+          "amount": "Since Aug",
+          "meta": "Reddit · San Francisco",
+          "extra": "posted Aug 10, 2026"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Agency recruiters typically charge eighteen to twenty five percent of the hire's first year salary. Hard to fill roles are where you pitch.",
+      "count": {
+        "from": 0,
+        "to": 25,
+        "format": "int"
+      },
+      "line": "% of first-year salary: top of a recruiter fee",
+      "chips": [
+        "18% low end",
+        "25% high end",
+        "Hard-to-fill roles"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Each job comes with department, location, remote flag and date posted, so you can pick roles in a field you know.",
+      "title": "Sort your leads",
+      "tags": [
+        "Department",
+        "Location",
+        "Remote",
+        "Date posted"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ]
+}
