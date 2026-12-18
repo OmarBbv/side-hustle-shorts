@@ -1,0 +1,83 @@
+{
+  "id": "reviews-20261218",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "No face, no calls: 120 fresh Duolingo reviews in one run. Sell the summary #shorts",
+  "description": "Side hustle idea: a faceless review monitoring and reply service for small app developers. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor returns only the new App Store and Google Play reviews since the last run, with star filter, topics and developer-reply status. One run on Duolingo returned 120 fresh reviews from two countries.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real Apify actor run, as of Dec 18, 2026. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "faceless side hustle",
+    "app reviews",
+    "app store",
+    "google play",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "sidehustleideas",
+    "appdeveloper",
+    "freelancing"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "No face, no calls. One run pulled a hundred and twenty fresh Duolingo reviews. App developers need someone reading them.",
+      "kicker": "No face. No calls.",
+      "count": {
+        "from": 0,
+        "to": 120,
+        "format": "int"
+      },
+      "line": "fresh Duolingo reviews in one run"
+    },
+    {
+      "type": "vs",
+      "vo": "AppFollow starts at twenty nine dollars a month, so developers already pay for this. This actor is about a cent per check.",
+      "kicker": "Developers already pay",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Each review has stars, topics, app version, and reply status. Filter by stars to catch angry users first.",
+      "title": "Every review shows",
+      "tags": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell small app developers a daily summary, one star alerts and reply drafts. No camera needed.",
+      "title": "Sell this",
+      "tags": [
+        "Daily summary",
+        "1-star alerts",
+        "Reply drafts",
+        "No camera"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}

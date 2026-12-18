@@ -1,0 +1,104 @@
+{
+  "id": "cws-20261218",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "One keyword found 19 grammar extension devs with public emails #shorts",
+  "description": "Side hustle idea: search one keyword on the Chrome Web Store and offer small services to the developers who show up, like review replies, store listing rewrites, translations and support help. My Apify actor finds extensions by keyword and returns users, rating and the developer's public email, website and address.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor on Dec 18, 2026, keyword \"grammar\" (public Chrome Web Store listings). Please follow anti-spam laws when you contact anyone. No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "lead generation",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "sidehustleideas"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "One keyword, grammar, gave me nineteen extension developers with public emails. Here's what I'd sell them.",
+      "kicker": "One keyword",
+      "count": {
+        "from": 0,
+        "to": 19,
+        "format": "int"
+      },
+      "line": "grammar extension devs with public emails"
+    },
+    {
+      "type": "cards",
+      "vo": "LanguageTool sits at three point two nine stars, Scribens three point six nine, Ginger four point zero one. All list a public email.",
+      "cards": [
+        {
+          "name": "LanguageTool",
+          "amount": "3.29★",
+          "meta": "Grammar extension · rating",
+          "extra": "public email listed"
+        },
+        {
+          "name": "Scribens",
+          "amount": "3.69★",
+          "meta": "Grammar extension · rating",
+          "extra": "contact email listed"
+        },
+        {
+          "name": "Ginger",
+          "amount": "4.01★",
+          "meta": "Grammar extension · rating",
+          "extra": "support email listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Ginger alone has one thousand six hundred thirty six ratings. Read the low ones, find the repeat complaint, and pitch that fix.",
+      "count": {
+        "from": 0,
+        "to": 1636,
+        "format": "int"
+      },
+      "line": "ratings on Ginger's listing",
+      "chips": [
+        "Read the low ratings",
+        "Find the repeat complaint",
+        "Pitch one fix"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Pitch small, clear services: replying to reviews, rewriting the store listing, translating it, or helping with support emails.",
+      "title": "What to sell",
+      "tags": [
+        "Review replies",
+        "Store listing rewrite",
+        "Translations",
+        "Support emails"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Set a keyword, a minimum of ten thousand users, and email only. Then reach out to a few, politely and personally.",
+      "title": "Run it yourself",
+      "tags": [
+        "Keyword: grammar",
+        "10K+ users",
+        "Email only"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}
