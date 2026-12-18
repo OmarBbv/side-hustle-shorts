@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "This looked like [a scam / a waste of time] until I actually tried it for [X] days.",
+   "why": "A skeptical opening matches what viewers already doubt, and the 'until' sets up a payoff they'll wait for."
+  },
+  {
+   "template": "No face. No voice. Here's the full workflow behind [simple service].",
+   "why": "It answers the biggest objection people have in this niche, being shy or camera-avoidant, and promises a step-by-step process."
+  },
+  {
+   "template": "This business has a great product and a terrible [Google listing / email subject line / website]. Here's my rewrite.",
+   "why": "A teardown with a before/after shows the skill right away. Freelancers report getting client DMs from videos like this even when views are modest."
+  },
+  {
+   "template": "My most embarrassing side hustle is honestly the best one.",
+   "why": "A self-deprecating, confessional opening creates curiosity and feels real, not salesy. It's a live pattern in #hustling."
+  },
+  {
+   "template": "Stop scrolling if you can [use Google Maps / a spreadsheet / ChatGPT]. That's the whole skill for this.",
+   "why": "It calls out the viewer and lowers the skill barrier in the first line."
+  },
+  {
+   "template": "3 [data / lead-gen] side hustles nobody is talking about.",
+   "why": "A number plus the idea of something hidden opens a loop, and viewers watch to see all three."
+  },
+  {
+   "template": "I found [47] local businesses with no website in 10 minutes. Here's the exact search.",
+   "why": "A specific number on screen and proof you can screen-record make the claim believable without mentioning income."
+  },
+  {
+   "template": "The easiest [service] for beginners who can't do sales calls.",
+   "why": "'Easiest' plus 'beginners' is the main wording in top #sidehustle captions right now, and naming a pain point makes it more specific."
+  }
+ ],
+ "formats": [
+  "Screen-record tutorial: hook claim (0-2s) → 3 fast steps with zoomed cursor and on-screen numbers → result screen → 'part 2?' or comment-keyword CTA",
+  "Business teardown: show a real-looking small-business asset (listing, email, site) → circle 1 flaw → show the rewrite → 'this is the service you sell'",
+  "Skeptic test / log: 'I tried X for N days' → day-by-day counters (outreach sent, replies, hours spent) → honest verdict with costs and failures",
+  "Listicle ranking: '3 data side hustles ranked by difficulty' → each item gets a 5-8s card with skill, tool, and time needed → the best one is saved for last"
+ ],
+ "length_sec": [
+  15,
+  40
+ ],
+ "first_second": "Show the payoff visual (spreadsheet of leads, before/after rewrite, or the result screen) with a large text hook on frame 1, and start the voiceover instantly. No logo, no intro, no 'hey guys'. If under 50% of viewers make it past 3 seconds, change the first frame or hook text.",
+ "retention": [
+  "Change the visual every 2 seconds or less: zoom, cursor highlight, new number popping up, or a B-roll cut.",
+  "Burn in captions synced to the voiceover. They're close to mandatory for faceless Shorts and Reels in 2026.",
+  "Open a loop early ('the 3rd one is the one I'd actually start with') and deliver it in the last 3 seconds so the loop resolves and the video replays.",
+  "A/B test hooks: repost the same video a week later with a different first 3 seconds and compare swipe-away rate. Aim for under 30% swipe-away and 70-90% average viewed."
+ ],
+ "topics": [
+  "Using Google Maps to find local businesses with no website or bad reviews and pitching them a fix (lead-gen scraping, legal and manual)",
+  "Teardowns of small-business marketing assets as a portfolio and client magnet for freelancers",
+  "Honest 'I tested N ChatGPT/AI side hustles' verdict videos (what was slow, what failed)",
+  "Selling short-form scripting, hook writing, and voiceover prep to small businesses and creators",
+  "Vibe-coding / build-with-AI simple tools or automations for local businesses",
+  "Productized micro-services ('offer clarity sessions', account audits, listing optimization) instead of vague freelancing"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "sidehustlesforbeginners",
+  "makemoneyfromhome2026",
+  "easysidehustlesfromhome",
+  "onlinebusiness",
+  "sidehustler"
+ ],
+ "avoid": [
+  "Reposted, templated, or unoriginal footage: TikTok makes content with 'nothing new' ineligible for For You, and reposts face severe reach cuts.",
+  "Branded intros, logo stings, or 'welcome back' openings that delay the payoff past 2 seconds",
+  "Income-screenshot or '$X/week' guarantee hooks. They hurt trust, invite scam comments, and risk policy flags in finance-adjacent content.",
+  "Unlabeled realistic AI visuals or voices of people, and recapping copyrighted clips (TV, podcast, movie). These are the most-flagged categories."
+ ],
+ "evidence": [
+  {
+   "claim": "For faceless Shorts/TikToks/Reels in 2026, aim for 70-90% average retention and a swipe-away rate under 30%. Skip branded intros, keep each visual to 2s or less on Shorts, and A/B test hooks by reposting a week apart with a different first 3 seconds.",
+   "source": "https://www.vidpal.ai/blog/how-to-improve-retention-on-faceless-videos-2026"
+  },
+  {
+   "claim": "Study of 10,827 Shorts posted Oct 13-31, 2026: under 15s got 1.08x the views of similar Shorts, 60-90s was weakest at 0.95x, and the median Short ran 25s. A separate 16,537-video study found 16-30s had the highest median views.",
+   "source": "https://virlo.ai/data/how-long-should-a-youtube-short-be"
+  },
+  {
+   "claim": "Faceless TikTok growth guide: if under 50% of viewers pass 3 seconds, no other fix matters, so change the hook text or first frame.",
+   "source": "https://getprolifik.com/blog/how-to-grow-a-faceless-tiktok-account"
+  },
+  {
+   "claim": "Oct 2026 freelancer case: a teardown-plus-rewrite video got 22,000 views, and a 41-second video with about 9,000 views brought 2 client DMs.",
+   "source": "https://decidenett.blogspot.com/2026/10/blog-post_23.html"
+  },
+  {
+   "claim": "Top #sidehustle / #sidegig posts by creators such as escapethe9to5race and Darrell | No More 9-5 use the 'EASIEST side hustle for beginners' hook with #makemoneyfromhome2026 #easysidehustlesfromhome #sidehustlesforbeginners, and #vibecoding / #buildwithAI posts appear in the same tags.",
+   "source": "https://www.tiktok.com/tag/sidegig"
+  },
+  {
+   "claim": "TikTok Community Guidelines: content that 'includes unoriginal or reused material without anything new' is ineligible for the For You feed. Realistic AI content must be labeled.",
+   "source": "https://relaystudio.ai/blog/tiktok-ai-generated-content-rules"
+  }
+ ]
+}
