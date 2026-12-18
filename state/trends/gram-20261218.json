@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "Speaks directly to iPhone owners and suggests something is wrong right now. This exact wording shows up in top #phonetip and #privacysettings posts."
+  },
+  {
+   "template": "Your iPhone can do ALL of this… if you know where to look 👀",
+   "why": "Teases hidden value and creates a curiosity gap. Top creators in #iphonetips use this line."
+  },
+  {
+   "template": "Hidden iPhone feature you've never used 👀",
+   "why": "A short 'secret' framing that works well as a caption and on-screen text. Videos with this title get tens of thousands of likes."
+  },
+  {
+   "template": "Stop watching ads in Safari. Do this instead",
+   "why": "Names a pain point everyone has in the first second, then shows the app fixing it on screen."
+  },
+  {
+   "template": "You're browsing wrong on your iPhone. Here's why",
+   "why": "Calling out a mistake pulls people into the comments to argue or agree, and the problem it raises leads straight into a private-browser demo."
+  },
+  {
+   "template": "No Wi-Fi on your flight? Save this before you board",
+   "why": "Ties offline viewing to a specific moment, which pushes people to save the video. Use it for your own videos and offline modes the platform allows."
+  },
+  {
+   "template": "Is your iPhone tracking you? Check this in 5 seconds",
+   "why": "A privacy question plus a fast payoff, with the answer clearly coming right away."
+  },
+  {
+   "template": "3 iOS 26 settings Apple doesn't tell you about (#3 matters most)",
+   "why": "A numbered list with a ranked payoff keeps people watching to the end. Mentioning iOS 26 matches what people search for right now."
+  }
+ ],
+ "formats": [
+  "Text hook over a screen recording: problem shown in text for 0–1s → the app or setting fixes it in the same shot → result → 'follow for part 2'",
+  "Ranked list: 'Top 3/5 iPhone settings or apps' → one item every 3–5s with a progress counter (1/5) → strongest item saved for last",
+  "Before/after split: Safari full of ads or a tracked browsing session vs the same page in the ad blocker or private browser → side-by-side comparison → app name on screen",
+  "Problem→fix walkthrough with voiceover: one setting or workflow (e.g. a private browsing lock or the offline downloads folder) taught in 3–4 taps, with each tap circled or zoomed in"
+ ],
+ "length_sec": [
+  12,
+  35
+ ],
+ "first_second": "Show the payoff or the problem on screen right away, with big burned-in text stating the promise (e.g. ads disappearing from a page, or a locked private tab opening with Face ID). No intro, logo or 'hey guys'.",
+ "retention": [
+  "Zoom in or circle every tap and cut out all pauses and loading screens, so there's something new on screen every 1–2 seconds",
+  "Add mini-hooks at each transition ('but the next one is better…') and number the items (1/4, 2/4)",
+  "Keep the most surprising tip or the before/after reveal for the end, and say up front that it's coming",
+  "End on a loop or open loop: the last frame cuts back to the first, or 'comment PRIVACY for part 2'"
+ ],
+ "topics": [
+  "iOS 26 hidden settings and the first things to do on a new iPhone 17/18",
+  "Privacy checks: settings that stop tracking, plus locked private browsing tabs",
+  "Blocking ads and pop-ups in Safari and apps (Safari content blockers), shown with a before/after",
+  "Saving your own videos and content for offline viewing on flights or commutes",
+  "Debunking fake 'hidden iPhone features' that went viral (what's real vs fake)",
+  "Home Screen customization and Picture-in-Picture or multitasking tricks"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonehacks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "appleuser",
+  "privacysettings"
+ ],
+ "avoid": [
+  "Fake or misleading 'hidden features'. Fake iPhone feature videos have already been publicly debunked by the press, and misleading claims can get videos removed and hurt trust in the account.",
+  "Promoting downloading other people's videos or copyrighted content, or using ad blockers to get around paid content. This is a copyright and terms-of-service risk, so stick to your own content and native offline features.",
+  "Generic, interchangeable '10 iPhone hacks' compilations, slow intros, and low-quality or blurry screen recordings. These lower completion rates and are reported to be held back.",
+  "Posting to a dormant or off-topic follower base, or at times when your audience is asleep. Videos are reportedly tested on existing followers first and need high completion rates."
+ ],
+ "evidence": [
+  {
+   "claim": "Gap: I didn't find dated, niche-specific view counts or named private-browser or ad-blocker competitor accounts from Sep–Dec 2026, so the hooks and topics are pieced together from TikTok tag pages and general 2026 guides",
+   "source": "https://www.tiktok.com/discover/iphone-tips-and-tricks?lang=en"
+  },
+  {
+   "claim": "Top #iphonetips posts (updated Oct 2026) pair #iphone #iphonetips #iphonehacks with iOS 26 and iPhone 17/18 setup topics",
+   "source": "https://www.tiktok.com/discover/iphone-tips-and-tricks?lang=en"
+  },
+  {
+   "claim": "A 'Hidden iPhone Feature!' TikTok by @julianalexanderthies has 40.9K likes and 550 comments, tagged #techtoker #iphonetricks",
+   "source": "https://www.tiktok.com/@julianalexanderthies/video/7566625740452810006"
+  },
+  {
+   "claim": "A fake iPhone 'Privacy Display' video reached over 10M views and 450K likes before Macworld debunked it (Mar 2026, older than the 3-month window): the 'hidden feature' hook works, and faking it is a risk",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "Text hook over a screen recording is called the default faceless app-marketing format, and the one that scales",
+   "source": "https://traffictail.com/how-to-market-your-app-on-tiktok/"
+  },
+  {
+   "claim": "Retention tips (Nov 2026): hook in the first 1–2s, big captions, cut every pause, and end in a way that invites a rewatch",
+   "source": "https://aiclipy.com/blog/viral-shorts-maker-ai-algorithm-hacks-2026"
+  }
+ ]
+}
