@@ -1,0 +1,111 @@
+{
+  "id": "reviews-20261219",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "Strava had 90 review rows in 3 days. The newest had no reply #shorts",
+  "description": "Side hustle idea: review alerts and reply drafts for small app developers. One run on Strava (Google Play, US and UK, last 3 days) returned 90 review rows, and the newest low-star reviews had no developer reply yet. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor returns new App Store and Google Play reviews with star filter, topics and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on 2026-12-19, output of the App Store & Google Play Review Monitor on Apify (Strava on Google Play, US and UK). AppFollow price from appfollow.io (Dec 2026, monthly billing).\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "strava",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "appdeveloper",
+    "indiedev",
+    "freelancing"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Strava got ninety review rows in three days, and the newest ones had no developer reply. That gap is your service.",
+      "kicker": "Side hustle idea",
+      "count": {
+        "from": 0,
+        "to": 90,
+        "format": "int"
+      },
+      "line": "review rows in 3 days"
+    },
+    {
+      "type": "cards",
+      "vo": "The one and two star reviews were a crash, a pricing complaint, and a bug after an update. None had a reply.",
+      "cards": [
+        {
+          "name": "Crash",
+          "amount": "1 star",
+          "meta": "US & UK",
+          "extra": "No reply"
+        },
+        {
+          "name": "Pricing",
+          "amount": "1 star",
+          "meta": "Version 493.13",
+          "extra": "No reply"
+        },
+        {
+          "name": "Bug after update",
+          "amount": "2 stars",
+          "meta": "Version 494.14",
+          "extra": "No reply"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Developers already pay tools like AppFollow twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Review monitoring",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "stat",
+      "vo": "One run covered two countries and tagged reviews with stars, topics, app version, and whether the developer replied.",
+      "count": {
+        "from": 0,
+        "to": 2,
+        "format": "int"
+      },
+      "line": "countries in one run",
+      "chips": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small app developers one star alerts, ready reply drafts, and a short weekly bug report.",
+      "title": "Sell this",
+      "tags": [
+        "1-star alerts",
+        "Reply drafts",
+        "Weekly bug report",
+        "Pricing complaints"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
