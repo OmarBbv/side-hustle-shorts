@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Stop scrolling if you have an iPhone, turn this off right now",
+   "why": "It calls out a huge audience (iPhone is the #1 gadget hashtag) and adds urgency. The viewer is told to act, not just watch."
+  },
+  {
+   "template": "Your iPhone has a hidden [privacy/browser] feature most people completely overlook",
+   "why": "'Hidden' and 'overlooked' feature hooks are the most common wording on top #iphonehacks videos. They promise the viewer will know something others don't."
+  },
+  {
+   "template": "X iPhone settings to change right away (iOS 26)",
+   "why": "A numbered list plus a version number makes it feel timely and searchable. People stay to see the whole list. Creators like Scott Polderman use this pattern."
+  },
+  {
+   "template": "Day 1 of showing you how to use your iPhone",
+   "why": "A series hook (used by @johnnyytech) gets people to follow for the next part and makes a running series easy to post."
+  },
+  {
+   "template": "Someone next to you can see your screen. Here's how to stop that",
+   "why": "Privacy fear plus an instant fix. Hidden privacy-screen tricks are trending on TikTok's iOS 26 discover pages."
+  },
+  {
+   "template": "Tired of ads on every website? Watch this",
+   "why": "It names a pain everyone has, then the screen recording shows the fix in the same shot. The text-hook-over-demo pattern works well for app promos."
+  },
+  {
+   "template": "No WiFi on your flight? Do this before you leave",
+   "why": "It ties offline saving to a real situation (travel, commute, holidays). The viewer can picture needing it soon, which drives saves."
+  },
+  {
+   "template": "I can't believe Apple hid this in Settings",
+   "why": "Surprise and curiosity. 'Unknown tips' framing is behind iOS 26 tip videos with 65K+ likes (e.g., @neobyte76)."
+  }
+ ],
+ "formats": [
+  "Text hook over screen recording: the problem is on screen in the first second, then a tap-by-tap fix in the same shot, then the result, ending with 'save this'.",
+  "Numbered list ('5 settings to change'): a fast-cut screen recording per tip with a counter on screen, saving the best tip for last.",
+  "Before/after: cluttered, ad-filled page or a buffering video, then a hard cut to clean, ad-free browsing or offline playback, then a 3-step how-to.",
+  "Daily series ('Day N of iPhone tips'): one feature per video, the same opening line and visual template each time, ending with a teaser for tomorrow."
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "first_second": "Show the payoff or the pain right away: a bold text hook in the top third plus the iPhone screen already doing something (for example, an ad popping up or a hidden toggle being tapped). No intro, no logo, no 'hey guys'.",
+ "retention": [
+  "Tease the best trick first ('the last one is crazy') and reveal it last, so viewers wait for it.",
+  "Cut or zoom every 1–2 seconds on the screen recording and highlight each tap with a circle or arrow so the eye has something to follow.",
+  "Use burned-in captions that match the voiceover word for word, since many people watch on mute.",
+  "Make the ending loop back to the opening frame and keep it under 30 seconds. Retention benchmarks are about 60%+ under 15s and 50%+ at 15–30s."
+ ],
+ "topics": [
+  "iOS 26 hidden features and settings to change right away",
+  "Privacy tricks: privacy screen, locking or hiding apps, stopping tracking",
+  "Ad-free browsing: blocking pop-ups and ads in a private browser",
+  "Saving videos and articles to watch offline for flights, commutes and travel",
+  "Battery health, alarm and volume tweaks that 'nobody knows about'",
+  "'Apps every iPhone user should have' list videos (browser, blocker, offline player)"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonetipsandtricks",
+  "techtok",
+  "iphonehacks",
+  "ios",
+  "iphone",
+  "techtoktips"
+ ],
+ "avoid": [
+  "Showing or encouraging downloads of copyrighted or other creators' videos. Demo offline saving with your own or royalty-free content.",
+  "Slow intros, logo stingers or talking before the first tap. Viewers swipe within 1–2 seconds.",
+  "A hard-sell ad tone and missing branded-content disclosure. Present the app as the fix for a real problem, not as an ad.",
+  "Reposting the same unoriginal clips or misleading clickbait ('unlock any iPhone'). It drives negative feedback and gets videos called out."
+ ],
+ "evidence": [
+  {
+   "claim": "On Oct 26, 2026, 'iphone' was the #1 and 'techtok' the #4 hashtag in TikTok's Gadgets and Innovation category.",
+   "source": "https://www.trendsmcp.ai/trending-categories/tiktok-hashtags-gadgets-and-innovation-trending-october-26-2026"
+  },
+  {
+   "claim": "Top iPhone tip creators (Scott Polderman, @johnnyytech) use '5 iPhone settings to change right away' and 'Day 1 of showing you how to use your iPhone' hooks with #iphonetips #iphonetricks #ios #techtok (one tagged post is dated 9.21.26).",
+   "source": "https://www.tiktok.com/tag/phonetips"
+  },
+  {
+   "claim": "Hidden iPhone privacy-screen tricks (e.g., @alexeztechtips) are a trending iOS 26 search topic; the discover page was updated 2026-10-05.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "A text hook over a screen recording, stating the problem and then showing the app solving it in the same shot, is the default faceless app-marketing format that scales.",
+   "source": "https://traffictail.com/how-to-market-your-app-on-tiktok/"
+  },
+  {
+   "claim": "2026 retention benchmarks: aim for above 60% under 15s, 50% at 15–30s, and 40% at 30–60s.",
+   "source": "https://retensis.com/blog/tiktok-retention-rate-benchmarks-2026"
+  },
+  {
+   "claim": "Winning tech creators post searchable, save-worthy content and hit about 70% completion; screen recordings with voiceover work without showing a face.",
+   "source": "https://www.wavevision.io/blog/18-tiktok-content-ideas-for-tech-creators-that-actually-work-in-2026"
+  }
+ ]
+}
