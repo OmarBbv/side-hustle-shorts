@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Here's the [spreadsheet / website / lead list] I built in [X] minutes for a [local business type]",
+   "why": "Opens on the finished result. In a 2026 study of about 34.6K clips, showing the result first was the hook type that performed best, and you don't need to set anything up before it."
+  },
+  {
+   "template": "I've done [freelance / lead-gen work] for [X] small businesses. Here's the one thing they actually pay for",
+   "why": "Builds trust, then opens a curiosity gap, then promises a payoff, all within about 3 seconds. This was the most common story structure in the same study."
+  },
+  {
+   "template": "If your side hustle has [X] views and $0 in clients, watch this",
+   "why": "Speaks to one specific person with one specific pain, so the right viewer stops scrolling."
+  },
+  {
+   "template": "[Business type] near you is missing [Google reviews / a website / a booking link]. That's your first client",
+   "why": "Turns a local business's visible gap into a step the viewer can take today. Website-selling and local-business videos are getting thousands of likes right now."
+  },
+  {
+   "template": "Stop [cold DMing / applying on Upwork] until you see this",
+   "why": "Interrupts a habit most beginners have and suggests there's a better way."
+  },
+  {
+   "template": "I asked [X] business owners what they'd pay someone to do. Number 1 surprised me",
+   "why": "Feels like data and teases a ranked answer, so people stay for number 1."
+  },
+  {
+   "template": "The free tool that finds [X] businesses without [a website / reviews] in 60 seconds",
+   "why": "Promises a tool plus a fast demo. Clear payoff, high save rate."
+  },
+  {
+   "template": "Most 'make money online' advice is wrong. Here's what [real data / my client list] shows",
+   "why": "A skeptical, myth-busting angle stands out in a feed full of hype and builds trust without making income claims."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: result on screen at 0s, then 3 to 5 fast steps (find business, check gap, build fix, send offer) with a number overlay on every step, ending on the result shot so the video loops.",
+  "Ranked list ('3 services local businesses pay for'): count down 3, 2, 1, with tool or price-range text and one proof screenshot for each.",
+  "Data breakdown: show one surprising stat or scraped dataset, zoom in on the key number, explain why it matters, give one action step.",
+  "Myth vs reality: a hyped claim on screen gets a red X, then the realistic process, effort and time it actually takes, with a checklist overlay."
+ ],
+ "length_sec": [
+  21,
+  45
+ ],
+ "first_second": "The payoff has to be visible in frame 1: the finished lead list, website, spreadsheet or result number, with big burned-in text that restates the hook. No logo, no intro, no 'hey guys'. The voiceover starts on frame 1 and the visual changes by about 1.5 seconds.",
+ "retention": [
+  "Add a visual or audio change every 2 to 3 seconds: zoom, cursor highlight, number pop, or cut.",
+  "Use numbered steps on screen ('Step 2/4') so viewers know how much is left and stay for the last step.",
+  "Bring the hook back visually around two-thirds of the way through (for example, show the result number again).",
+  "End with a line that leads back into the opening frame so the video loops. Don't use a fade-out or a 'follow for more' outro."
+ ],
+ "topics": [
+  "Building and selling simple AI-made websites to local businesses (with cold-call or DM scripts)",
+  "Finding local businesses with service gaps (no website, few reviews) with free tools and turning that into leads",
+  "Faceless content as a service for small businesses (making short-form videos for them)",
+  "Reality checks on viral side hustles: what is real and what is hype",
+  "AI tools plus a simple service offer (automation, chatbots, follow-up emails for local shops)",
+  "Pricing and outreach teardowns: what to charge and what to send, with templates on screen"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "facelessincome",
+  "smallbusinessowner",
+  "freelancing",
+  "leadgeneration",
+  "aitools"
+ ],
+ "avoid": [
+  "Mass-produced, templated AI uploads. YouTube now ranks original Shorts higher and mass-produced uploads put monetization at risk.",
+  "Deleting and reposting videos that underperform. This can be read as spam.",
+  "Reusing the same hook wording every time. Regular viewers learn it and swipe away on reflex.",
+  "Income promises or 'get rich quick' framing ($X/month, guaranteed). It hurts trust, risks moderation, and you've asked to avoid it anyway."
+ ],
+ "evidence": [
+  {
+   "claim": "Study of 34,635 clips: showing the result in the first 2s is the top hook type; the algorithm makes an early call around 1.5s (published ~Dec 2026).",
+   "source": "https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026"
+  },
+  {
+   "claim": "Since Oct 1, 2026, original Shorts rank higher and re-uploads get less reach. YouTube says there is no ideal length, and deleting and reposting risks being treated as spam.",
+   "source": "https://outlierkit.com/resources/youtube-shorts-algorithm/"
+  },
+  {
+   "claim": "Since Aug 24, 2026, YouTube counts views at play start. Completion rate drives distribution, so a finished 20s Short often beats an abandoned 2-minute one.",
+   "source": "https://gyre.pro/blog/understanding-the-youtube-shorts-algorithm-a--guide"
+  },
+  {
+   "claim": "@autumnbouchard6's step-by-step video on building and selling a local business website with AI (includes a cold-call script) got about 11.9K likes and 158 comments.",
+   "source": "https://www.tiktok.com/discover/how-to-sell-websites-to-businesses"
+  },
+  {
+   "claim": "Reusing the same hook structure trains regular viewers to swipe away. Most viewer loss happens in the first 2 seconds.",
+   "source": "https://slushybros.com/how-to-improve-youtube-shorts-retention/"
+  },
+  {
+   "claim": "Retention fixes: make the first frame the hook, add a beat every 2 to 3 seconds, and loop the ending back to the start.",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  }
+ ]
+}
