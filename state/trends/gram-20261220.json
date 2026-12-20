@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "Seen on current #phonetip and #iphonetricks videos. It calls out iPhone owners and creates urgency, and the payoff fits in one screen recording."
+  },
+  {
+   "template": "5 iPhone settings you need to know about",
+   "why": "A numbered list tells viewers how long the video is and makes them want to see every item. A video with this title by a creator with about 7K followers got about 155 times their usual views."
+  },
+  {
+   "template": "This means your iPhone is being tracked",
+   "why": "Privacy fear stops the scroll. It's being used on #iphonetricks videos now and leads naturally into a private browser or ad blocker demo."
+  },
+  {
+   "template": "Apple quietly added a hidden setting that...",
+   "why": "'Hidden feature' wording is behind iOS 26 posts with millions of views. Only use it when the feature is real."
+  },
+  {
+   "template": "Watch what happens when I tap this",
+   "why": "Faceless videos depend on the first frame and the action on screen. This promises something visible on the screen instead of an abstract claim."
+  },
+  {
+   "template": "Stop watching ads on your iPhone. Do this instead",
+   "why": "Names a common annoyance in the first few words. Guides say faceless hooks need a number, a name or a question early."
+  },
+  {
+   "template": "How to save any video to watch offline (no Wi-Fi needed)",
+   "why": "Phrased the way people search, so it can keep getting views from TikTok search. Useful for flights and commutes."
+  },
+  {
+   "template": "Your iPhone can do ALL of this... if you know where to look",
+   "why": "An open loop that gets people to watch to the end. The wording comes from a current #phonetricks post."
+  }
+ ],
+ "formats": [
+  "Text hook over a screen recording: the problem shown in on-screen text, the app or setting fixes it in the same shot, the result, then a one-line CTA",
+  "Numbered settings list: hook such as '5 settings to change', each tip shown for 3-5 seconds with an on-screen counter, best tip last",
+  "Silent speed demo: the app solves one specific problem in 15-30 seconds with captions only and no voiceover",
+  "Before/after or myth vs. fact: Safari full of ads, or a fake 'hidden feature' claim, then the real fix shown working on screen"
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "first_second": "The iPhone screen is already mid-action or showing the result, with a big text hook of 8 words or fewer that names iPhone plus a number or the problem (ads, tracking, no Wi-Fi). No intro, logo or greeting.",
+ "retention": [
+  "Show a counter (1/5, 2/5...) and say at the start that the best tip is last",
+  "Cut or zoom every 1-2 seconds and circle exactly where to tap, so nobody waits through menus",
+  "Promise a specific moment in the hook ('the trick is at step 3') so people stay for it",
+  "End on the payoff and match the last frame to the first so the video loops cleanly; put the app name on screen at the end, not 'link in bio' at the start"
+ ],
+ "topics": [
+  "Hidden features in iOS 26 and iOS 27",
+  "Privacy and tracking: settings to turn off and private browsing",
+  "Blocking ads and pop-ups in Safari with a content blocker or private browser",
+  "Saving videos to watch offline for flights, commutes and low data",
+  "Settings to change on a new iPhone (iPhone 17 setup), timely after holiday gifts",
+  "Debunking fake 'iPhone privacy screen' claims and showing what actually works"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "appleuser",
+  "techhacks"
+ ],
+ "avoid": [
+  "Fake or exaggerated 'hidden feature' claims. Videos about a fake iPhone privacy feature were publicly debunked by Macworld.",
+  "Slow intros, logos or menu navigation before the payoff",
+  "Vague hooks with no number, product name or concrete problem",
+  "Showing how to download copyrighted or platform-protected videos, or paid app promos without TikTok's commercial content disclosure turned on; demo only with your own or licensed videos"
+ ],
+ "evidence": [
+  {
+   "claim": "A fake TikTok claiming iPhones have Samsung's 'Privacy Display' feature passed 10M views and 450K likes (Macworld, Mar 6 2026). This is older than 3 months, but the same hook was still circulating on TikTok in Oct 2026.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "@imvickyko (about 7K followers) got about 155 times their usual views with a voiceover TikTok titled '5 iPhone settings you need to know about'.",
+   "source": "https://tryvolume.app/working/tech-and-ai/settings-to-change-on-a-brand-new-device"
+  },
+  {
+   "claim": "For faceless app marketing, a text hook over a screen recording is called the default format that scales, because every new feature becomes another video.",
+   "source": "https://traffictail.com/how-to-market-your-app-on-tiktok/"
+  },
+  {
+   "claim": "Many highly liked TikToks are 21-34 seconds long.",
+   "source": "https://quso.ai/blog/best-video-length-for-tiktok"
+  },
+  {
+   "claim": "Across 1.7M app TikTok posts, the top 1% of videos got 77% of all views. In months with a breakout, the single best post brought a median 53% of the account's views.",
+   "source": "https://viral.app/blog/guides/how-to-make-an-app-go-viral"
+  },
+  {
+   "claim": "iPhone tips videos on TikTok discover pages updated Oct-Nov 2026 use #iphone #iphonetips #iphonehacks, with #iphonetricks #ios26 #techtok also common.",
+   "source": "https://www.tiktok.com/discover/for-you-tricks-for-iphone"
+  }
+ ]
+}
