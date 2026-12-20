@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "I tested [N] side hustles everyone's posting about. Here's the honest ranking.",
+   "why": "Ranked and debunk-style videos are a strong angle right now because viewers are tired of hype. A ranked list also gives people a reason to stay until #1."
+  },
+  {
+   "template": "Stop scrolling if you have [skill] and a laptop. Local businesses need this.",
+   "why": "It tells the viewer who the video is for in the first second, so the right people stay and the rest leave quickly without dragging down retention."
+  },
+  {
+   "template": "This [local business type] is losing customers because of [visible problem on screen].",
+   "why": "It opens on a real problem (a bad Google listing, missed calls, no website) shown on screen, so the stakes are visible before anyone explains them."
+  },
+  {
+   "template": "Here's the exact spreadsheet I'd use to find [N] leads before lunch.",
+   "why": "The proof is a screen recording with numbers on it, which suits a faceless video and makes the promise concrete without claiming any income."
+  },
+  {
+   "template": "Everyone says [popular side hustle]. Nobody shows you this part.",
+   "why": "It challenges common advice and opens a curiosity loop. Make sure the video actually pays it off, because YouTube judges retention across the whole channel."
+  },
+  {
+   "template": "[Tool] just did 3 hours of [task] in [N] minutes. Watch.",
+   "why": "AI-plus-money content is one of the hottest finance topics in 2026, and a before/after time comparison is easy to see at a glance."
+  },
+  {
+   "template": "If I had to start from zero in 2026 with no audience, I'd do this.",
+   "why": "A first-person plan from zero feels relatable to beginners. Adding the year makes it feel current and helps in search."
+  },
+  {
+   "template": "The cold message that actually gets small businesses to reply (word for word).",
+   "why": "It promises a specific thing people can copy, which gets saves and rewatches. Show the message on screen so viewers have to keep watching to read it."
+  }
+ ],
+ "formats": [
+  "Honest ranking: hook with the 'worst to best' promise → each item in 4-6s with an on-screen score, startup cost and time needed → #1 plus the catch → loop line back to the opening.",
+  "Screen-recorded walkthrough: the final result (spreadsheet or lead list) first → 3-5 fast steps, zoomed in, with captions and a progress bar → 'the mistake most people make' → ask viewers to comment a keyword for the template.",
+  "Business teardown: a real, anonymized local business problem on screen → why it costs them customers (numbers on screen) → the simple service that fixes it → how to offer it → a question to start comments.",
+  "Myth vs reality / AI before-after: an overhyped claim or manual task timer as text → real data, costs, timeline or the AI result → what actually works plus its limits → a series hook ('Part 2: the outreach')."
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "Show the payoff or the problem visually on frame one: big on-screen text with a specific number or claim (for example a spreadsheet of leads or a business's bad Google listing), with the voiceover already mid-sentence. No logo, fade, intro or 'hey guys'. Aim to keep about 80% of viewers past the 3-second mark.",
+ "retention": [
+  "Open a loop early and close it late: tease the ranking's #1 or 'the mistake at the end', and change the visual (zoom, cut, new number) every 1.5-3 seconds.",
+  "Keep captions on screen the whole time and put the key numbers in large text, since many people watch muted. Fit everything into the 9:16 safe zone with no letterbox bars.",
+  "Use a numbered progress structure (1/5, 2/5…) or a progress bar so viewers know how much is left. Cut setup to under 2 seconds and deliver real value before the midpoint, where you're aiming for about 60% retention.",
+  "Make the last line lead back into the first so the video loops seamlessly, and rotate hook structures between uploads so regular viewers don't swipe on a pattern they recognize."
+ ],
+ "topics": [
+  "Honest, data-backed 'side hustles ranked / most of it is a lie' reality checks (costs, time to first result, failure rates)",
+  "Using AI tools for money admin and small-business tasks (budgeting, invoicing, lead lists, review replies)",
+  "Selling simple services to local businesses: Google Business Profile cleanup, review management, missed-call text-back, basic websites",
+  "Lead generation with public data: building prospect lists from maps and directories in a spreadsheet, then personalizing outreach",
+  "Faceless content and UGC as a freelance service for brands (product demos, short-form editing for local businesses)",
+  "Selling digital products and templates (Notion, spreadsheets, client trackers) and the real numbers behind them"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "sidehustlesforbeginners",
+  "makemoneyfromhome2026",
+  "extraincome",
+  "moneytok",
+  "digitalmarketing"
+ ],
+ "avoid": [
+  "Income promises and 'easy money' framing: 'side hustle' has been flagged as the most common misleading personal-finance trend on TikTok, and both platforms limit reach for financial claims they consider deceptive.",
+  "Mass-produced, low-effort AI or stock videos with near-identical scripts. Platforms reward original content, and 'niche farm' spam accounts are dying out.",
+  "Slow openings (logo cards, fades, greetings, 'in this video…'), horizontal footage with letterbox bars, and reusing the same hook every time.",
+  "Padding a video past the point where it has delivered its value (for example stretching a 30s idea to 90s), plus vague advice without on-screen proof. Low completion rates hurt the video and, on YouTube, the whole channel."
+ ],
+ "evidence": [
+  {
+   "claim": "TikTok's 2026 length sweet spot is 21-34 seconds. Under 15 seconds is a dead zone because the algorithm rewards completion rate.",
+   "source": "https://poppify.ai/research/tiktok-video-length-sweet-spot"
+  },
+  {
+   "claim": "Benchmarks for high-retention Shorts in 2026: about 80% retention at 3 seconds, about 60% at the midpoint and about 73% average. On-screen text and pattern interrupts are listed as key traits (GoFaceless, Sep 22, 2026).",
+   "source": "https://www.gofaceless.ai/en/blog/high-retention-youtube-shorts-attributes"
+  },
+  {
+   "claim": "Most high-retention Shorts are 20-35 seconds long. Reusing the same hook structure and letterbox bars both drag retention down. Open mid-action with no intros.",
+   "source": "https://slushybros.com/how-to-improve-youtube-shorts-retention/"
+  },
+  {
+   "claim": "A side-hustle video by @businessmindset543 on TikTok's 'Trending Hashtags for Side Hustles' page (updated 2026-10-19, which shows 165.1K beside it) uses #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas. The #sidehustles tag page shows videos using #makemoneyfromhome2026 and #sidehustlesforbeginners.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Metricool's 2026 study (799,718 videos) found Shorts views up 127% year over year, more than 60% of organic views coming from the Shorts feed, and channels under 10K subscribers roughly doubling their Shorts views.",
+   "source": "https://metricool.com/faceless-youtube-channel/"
+  },
+  {
+   "claim": "A July 2025 study found 'side hustle' was the most common trending term in misleading personal-finance content on TikTok, which supports avoiding income claims. This is older than 3 months but still relevant.",
+   "source": "https://betanews.com/2025/07/16/side-hustle-is-the-most-popular-misleading-personal-finance-trend-on-tiktok"
+  }
+ ]
+}
