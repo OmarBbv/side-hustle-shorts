@@ -1,0 +1,111 @@
+{
+  "id": "reviews-20261220",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "6 one-star MyFitnessPal reviews in 3 days. 2 had no reply. Sell the alerts #shorts",
+  "description": "Side hustle idea: a one-star review alert and reply draft service for small app developers. Review tools like AppFollow start at $29/month, so developers already pay for this. In one run on MyFitnessPal (Google Play, last 3 days), 6 of the 12 new reviews were 1-star, and 2 of those had no developer reply when checked.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Dec 20, 2026, MyFitnessPal on Google Play (US and UK), from this Apify actor. AppFollow price from appfollow.io (Dec 2026, monthly billing).\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "review management",
+    "google play",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "sidehustleideas",
+    "appdeveloper",
+    "reviewmanagement"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "MyFitnessPal got six one star reviews in three days. Two still had no reply when I checked.",
+      "kicker": "Real run, Dec 20",
+      "count": {
+        "from": 0,
+        "to": 6,
+        "format": "int"
+      },
+      "line": "one-star reviews in 3 days"
+    },
+    {
+      "type": "stat",
+      "vo": "One run pulled twelve new reviews from the last three days, with stars, topics, app version and reply status.",
+      "count": {
+        "from": 0,
+        "to": 12,
+        "format": "int"
+      },
+      "line": "new reviews in one run",
+      "chips": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "cards",
+      "vo": "Six were one star. Five mentioned pricing. Two one star reviews had no developer reply yet.",
+      "cards": [
+        {
+          "name": "1-star reviews",
+          "amount": "6",
+          "meta": "of 12 new",
+          "extra": "in 3 days"
+        },
+        {
+          "name": "Mention pricing",
+          "amount": "5",
+          "meta": "of 12 new",
+          "extra": "topic tag"
+        },
+        {
+          "name": "No reply yet",
+          "amount": "2",
+          "meta": "both 1-star",
+          "extra": "at check time"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "AppFollow starts at twenty nine dollars a month. This actor runs about one cent per app check.",
+      "kicker": "Same job, smaller bill",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small app developers a weekly report: one star alerts, unanswered reviews, pricing complaints and reply drafts.",
+      "title": "Sell this",
+      "tags": [
+        "1-star alerts",
+        "Unanswered reviews",
+        "Pricing complaints",
+        "Reply drafts"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}

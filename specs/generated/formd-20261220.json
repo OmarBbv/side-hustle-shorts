@@ -1,0 +1,112 @@
+{
+  "id": "formd-20261220",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "Stop scrolling if you build websites: these startups filed for funding 2 days ago #shorts",
+  "description": "Side hustle idea for web designers and ad freelancers: when a startup files a Form D with the SEC, it has just raised money. These filings are public. My Apify actor pulls the newest ones into a lead list with company, industry, location, phone, investor count and who runs it. Then you pitch a website, an app, ads or hiring help.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from the last 3 days, pulled 20 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "web design",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "leadgeneration",
+    "webdesign"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Stop scrolling if you build websites or run ads. These startups filed funding paperwork two days ago.",
+      "kicker": "For web & ad freelancers",
+      "count": {
+        "from": 0,
+        "to": 2,
+        "format": "int"
+      },
+      "line": "days ago: fresh funding filings"
+    },
+    {
+      "type": "cards",
+      "vo": "Ace Cam, Dash 2 Dynamics, CUgentic. All filed December eighteenth, and each one lists who runs it.",
+      "cards": [
+        {
+          "name": "Ace Cam, Inc.",
+          "amount": "Filed Dec 18",
+          "meta": "Other Technology · Venice, CA",
+          "extra": "11 investors · President listed"
+        },
+        {
+          "name": "Dash 2 Dynamics, Inc.",
+          "amount": "Filed Dec 18",
+          "meta": "Other Technology · McLean, VA",
+          "extra": "8 investors · President listed"
+        },
+        {
+          "name": "CUgentic Corp",
+          "amount": "Filed Dec 18",
+          "meta": "SAFE round · Danville, CA",
+          "extra": "1 investor · 2 directors listed"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase charges ninety nine dollars a month for this kind of data. The SEC publishes it free.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "stat",
+      "vo": "One run pulled sixty fresh filings, with industry, address, phone, investor count, and who runs each company.",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "filings from the last 3 days in one run",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Investor count",
+        "Executives & directors"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then pitch what they need next. A website, an app, ads, or hiring help.",
+      "title": "Pitch them",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}
