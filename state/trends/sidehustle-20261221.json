@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "I tested [side hustle] for 30 days. Here's what actually happened.",
+   "why": "It promises a real test with a result, and the on-screen numbers make the payoff easy to believe."
+  },
+  {
+   "template": "This [side hustle] fails because of ONE mistake",
+   "why": "Starting from failure feels honest compared with get-rich-quick content. Saved faceless-Shorts idea lists now include 'Side hustle that fails because of X'."
+  },
+  {
+   "template": "Clipping/[trend] is the best side hustle of 2026… or is it?",
+   "why": "It rides a phrase people are already searching for, such as '#sidehustle' videos calling clipping the best side hustle of 2026, then adds a question to pull them in."
+  },
+  {
+   "template": "Every local [plumber/dentist] has this problem. Here's the $0 fix you can sell them.",
+   "why": "It names a specific buyer and a specific problem, which ties straight into the 'sell services to small businesses' angle."
+  },
+  {
+   "template": "I found [X] businesses with no website in 10 minutes. Here's how.",
+   "why": "Showing a lead-gen spreadsheet or map scrape on screen is visual proof, and it doesn't need a face."
+  },
+  {
+   "template": "Stop doing [popular hustle]. Do this instead.",
+   "why": "Going against a popular idea works well for faceless accounts. Bold claims signal a payoff without needing a face to build trust."
+  },
+  {
+   "template": "Here's the exact message I send to [business type] (copy it)",
+   "why": "A script people can reuse gets saved and shared, and the full message is the reward for watching to the end."
+  },
+  {
+   "template": "[Number] on screen: 'What 100 cold emails actually got me'",
+   "why": "Opening on a real, unhyped stat makes people curious and lets you be transparent without promising income."
+  }
+ ],
+ "formats": [
+  "Screen-record tutorial: hook stat (0-2s) → 3 fast steps showing tool/sheet/map → result shown on screen → CTA 'part 2' or 'comment KEYWORD'",
+  "Myth vs reality / 'most of it is a lie': viral hustle claim → what it actually takes (time, skills, cost) → one legit alternative",
+  "Experiment log: 'Day X of trying [service] for local businesses' series with running numbers in a corner counter",
+  "Text-message/email mockup: show the outreach DM → business reply → breakdown of why it worked, with a voiceover and captions"
+ ],
+ "length_sec": [
+  15,
+  45
+ ],
+ "first_second": "Start with motion and the payoff. Put a bold number or claim on screen (for example '47 leads, 0 ads'), start the voiceover on the very first frame, and show visual proof (a spreadsheet, dashboard or DM) right away. No intro, no logo, no 'hey guys'.",
+ "retention": [
+  "Fast cuts with word-by-word captions. Change the visual every 1-2 seconds so a faceless video never sits still.",
+  "Put an open loop in the hook ('the third one surprised me') and pay it off only in the last 2 seconds.",
+  "Make the last line lead back into the first so the video loops. Replays count, and rewatches can push retention above 100%.",
+  "Fact-check every number and date, and show it as a counter or highlight. Believable specifics keep skeptical money-content viewers watching."
+ ],
+ "topics": [
+  "Clipping (editing long-form creators' content into shorts) as a side hustle",
+  "Faceless UGC creation for brands (real, but getting more competitive)",
+  "Selling AI setups to local small businesses (chatbots, review replies, missed-call text-back)",
+  "Lead generation: scraping Google Maps or directories and selling lead lists to local service businesses",
+  "TikTok Shop affiliate and digital products (creators promoting other people's products)",
+  "Hustle reality checks: debunking viral side hustles and showing real time, cost and effort"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "onlinemoney",
+  "entrepreneur",
+  "money",
+  "financialfreedom",
+  "sidehustleideas",
+  "freelancing"
+ ],
+ "avoid": [
+  "Income promises or 'money in seconds' and get-rich-quick framing. TikTok moderates get-rich-quick schemes under its regulated commercial activities policy.",
+  "Pushing MLMs or 'link in bio bundle' bait with no value. TikTok's policy specifically lists multi-level marketing.",
+  "Generic stock footage with a robotic narration. Faceless Shorts with a clear voiceover or a consistent avatar hold viewers much better.",
+  "Slow intros, logos or context-setting before the hook. Most drop-off happens in the first 0-3 seconds."
+ ],
+ "evidence": [
+  {
+   "claim": "Since March 2025, a Shorts view counts as soon as the video starts or replays, so hook and retention matter more than ever. Faceless Shorts with a clear voiceover or consistent AI avatar reportedly retain 58% better than generic stock-footage formats (Dec 2026 article; a vendor blog, so its numbers aren't independently verified).",
+   "source": "https://www.anijam.ai/blog/youtube-shorts-trends/"
+  },
+  {
+   "claim": "Target 70-90% average retention and under 30% swipe-away on Shorts and TikToks (the source calls these rules of thumb, not official platform thresholds). Faceless videos lose the most viewers in the 0-3 second hook window, and loops can push retention above 100%.",
+   "source": "https://www.vidpal.ai/blog/how-to-improve-retention-on-faceless-videos-2026"
+  },
+  {
+   "claim": "A recent TikTok #sidehustle post from @kellanhenneberry calls clipping 'the best side hustle of 2026'. Other side-hustle creators in the same feed use #onlinemoney and #financialfreedom.",
+   "source": "https://www.tiktok.com/discover/getsidehustles"
+  },
+  {
+   "claim": "Faceless money and side-hustle Shorts retain best at 15-45 seconds, and creators are told to fact-check every date and number.",
+   "source": "https://www.viibeo.com/blog/faceless-youtube-shorts-viral-growth-2026"
+  },
+  {
+   "claim": "TikTok moderates get-rich-quick schemes, financial scams and MLM content.",
+   "source": "https://www.tiktok.com/safety/en/policies-and-engagement/regulated-commercial-activities"
+  },
+  {
+   "claim": "Short-form formats that win in 2026 include faceless explainers and tutorials with tight cuts, on-screen text and a payoff worth sharing.",
+   "source": "https://www.revid.ai/blog/short-form-video-trends"
+  }
+ ],
+ "limitations": "The search tool hit its usage limit after only a few queries, so this rests on a thin evidence base. No source gave per-video view counts for this niche. Most retention and length figures come from vendor blogs, not platform data. The hashtags were seen on side-hustle TikTok and in common niche use, but their actual reach wasn't measured. Check them against current top posts before relying on them."
+}
