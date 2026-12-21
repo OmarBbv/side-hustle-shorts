@@ -1,0 +1,109 @@
+{
+  "id": "pagespeed-20261221",
+  "actor": "PageSpeed Insights & Core Web Vitals Monitor",
+  "actorUrl": "apify.com/omarbbv/pagespeed-core-web-vitals-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "pagespeed.png",
+  "accent": "#F97316",
+  "title": "Google's test: Fox News took 18s to load on mobile. Speed fixes sell from $30 #shorts",
+  "description": "Side hustle idea: website speed fixes. In Google's mobile lab test today, foxnews.com took over 18 seconds to show its main content. Freelancers sell speed optimization on Fiverr starting around $30 per gig. My Apify actor runs Google PageSpeed Insights on every site in your list and lists the top fixes, so you know who to pitch and what to offer.\n\nTry it: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\n\nData: real PageSpeed Insights mobile scores and Core Web Vitals from one run of the actor on Dec 21, 2026 (source: Google PageSpeed Insights). Fiverr price from fiverr.com speed optimization gigs (Dec 2026).\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "website speed",
+    "pagespeed",
+    "core web vitals",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Google's mobile test took eighteen seconds to load Fox News. I tested four big news sites, and the last one surprised me.",
+      "kicker": "Google's own test",
+      "count": {
+        "from": 0,
+        "to": 18,
+        "format": "int"
+      },
+      "line": "seconds for foxnews.com to load on mobile"
+    },
+    {
+      "type": "vs",
+      "vo": "Freelancers sell speed fixes on Fiverr from around thirty dollars a gig. Spotting slow sites uses Google's free data.",
+      "kicker": "What it pays",
+      "left": {
+        "label": "Speed fix gig",
+        "price": "$30+",
+        "note": "on Fiverr"
+      },
+      "right": {
+        "label": "Finding leads",
+        "price": "$0",
+        "note": "Google's own data"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "One run, mobile scores out of a hundred: Fox News thirty, ESPN thirty-five, USA Today thirty-seven. Each with its top fixes listed.",
+      "cards": [
+        {
+          "name": "foxnews.com",
+          "amount": "30",
+          "meta": "Mobile performance score",
+          "extra": "Top fix: render-blocking requests"
+        },
+        {
+          "name": "espn.com",
+          "amount": "35",
+          "meta": "Mobile performance score",
+          "extra": "Top fix: render-blocking requests"
+        },
+        {
+          "name": "usatoday.com",
+          "amount": "37",
+          "meta": "Mobile performance score",
+          "extra": "Top fix: JavaScript run time"
+        }
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell what the report lists: less unused JavaScript, fewer render-blocking files, better caching. Pitch it to slow local business sites.",
+      "title": "What you sell",
+      "tags": [
+        "Unused JavaScript",
+        "Render-blocking files",
+        "Better caching"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "The surprise: weather.com scored best at fifty, yet it was the only site that failed Core Web Vitals with real users.",
+      "count": {
+        "from": 0,
+        "to": 50,
+        "format": "int"
+      },
+      "line": "weather.com: best score, only site that failed",
+      "chips": [
+        "Core Web Vitals: failed",
+        "INP: needs improvement",
+        "CLS: needs improvement"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search PageSpeed and Core Web Vitals Monitor on Apify. Link in the description.",
+      "title": "PageSpeed &\nWeb Vitals Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "webdesign",
+    "seo"
+  ]
+}
