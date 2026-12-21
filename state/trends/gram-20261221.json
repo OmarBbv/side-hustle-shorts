@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It's a direct command aimed at every iPhone owner. Videos currently tagged #phonetip use this exact opener."
+  },
+  {
+   "template": "This means your iPhone is being tracked…",
+   "why": "Privacy fear makes people stop scrolling, and it leads naturally into a private-browser or ad-blocker demo. Only use it if the claim is actually true."
+  },
+  {
+   "template": "It's called [feature] and it's hiding in your settings",
+   "why": "Naming a specific feature creates curiosity and promises an easy payoff. It's used on current iPhone-tips discover pages."
+  },
+  {
+   "template": "Your iPhone can do ALL of this… IF you know where to look 👀",
+   "why": "Sets up a list, so viewers keep watching to see every item. This line appears on the #phonetricks tag page."
+  },
+  {
+   "template": "[N] iPhone tricks Apple never told you (iOS [version])",
+   "why": "A number plus the version keeps it timely and searchable. Version-numbered tip lists like 'Top 4 iOS 26 Tips' are among the top results."
+  },
+  {
+   "template": "Stop scrolling if you watch videos on the plane / subway with no signal",
+   "why": "Speaks to a specific pain point, then the app saves the videos offline as the fix. The person it describes feels called out right away."
+  },
+  {
+   "template": "Watch what happens at step three",
+   "why": "A faceless hook for screen recordings. It gives viewers a reason to stay until a set moment in the video."
+  },
+  {
+   "template": "Ads on your iPhone? Watch this same page with and without [app]",
+   "why": "Promises a before-and-after comparison. Viewers stay to see the difference, and the app proves itself."
+  }
+ ],
+ "formats": [
+  "Screen-record demo: text hook on screen (0–1s), show the problem (ads or a tracking pop-up), show the fix in the app, show the result, with a short voiceover throughout",
+  "Numbered hidden-features list: 'N iPhone tricks' with one tip every 4–6s, built-in iOS tips first and the promoted app as the last or strongest tip",
+  "Before/after split: the same website or video in Safari with ads on top, then clean in the ad blocker or private browser underneath, with an on-screen counter of blocked ads",
+  "Silent speed demo / step tutorial: Settings path shown step by step ('Settings > … > …') with big captions, made to be saved and rewatched"
+ ],
+ "length_sec": [
+  20,
+  40
+ ],
+ "first_second": "Show the hook as large on-screen text over a phone screen that's already moving, with the problem visible (an ad pop-up, a 'no connection' screen, or a privacy warning). No intro, no logo, no 'hey guys'. The voiceover starts at frame 1.",
+ "retention": [
+  "Count the tips out loud ('3 of 4…') and save the best one for last so viewers stick around to the end",
+  "Cut or zoom every 1–2 seconds (tap highlights, zooms on toggles) so the screen recording never sits still",
+  "Put a visual payoff near the end, like the ad-blocked count or the video playing in airplane mode, and say early on that it's coming",
+  "End on a cut that loops back to the hook, or a 'save this so you don't lose it' line, to get replays and saves"
+ ],
+ "topics": [
+  "Hidden privacy settings and 'your iPhone is being tracked' checks, leading into a private browser",
+  "Ad-free browsing: Safari with ads vs. an ad blocker, side by side",
+  "Saving your own or permitted videos and podcasts to watch offline on flights, commutes, or the subway",
+  "Features in the newest iOS version and a 'first things to do on your new iPhone' list",
+  "Privacy screen and anti-snooping tricks for public places",
+  "Accessibility and buried settings 'most people overlook' (Assistive Access, battery, alarm and volume tweaks)"
+ ],
+ "hashtags": [
+  "iphone",
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios26",
+  "techtok",
+  "techtoktips",
+  "privacysettings"
+ ],
+ "avoid": [
+  "Showing downloads of copyrighted videos from other platforms or streaming services. This gets flagged and removed and breaks the rule against copyrighted content. Demo only your own or permitted media.",
+  "Reposted or stitched clips from other tech creators. Unoriginal, recycled screen recordings get less reach, so record your own.",
+  "Videos under about 15s or with a slow, logo-first intro. That's the completion 'dead zone', and the hook is gone before the demo starts.",
+  "False fear-bait (fake 'you're hacked' claims) and hard-sell ad language or spammy tags like #fyp #viral. They lead to misleading-content strikes and low trust."
+ ],
+ "evidence": [
+  {
+   "claim": "The NeoByte account (@neobyte76) got 65.4K likes for '4 unknown tips for your iPhone with iOS 26', using the #iphone #iphonehack #ios26 #techtok tag set. Note: limited search budget meant ad-blocker and offline-video niche examples could not be pulled directly; patterns are taken from the closely related iPhone-tips and privacy content.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "Alex EZ Tech Tips (@alexeztechtips) appears at the top for a 'hidden iPhone privacy screen trick' (discover page updated 2026-10-05), which shows privacy angles are trending.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "Openers like 'If you have an iPhone change this setting on your phone now', 'This means your iPhone is being tracked' and 'Your iPhone can do ALL of this... IF you know where to look' are used with #iphonetips #iphonetricks #iphonehack #techtoktips #privacysettings.",
+   "source": "https://www.tiktok.com/tag/phonetip?lang=en"
+  },
+  {
+   "claim": "OpusClip data: 21–34s gives the best completion rate, and 31–60s earns more total watch time if retention stays above 60%.",
+   "source": "https://www.opus.pro/blog/tiktok-length-format-retention-data"
+  },
+  {
+   "claim": "For promoting an app on TikTok, the guide recommends recording your phone screen doing the main task, adding a text hook on top, and a short voiceover.",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "Screen recordings convert best per view. A roughly 20-second recording of the app solving the exact problem named in the caption works best.",
+   "source": "https://reelflood.com/blog/faceless-tiktok-account-guide-2026"
+  }
+ ]
+}
