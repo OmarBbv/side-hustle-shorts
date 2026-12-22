@@ -1,0 +1,106 @@
+{
+ "hooks": [
+  {
+   "template": "I messaged [X] local businesses with this one offer. Here's what happened.",
+   "why": "Opens on the result and promises a story with a number at the end. Viewers stay to find out the outcome. Show the tally of replies, not money earned."
+  },
+  {
+   "template": "Nobody talks about this [boring] side hustle, but small businesses need it.",
+   "why": "A 'secret others miss' hook. These are common in 2026 hook guides because they create a curiosity gap in under 2 seconds."
+  },
+  {
+   "template": "This [restaurant/dentist] has no website. Watch me find 50 more like it in 60 seconds.",
+   "why": "Shows a real gap you can see on screen, then a clear task. The count of leads found gives viewers a progress bar to follow."
+  },
+  {
+   "template": "Stop doing [freelance platform gigs] if you can do this instead.",
+   "why": "Pushes back on common advice. Freelancers who disagree comment, and comment speed is an early ranking signal."
+  },
+  {
+   "template": "You don't need a face, followers or a degree to sell this simple service.",
+   "why": "Removes the reasons people give for not starting. This 'faceless / no experience' framing is everywhere in top side-hustle captions."
+  },
+  {
+   "template": "3 services local businesses will pay for that take under an hour. Number 3 is the easiest.",
+   "why": "A numbered list with a teaser on the last item. This pulls people to the end, and completion is the main ranking signal."
+  },
+  {
+   "template": "Here's the exact message I send to small businesses (screenshot).",
+   "why": "Promises something concrete viewers can copy. It earns saves and rewatches because people pause to read the screenshot."
+  },
+  {
+   "template": "Everyone's selling AI courses. I'd do this boring thing instead.",
+   "why": "Plays on fatigue with hype and 'too good to be true' claims, which builds trust. Skepticism about viral hustles is a current theme in coverage."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: 1-line hook with the result on screen → Google Maps/search showing businesses with no website or bad reviews → on-screen counter of leads found → 'what I'd offer them' → loop back to the opening frame",
+  "Numbered list: '3 services small businesses need' → one 5–7s beat per item, each with a big on-screen number (time to do, tools needed) → best item last → CTA to comment a keyword",
+  "Outreach teardown: blurred screenshot of a cold DM or email → voiceover going through it line by line with highlight boxes → the response, shown honestly (including rejections) → 'save this template'",
+  "Myth vs. reality: a viral side-hustle claim on screen → a red X and the real numbers (hours, costs, effort) → the realistic alternative service → a question to start a debate in the comments"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "Show the payoff or problem as a visual with bold text, and start the voiceover on frame 1. For example, a business listing with 'NO WEBSITE' circled, or a counter reading '47 leads'. No greeting, logo, intro or slow zoom. The text and the spoken words should match and fit in about 10 words.",
+ "retention": [
+  "Use a progress element on screen (a counter, checklist or 'step 2/3') so viewers can see how much is left and why it's worth staying.",
+  "Cut the visual every 1.5–2.5s (zoom into the screen recording, highlight box, new screenshot) and have captions follow each word of the voiceover.",
+  "Hold back the result or the best item until the last 3–5 seconds, and say so early ('the reply is at the end').",
+  "End with a seamless loop: make the last line lead back into the opening line so replays count as completion and rewatches."
+ ],
+ "topics": [
+  "Finding local businesses with no website or a broken one through Google Maps, and offering a simple fix",
+  "Selling simple AI automations to small businesses (missed-call text-back, booking reminders, review-request flows), without hype",
+  "Lead lists as a service: building niche contact lists for agencies and B2B sellers, focused on ethics and compliance",
+  "Cold outreach teardowns: real DMs and emails to small businesses, scored on screen, rejections included",
+  "Side hustle reality checks: debunking viral 'easy money' claims and showing realistic time and effort numbers",
+  "Faceless content as a service: making short videos or managing Google Business Profiles for local shops"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "makemoneyonlineforbeginners",
+  "faceless",
+  "freelancing",
+  "smallbiztips",
+  "businesstok"
+ ],
+ "avoid": [
+  "Re-uploaded or lightly edited clips from other creators. Since Oct 1, 2026, YouTube's Shorts recommendations favor original content and cut the reach of re-uploads.",
+  "Income screenshots, '$X/month' promises or 'passive income' guarantees. They draw policy and spam scrutiny and hurt trust, and skeptical 'most of it is a lie' coverage of viral hustles is growing.",
+  "Slow intros: greetings, a logo, or a 3–4s setup before the hook. Hooks under 2s keep noticeably more viewers than 4-second setups.",
+  "Padding to hit 60s+, and generic AI voiceover or stock footage with nothing original added. Completion drops with every extra 15s, and TikTok is reported to favor authentic human creators over mass-produced AI content."
+ ],
+ "evidence": [
+  {
+   "claim": "Hooks under 2 seconds keep 15–25% more viewers than 4-second setups. Each extra 15s of runtime cuts completion about 8–12% for educational content. Loop endings are recommended for Shorts under 35s. (Third-party blog estimate, about 2 months old)",
+   "source": "https://www.vidcola.com/blog/youtube-shorts-length"
+  },
+  {
+   "claim": "Since Oct 1, 2026, YouTube Shorts recommendations favor original content and cut the reach of re-uploads. Separately, a view now counts when a Short starts or replays, while monetization is tied to engaged views.",
+   "source": "https://outlierkit.com/resources/youtube-shorts-algorithm/"
+  },
+  {
+   "claim": "TikTok's strongest ranking signals are completion rate, rewatch rate and how fast early engagement comes in. A rewatch rate above 15–20% is a strong signal, and a 15s video watched in full beats a 60s video watched halfway. (Third-party analysis)",
+   "source": "https://www.socialync.io/blog/tiktok-algorithm-2026-what-works-now"
+  },
+  {
+   "claim": "TikTok's own ad guidance says to introduce the content proposition in the first 3 seconds. Opening with a greeting or a logo is flagged as a hook mistake.",
+   "source": "https://clipnovia.io/blog/viral-hook-formulas-for-short-form-video"
+  },
+  {
+   "claim": "Side-hustle videos on TikTok (page updated Oct 2026) use #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas. Faceless side-hustle creators such as @ivoryelm use #faceless #makemoneyonlineforbeginners with a 'comment FACELESS' CTA. I left #PassiveIncome out of the list above because it reads like an income promise.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Faceless side hustles are trending hard on TikTok and Instagram, but a mid-2026 review found most viral side-hustle claims overstated, which supports a no-hype, reality-check approach. (Medium opinion piece, published about 7 months ago, so outside the 3-month window)",
+   "source": "https://medium.com/no-time/i-researched-every-side-hustle-going-viral-in-2026-most-of-it-is-a-lie-d2b74eb21d08"
+  },
+  {
+   "note": "Limits of this research: the search tool hit its usage limit after the first round, so I couldn't find dated, high-view-count examples or named competitor accounts specific to selling services or lead generation to small businesses. Most sources are third-party blogs, not official platform data, and some benchmark figures are reported estimates. Several sources (the Socialync piece and the hashtag platform guides) are 5–7 months old, older than the requested 3-month window. The hooks, formats and topics are my own templates based on general 2026 short-form research; they are not proven niche examples. Check them against the TikTok and YouTube search results for 'google maps leads', 'no website business' and 'local business side hustle' before relying on them."
+  }
+ ]
+}
