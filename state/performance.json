@@ -1,14 +1,24 @@
 {
  "tiktok:grambrowser": [
   {
+   "id": "6b297f2c559f09b033d072c2",
+   "text": "Phone screen too small? Play your saved videos on the big TV 📺\n\nGram Browser saves videos to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttp",
+   "dueAt": "2026-12-21T20:04:03.000Z",
+   "views": 94,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.18
+  },
+  {
    "id": "6b27f5240a2e7b2b42797281",
    "text": "Finish that lecture offline: background playback and playback speed on iPhone\n\nSave videos from web pages and play them offline, in the background, at your own speed. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttps",
    "dueAt": "2026-12-20T16:02:52.000Z",
-   "views": 161,
-   "likes": 1,
+   "views": 228,
+   "likes": 3,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.16
+   "avgWatchSec": 1.28
   },
   {
    "id": "6b269fbd71b6616dbb02fedd",
@@ -24,21 +34,21 @@
    "id": "6b2559361e0027272aa5b219",
    "text": "No Wi-Fi on your flight? Save videos from web pages in one tap Gram Browser saves videos from web pages to its own file manager so you can watch offline, and it blocks ads and trackers. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is A",
    "dueAt": "2026-12-18T16:33:02.000Z",
-   "views": 95,
+   "views": 96,
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.36
+   "avgWatchSec": 1.37
   },
   {
    "id": "6b240990587a3358294bcfc6",
    "text": "Watch your saved videos on the big TV with Chromecast or AirPlay 📺 Gram Browser saves files to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. htt",
    "dueAt": "2026-12-17T16:40:56.000Z",
-   "views": 188,
+   "views": 192,
    "likes": 1,
    "shares": 0,
    "comments": 2,
-   "avgWatchSec": 1.67
+   "avgWatchSec": 1.65
   },
   {
    "id": "6b2227f93bd148c2c9b03477",
@@ -64,8 +74,8 @@
    "id": "6b1f45f4cc218f1d97dc87f1",
    "text": "Save a video from a web page and watch it offline on iPhone Save videos from web pages on iPhone and watch them offline on a flight or the subway. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/app",
    "dueAt": "2026-12-14T01:57:16.000Z",
-   "views": 176,
-   "likes": 3,
+   "views": 195,
+   "likes": 4,
    "shares": 0,
    "comments": 0,
    "avgWatchSec": 2.12
@@ -78,7 +88,7 @@
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.73
+   "avgWatchSec": 1.12
   },
   {
    "id": "6b1cb7ddf30f22d706a16804",
@@ -114,21 +124,21 @@
    "id": "6b19f13dffb6fd582ec6eb1c",
    "text": "Save a video from a web page in one tap and watch it offline Gram Browser blocks ads and trackers, and saves videos from web pages to watch offline. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/a",
    "dueAt": "2026-12-10T00:54:29.000Z",
-   "views": 155,
+   "views": 156,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.75
+   "avgWatchSec": 1.71
   },
   {
    "id": "6b19f13ae0c82bff34fd9786",
    "text": "Pick your quality before you save and keep storage free Gram Browser blocks ads and trackers, and saves files to its own file manager so you choose what stays on your phone. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated.",
    "dueAt": "2026-12-10T04:54:25.000Z",
-   "views": 155,
+   "views": 156,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.17
+   "avgWatchSec": 1.19
   },
   {
    "id": "6b192eae0f245079dc37c704",
@@ -183,24 +193,44 @@
  ],
  "tiktok:data.side.hustles": [
   {
-   "id": "6b27f9230a2e7b2b427ac324",
-   "text": "Stop scrolling if you build websites: these startups filed for funding 2 days ago\n\nTool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #leadgeneration #webdesign",
-   "dueAt": "2026-12-20T22:19:55.000Z",
-   "views": 76,
+   "id": "6b29851a55f9eed0a5c52703",
+   "text": "Google's test: Fox News took 18s to load on mobile. Speed fixes sell from $30\n\nTool: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #webdesign #seo",
+   "dueAt": "2026-12-22T02:29:22.000Z",
+   "views": 29,
+   "likes": 2,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 2.75
+  },
+  {
+   "id": "6b2984599fbd59a0909f895d",
+   "text": "400 Uber reviews in one run. The newest 25 had zero replies. Sell the fix\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #sidehustleideas #freelancing #appdeveloper",
+   "dueAt": "2026-12-21T20:26:09.000Z",
+   "views": 83,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.77
+   "avgWatchSec": 1.83
+  },
+  {
+   "id": "6b27f9230a2e7b2b427ac324",
+   "text": "Stop scrolling if you build websites: these startups filed for funding 2 days ago\n\nTool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #leadgeneration #webdesign",
+   "dueAt": "2026-12-20T22:19:55.000Z",
+   "views": 112,
+   "likes": 1,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 2.21
   },
   {
    "id": "6b27f863c7a6e541bd470f0b",
    "text": "6 one-star MyFitnessPal reviews in 3 days. 2 had no reply. Sell the alerts\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #sidehustleideas #appdeveloper #reviewmanagement",
    "dueAt": "2026-12-20T16:16:43.000Z",
-   "views": 85,
+   "views": 116,
    "likes": 4,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.69
+   "avgWatchSec": 1.87
   },
   {
    "id": "6b26a42fbd21f8f7dd292217",
@@ -256,11 +286,11 @@
    "id": "6b240f494243e6bf301e2477",
    "text": "239 open jobs at Duolingo and Reddit in one run. Each is a recruiting lead Tool: https://apify.com/omarbbv/career-site-jobs-scraper No income guarantee. AI voiceover. #sidehustle #makemoneyonline #recruiting #recruiter #hiring",
    "dueAt": "2026-12-17T23:05:21.000Z",
-   "views": 111,
+   "views": 112,
    "likes": 3,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.16
+   "avgWatchSec": 2.15
   },
   {
    "id": "6b2229a43bd148c2c9b0ea05",
@@ -340,7 +370,7 @@
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.72
+   "avgWatchSec": 1.29
   },
   {
    "id": "6b1cbea5bc9ba00e32445922",
@@ -350,7 +380,7 @@
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.89
+   "avgWatchSec": 1.15
   },
   {
    "id": "6b1cbe5c6424bceeb2f5485d",
@@ -555,10 +585,20 @@
  ],
  "youtube:Data Side Hustles": [
   {
+   "id": "6b298459863ca9cf1ddc6ab6",
+   "text": "400 Uber reviews in one run. The newest 25 had zero replies. Sell the fix #shorts\n\nSide hustle idea: a review alert and reply-draft service for small app developers. Even Uber's newest Google Play reviews were sitting without a developer reply. Review tools like AppFollow start at $29/month, so deve",
+   "dueAt": "2026-12-21T20:26:09.000Z",
+   "views": 6,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": null
+  },
+  {
    "id": "6b27f864ba690c34a1576069",
    "text": "6 one-star MyFitnessPal reviews in 3 days. 2 had no reply. Sell the alerts #shorts\n\nSide hustle idea: a one-star review alert and reply draft service for small app developers. Review tools like AppFollow start at $29/month, so developers already pay for this. In one run on MyFitnessPal (Google Play,",
    "dueAt": "2026-12-20T16:16:43.000Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "shares": 0,
    "comments": 0,
@@ -648,7 +688,7 @@
    "id": "6b192f3e7ae706b2432a2215",
    "text": "One free search pulled 60 fresh startup funding filings. Here's who to pitch #shorts\n\nSide hustle idea: companies that just filed a funding round are worth a cold email. Freelancers can offer websites, ads, apps or hiring help. Every US private funding round is filed with the SEC as a Form D, and it",
    "dueAt": "2026-12-09T11:06:45.000Z",
-   "views": 16,
+   "views": 19,
    "likes": 0,
    "shares": 0,
    "comments": 0,

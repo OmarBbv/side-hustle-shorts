@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "iPhone users: this buried setting is why your [Safari/videos/battery] acts like this",
+   "why": "It names who the video is for and promises one specific fix. In 2026 hook libraries, this 'identity call' style scores highest on retention."
+  },
+  {
+   "template": "iPhone tricks nobody told you about (#1 is the one you'll actually use)",
+   "why": "Faceless app accounts use this curiosity line to slip their app in as one tip among general phone tips."
+  },
+  {
+   "template": "Stop using Safari like this if you hate pop-up ads",
+   "why": "It hits a real annoyance and leads straight into the ad-blocker or private-browser demo. Opera and Brave tips with #iphonetips use this angle."
+  },
+  {
+   "template": "Apple quietly added this, and almost nobody has turned it on",
+   "why": "'Hidden setting' wording is what the privacy-screen trend used to get millions of views in October and November 2026. Only use it for features that really exist."
+  },
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "This is a common tag-page hook. It's urgent, it's for everyone with an iPhone, and the payoff is quick."
+  },
+  {
+   "template": "Save this before you get on the plane: how to watch videos with no Wi-Fi",
+   "why": "It ties offline viewing to a situation people are in during the holidays and gets people to save the video, which helps distribution."
+  },
+  {
+   "template": "Watch what happens to this page when I turn ads off",
+   "why": "It opens on the result: a before-and-after screen recording with the cluttered page and then the clean page. Faceless app hook guides say to lead with this."
+  },
+  {
+   "template": "Everyone's posting this iPhone 'privacy feature'. Here's what actually works",
+   "why": "Debunking piggybacks on viral fake-feature videos (10M+ views) and earns trust and comments. Point to a real setting or app."
+  }
+ ],
+ "formats": [
+  "Before/after screen recording: a cluttered or ad-filled page as the first frame, a 1-line text overlay, the key tap by about 2s, the clean result, then a soft app mention.",
+  "Numbered 'hidden iPhone tricks' list: 3–5 quick screen-recorded tips, two built-in iOS tips first, the app tip third, and the strongest tip saved for last.",
+  "Slideshow carousel: hook slide, then 4–6 screenshots with one step each, an 'app name in comments' slide and a save CTA. Repost the winners later as screen-recording walkthroughs.",
+  "Problem → fix POV: text 'me trying to watch videos on the subway with no signal', the frustration shot, then the save-offline flow in the app, then it playing in airplane mode."
+ ],
+ "length_sec": [
+  15,
+  34
+ ],
+ "first_second": "Show the result in the first frame: the ad-free page, the video playing in airplane mode, or the hidden setting already switched on. Put one short text line on screen (6 words or fewer) saying what it is and who it's for, and get to the key tap or the 'before' shot by about 2s. Don't open on a logo, splash screen or onboarding.",
+ "retention": [
+  "Promise one specific thing, or say the count up front ('3 settings'). A huge list makes viewers think the video will take forever.",
+  "Show the 'before' clearly, then tease the reveal ('watch the page at 0:06') so viewers wait for the payoff.",
+  "Cut every 1.5–2s, zoom in on the exact tap, and put a step number or caption on every screen so it works with the sound off.",
+  "Save the best tip or the airplane-mode proof for last, and end on a frame that loops back to the first, which also invites rewatches."
+ ],
+ "topics": [
+  "Side-angle privacy screen: the October–November 2026 trend, including debunking fake versions and showing real alternatives",
+  "Blocking pop-ups and ads in Safari vs. a dedicated private browser with a built-in ad blocker",
+  "Saving videos to watch offline for flights, commutes and holiday travel",
+  "Hidden iOS 26 settings for iPhone 17 / 17 Pro owners: home screen, widgets, privacy toggles",
+  "Private browsing that actually stays private: tracker blocking, locked private tabs, no history",
+  "Background or offline playback using a browser's playlist feature (the Brave-style trick)"
+ ],
+ "hashtags": [
+  "iphone",
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios26",
+  "techtok",
+  "apple",
+  "iphonehack"
+ ],
+ "avoid": [
+  "Faking iPhone features or showing edited 'hidden settings' that don't exist. They get debunked publicly and destroy trust.",
+  "Opening on the app logo, App Store page or onboarding instead of the result.",
+  "Overpromising lists ('50 hacks') or slow, uncut screen recordings that look long-winded and get scrolled past.",
+  "Hard-sell ad tone, or videos made only of in-app footage. Mix in useful built-in iOS tips so it looks like normal content, and turn on the disclosure toggle for paid or sponsored posts."
+ ],
+ "evidence": [
+  {
+   "claim": "Faceless app hooks: show the app's result in the first frame with one short line of text, cut to the 'before' or key tap by about 2s, and leave logos and onboarding out of the opening (article dated about Oct 30, 2026).",
+   "source": "https://studioposting.com/blog/tiktok-hooks-for-apps-first-3-seconds-faceless"
+  },
+  {
+   "claim": "A TikTok discover page last updated 2026-11-02 shows 'hidden iPhone update of 2026' privacy-screen videos with #iphone #ios26 #privacyscreen #iphonehack, and notes that Apple never confirmed the feature.",
+   "source": "https://www.tiktok.com/discover/how-to-make-your-phone-dark-from-the-side-for-privacy"
+  },
+  {
+   "claim": "Macworld debunked viral fake iPhone 'Privacy Display' TikToks; one had more than 10M views and 450K likes. This is older than 3 months but explains the current trend.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "Faceless app accounts mix their app's features with general phone hacks under hooks like 'iPhone tricks nobody told you about' (article dated about Nov 4, 2026).",
+   "source": "https://appslideshow.com/blog/faceless-tiktok-account-ideas-for-apps"
+  },
+  {
+   "claim": "Identity-call hooks score highest in retention testing and work especially well for small accounts (hook library dated about Oct 2026).",
+   "source": "https://www.socialync.io/viral-hooks-library"
+  },
+  {
+   "claim": "Top iPhone tips videos (page updated about Oct 2026) use #iphone #iphonetips #iphonehacks with iPhone 17 Pro home-screen and widget tips.",
+   "source": "https://www.tiktok.com/discover/iphone-tips-and-tricks?lang=en"
+  }
+ ]
+}
