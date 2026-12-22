@@ -1,0 +1,111 @@
+{
+  "id": "jobs-20261222",
+  "actor": "Career Site Jobs Scraper",
+  "actorUrl": "apify.com/omarbbv/career-site-jobs-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "jobs.png",
+  "accent": "#3B82F6",
+  "title": "Plaid posted a job yesterday. Recruiters charge 18-25% to fill roles like it #shorts",
+  "description": "Side hustle idea: freelance recruiting, no audience needed. Agency recruiters typically charge 18-25% of the hire's first-year salary (Upwork). A job that is still open is a lead. Plaid posted a new role on Dec 21, and a Databricks sales role has been listed since Dec 2023. My Apify actor pulls open jobs straight from company career sites on 14 applicant tracking systems: Workday, Greenhouse, Lever, Ashby and more.\n\nTry it: https://apify.com/omarbbv/career-site-jobs-scraper\n\nData: real run on Dec 22, 2026, from the public career sites of Plaid (Ashby) and Databricks (Greenhouse), 500 jobs. Fee range from upwork.com recruiter fee guide.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelance recruiter",
+    "recruiting",
+    "plaid jobs",
+    "databricks jobs",
+    "ashby",
+    "greenhouse",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "recruiting",
+    "recruiter",
+    "sidehustleideas"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Plaid posted this job yesterday. Recruiters typically charge eighteen to twenty five percent of first year salary to fill roles like it.",
+      "kicker": "Posted yesterday",
+      "count": {
+        "from": 0,
+        "to": 18,
+        "format": "int"
+      },
+      "line": "% of first-year salary: low end of a recruiter fee"
+    },
+    {
+      "type": "cards",
+      "vo": "Plaid posted a partnerships role yesterday. Its backend engineer role has been listed since May. A Databricks sales role, since twenty twenty three.",
+      "cards": [
+        {
+          "name": "Plaid",
+          "amount": "Dec 21",
+          "meta": "AI Partner Development Manager",
+          "extra": "$186K - $244.8K listed"
+        },
+        {
+          "name": "Plaid",
+          "amount": "Since May",
+          "meta": "Software Engineer, Backend",
+          "extra": "$176.4K - $226.8K listed"
+        },
+        {
+          "name": "Databricks",
+          "amount": "Since 2023",
+          "meta": "Account Executive, India",
+          "extra": "posted Dec 2023, still listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "My Apify actor read both career sites directly. One run returned five hundred jobs with title, location, date posted, and salary when listed.",
+      "count": {
+        "from": 0,
+        "to": 500,
+        "format": "int"
+      },
+      "line": "jobs in one run from 2 companies",
+      "chips": [
+        "Title",
+        "Location",
+        "Date posted",
+        "Remote",
+        "Salary"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Plaid's jobs came from Ashby, Databricks' from Greenhouse. It works on fourteen hiring systems.",
+      "title": "14 job systems",
+      "tags": [
+        "Ashby",
+        "Greenhouse",
+        "Workday",
+        "Lever",
+        "SmartRecruiters"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Roles open for months are your leads. Offer the hiring team candidates, starting with one role you understand.",
+      "title": "Pitch them",
+      "tags": [
+        "Open 30+ days",
+        "Hard-to-fill roles",
+        "Remote teams",
+        "New departments"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Career Site Jobs Scraper on Apify. Link in the description.",
+      "title": "Career Site\nJobs Scraper",
+      "sub": "on Apify Store"
+    }
+  ]
+}
