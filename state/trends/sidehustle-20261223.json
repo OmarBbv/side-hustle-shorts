@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Everyone says [common money advice]. Here's why that's wrong for you.",
+   "why": "Turns a belief the viewer already holds upside down, which makes them stop and wonder what comes next. Finance and education Shorts use this constantly."
+  },
+  {
+   "template": "This local business is losing customers every week because of one missing thing (number on screen).",
+   "why": "Shows what's at stake right away, plus a specific number, but holds back the fix so people stay for the payoff."
+  },
+  {
+   "template": "I found [N] businesses in my city with no website in under 10 minutes. Here's the exact search.",
+   "why": "A screen-recording outcome they can copy. The process is the reward, and it doesn't promise any income."
+  },
+  {
+   "template": "Stop scrolling if you know how to use [Google Sheets / Canva / ChatGPT]. Small businesses need this.",
+   "why": "Calls out a skill the viewer already has, so they feel it applies to them."
+  },
+  {
+   "template": "The #1 mistake beginners make when they cold-message small businesses.",
+   "why": "A mistake-framed hook that gives value immediately. Fear of doing it wrong keeps people watching."
+  },
+  {
+   "template": "Free data most people ignore: [public dataset / Google Maps reviews / job boards].",
+   "why": "Curiosity plus a feeling of insider knowledge. Works well in a faceless voiceover with the source shown on screen."
+  },
+  {
+   "template": "Simple service, real price list: what freelancers charge for [task] (rates on screen).",
+   "why": "Concrete numbers stop the scroll. Frame them as market rates, not earnings."
+  },
+  {
+   "template": "Watch me turn a 1-star-review list into a lead list in 30 seconds.",
+   "why": "Opens mid-action with a timed promise, so the viewer stays to see if it works in time."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: result frame (0-1s) → 3-4 fast steps with zoom-ins every 2-3s → final result → line that loops back to the first frame",
+  "Myth vs reality: on-screen myth (0-2s) → 'here's what actually works' → 3 data points/numbers → one-line takeaway + 'comment X for the template'",
+  "Numbered list ('3 services any small business will pay for'): number counter on screen, each item gets ~5-8s with a real example screenshot, save-bait ending",
+  "Teardown / case breakdown: show a real (anonymized) local business problem → audit in 3 checks → the fixed version as a before/after → CTA to follow for part 2"
+ ],
+ "length_sec": [
+  21,
+  45
+ ],
+ "first_second": "The first frame has to be the hook: the end result or the stakes (a number, a lead list, a before/after) shown on screen, with bold text and a voiceover starting mid-sentence. No logo card, fade-in or 'hey guys'.",
+ "retention": [
+  "Add a visual or audio change every 2-3 seconds (zoom, number pop, cut, sound effect) so the screen recording never sits still",
+  "Hold the payoff (the final number, the template or the step that matters most) until the last 3-5 seconds, and say early on that it's coming",
+  "Write the last line so it flows back into the first line, which encourages loops and replays that add to watch time",
+  "Rotate your hook structures and use clean vertical framing. Reusing the same hook teaches regular viewers to swipe on reflex, and letterboxed crops waste a third of the screen"
+ ],
+ "topics": [
+  "Using AI tools to find and qualify local-business leads (Google Maps, review gaps, missing websites)",
+  "Selling simple services to small businesses: Google Business Profile setup, review replies, basic websites, booking links",
+  "Faceless content and digital-marketing side hustles, shown as a step-by-step process rather than as income",
+  "Freelance rate breakdowns and 'what clients actually pay for' using public marketplace data",
+  "Myth-busting popular TikTok side hustles (dropshipping, transcription, 'passive income') with real numbers",
+  "Data skills as a service: spreadsheets, dashboards, scraping public data, data cleanup for small businesses"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "money",
+  "facelessmarketing",
+  "digitalmarketing",
+  "marketingtips",
+  "digitalproducts",
+  "freelancing",
+  "smallbusiness"
+ ],
+ "avoid": [
+  "Mass-produced, templated faceless Shorts (near-identical uploads, slideshows, reposted clips with no commentary). They reach fewer people and can be demonetized under YouTube's 'inauthentic content' policy",
+  "Slow intros, logo cards, fades or greetings that use up the first 2 seconds before the hook",
+  "Income claims and 'get rich' framing. They hurt credibility and risk platform penalties; show the process and market rates instead",
+  "Clips under ~15 seconds that end before the hook pays off, and low average watch time. Distribution stalls after the first test wave"
+ ],
+ "evidence": [
+  {
+   "claim": "Current faceless side-hustle TikToks (e.g., @dirtywatermillionaire / Outlaw Creative CO) pair step-by-step faceless marketing content with #money #sidehustle #facelessmarketing #digitalmarketing #marketingtips. TikTok Discover page last updated 2026-10-26. No view counts were available from the sources I found.",
+   "source": "https://www.tiktok.com/discover/faceless-digital-marketing-videos"
+  },
+  {
+   "claim": "A strong YouTube Shorts retention rate is about 70-85%. Recommended fixes are to make the first frame the hook, add a beat every 2-3 seconds, and write endings that loop back to the start.",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "The 'contradicted expectation' hook (state a belief, then reverse it) is used constantly in education and finance Shorts.",
+   "source": "https://onetube.io/blog/youtube-shorts-ideas-that-work"
+  },
+  {
+   "claim": "TikTok's algorithm treats length as neutral. It increasingly pushes 1-3 minute videos when completion and engagement hold up (Hootsuite, Nov 2026). One 2026 study puts the sweet spot at 21-34 seconds and treats under 15 seconds as a dead zone.",
+   "source": "https://blog.hootsuite.com/tiktok-algorithm/"
+  },
+  {
+   "claim": "Reusing the same hook structure trains viewers to swipe on reflex. Logo cards, slow fades and 'hey guys' intros cost about 2 seconds and gain nothing.",
+   "source": "https://slushybros.com/how-to-improve-youtube-shorts-retention/"
+  },
+  {
+   "claim": "Under YouTube's 2025-2026 inauthentic-content enforcement, the cheapest faceless Shorts formats (re-uploads, compilations with no commentary, templated slideshows) now reach fewer people. Being faceless or using AI is not penalized in itself.",
+   "source": "https://milesinsights.com/youtube-inauthentic-content-policy/"
+  }
+ ]
+}
