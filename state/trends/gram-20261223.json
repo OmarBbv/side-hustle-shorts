@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Here are [N] hidden iPhone features that might make you delete some of your apps",
+   "why": "This is a real hook from @letsdodiz's numbered 'Things You Didn't Know Your iPhone Could Do' series. It promises to replace apps people already use, which sets up a natural pitch for your app."
+  },
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It's widely used on #phonetip and #iphonetips videos. It's urgent and applies to every iPhone owner, and it works best with a privacy setting."
+  },
+  {
+   "template": "Your iPhone has a hidden privacy screen, and nobody uses it",
+   "why": "Privacy-screen tricks from @alexeztechtips and @amaspann.ai are among the most visible iPhone tips right now. They hand off easily to a private-browser pitch."
+  },
+  {
+   "template": "Your iPhone can do ALL of this… if you know where to look 👀",
+   "why": "This is a curiosity-gap hook seen on #phonetricks videos. It leaves an open loop that the list has to close."
+  },
+  {
+   "template": "Watch this so it doesn't happen to you",
+   "why": "Security warnings like 'the new way hackers get into your phone' are trending under #iphonehacks. Fear of loss makes people stop scrolling and sets up a privacy or ad-blocker app."
+  },
+  {
+   "template": "[N] iOS 26 tips every iPhone user needs to know",
+   "why": "Using the current iOS version makes the video feel new and pulls in search traffic. NeoByte's '4 unknown iOS 26 tips' video got about 65K likes."
+  },
+  {
+   "template": "This one uses a built-in feature most people completely overlook",
+   "why": "This line comes from top #iphonehacks videos. It suggests you're sharing insider knowledge, and showing the native feature first earns trust before you mention the app."
+  },
+  {
+   "template": "Stop letting ads take over your Safari. Do this instead",
+   "why": "Show a problem everyone has (pop-ups and ads) in the first frame, then a before/after. This is a template I put together for the ad-blocker angle, not a copied example."
+  }
+ ],
+ "formats": [
+  "Numbered hidden-features list: hook text over a screen recording, then 3–5 quick tips with taps highlighted, with the app as the last 'best' tip, then 'Save this + follow for Part X'",
+  "Problem → fix screen recording: show the annoyance (ads, someone looking at your screen, no signal) for 1–2s, then the Settings path or app demo step by step, then the final result",
+  "Faceless slideshow: 5–7 text-heavy image slides on a trending sound, each slide one tip, the app shown on the last slide",
+  "Episodic series: 'Episode N of Things Your iPhone Can Do' with a consistent title card, one feature per episode, ending with a cliffhanger for the next part"
+ ],
+ "length_sec": [
+  15,
+  40
+ ],
+ "first_second": "Put the end result or the problem on screen in frame one, along with a big text hook. For example, a Safari page full of ads with the text 'Your iPhone can block all of this.' Start on screen immediately, with no logo, intro or 'hey guys', so the promise lands before the 3-second mark.",
+ "retention": [
+  "Deliver the first payoff right after the 3-second mark. Show the first tip fast instead of talking about it.",
+  "Use a numbered list and save the strongest tip for last, and say so ('#4 is the one nobody knows'). That keeps viewers watching to the end.",
+  "Change something on screen every 1–2 seconds (zoom on the tap, circle highlight, text update) to match the pace of top screen-recording tips.",
+  "End on a loop or a hook for the next part ('Part 8 tomorrow', or a last frame that matches the first) to raise completion and rewatches."
+ ],
+ "topics": [
+  "Hidden privacy screen tricks (Reduce White Point plus a Back Tap shortcut) that hand off to private browsing",
+  "iOS 26 hidden features and settings to change right now",
+  "Phone security warnings ('how hackers get in'), then lockdown settings and a private browser",
+  "Safari ad and pop-up blocking: native settings vs. a content-blocker app",
+  "Built-in features that replace third-party apps, with your app as the 'one you still need'",
+  "Offline viewing for flights and commutes: saving your own or properly licensed content to watch without signal"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios26",
+  "techtok",
+  "iphone",
+  "privacy",
+  "techtips"
+ ],
+ "avoid": [
+  "Showing downloads of other creators' YouTube/TikTok videos or copyrighted shows when pitching the 'save videos offline' angle. Demo with your own or licensed content.",
+  "Slow intros, logos or talking before the payoff. Early drop-off stops distribution.",
+  "Reposting other creators' tip videos or leaving their watermarks on screen. Make your own screen recordings.",
+  "Exaggerated claims like 'blocks ALL ads everywhere' or '100% untraceable', plus loads of unrelated hashtags (#fyp #viral #usa). Keep claims accurate and tags on-niche."
+ ],
+ "evidence": [
+  {
+   "claim": "Creator @alexeztechtips posted a hidden iPhone privacy-screen trick that tops TikTok's 'screen display privacy iOS 26' discovery page (updated 2026-10-05). @amaspann.ai posted a similar Reduce White Point and shortcut privacy-screen video about 30 days ago.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "NeoByte (@neobyte76) got about 65.4K likes for '4 unknown tips for your iPhone with iOS 26'. Top captions pair #iphone #iphonetips #iphonehacks #ios26 #techtok.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "@letsdodiz runs an episodic series ('Episode 7 of Things You Didn't Know Your iPhone Could Do') with the hook '5 hidden features that might make you delete some of your third-party apps' and the CTA 'Save this video and follow for Part 8'.",
+   "source": "https://www.tiktok.com/@letsdodiz/video/7540886585819090231"
+  },
+  {
+   "claim": "A November 2026 guide to promoting apps on TikTok says faceless slideshows and screen recordings with text and voiceover are common formats for apps.",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "2026 retention advice: deliver the hook's promise within the first few seconds after the 3-second mark.",
+   "source": "https://hypenest.ai/blogs/tiktok-algorithm-2026-video-hooks-retention"
+  },
+  {
+   "claim": "Length guidance from late 2026: 7–15s for maximum loop rate and 30–60s for most educational content. Completion rate is the key signal.",
+   "source": "https://blitzcutai.com/blog/how-long-should-tiktok-videos-be"
+  }
+ ]
+}

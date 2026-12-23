@@ -1,24 +1,34 @@
 {
  "tiktok:grambrowser": [
   {
-   "id": "6b297f2c559f09b033d072c2",
-   "text": "Phone screen too small? Play your saved videos on the big TV 📺\n\nGram Browser saves videos to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttp",
-   "dueAt": "2026-12-21T20:04:03.000Z",
-   "views": 94,
+   "id": "6b2ab14eebb2a1830b583aee",
+   "text": "No signal on the plane? Save a video from a web page and watch it offline\n\nGram Browser saves videos from web pages to its own file manager for offline playback, and blocks ads and trackers. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover",
+   "dueAt": "2026-12-22T17:50:13.000Z",
+   "views": 86,
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.18
+   "avgWatchSec": 1.52
+  },
+  {
+   "id": "6b297f2c559f09b033d072c2",
+   "text": "Phone screen too small? Play your saved videos on the big TV 📺\n\nGram Browser saves videos to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttp",
+   "dueAt": "2026-12-21T20:04:03.000Z",
+   "views": 274,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.22
   },
   {
    "id": "6b27f5240a2e7b2b42797281",
    "text": "Finish that lecture offline: background playback and playback speed on iPhone\n\nSave videos from web pages and play them offline, in the background, at your own speed. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttps",
    "dueAt": "2026-12-20T16:02:52.000Z",
-   "views": 228,
+   "views": 253,
    "likes": 3,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.28
+   "avgWatchSec": 1.3
   },
   {
    "id": "6b269fbd71b6616dbb02fedd",
@@ -34,11 +44,11 @@
    "id": "6b2559361e0027272aa5b219",
    "text": "No Wi-Fi on your flight? Save videos from web pages in one tap Gram Browser saves videos from web pages to its own file manager so you can watch offline, and it blocks ads and trackers. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is A",
    "dueAt": "2026-12-18T16:33:02.000Z",
-   "views": 96,
+   "views": 100,
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.37
+   "avgWatchSec": 1.42
   },
   {
    "id": "6b240990587a3358294bcfc6",
@@ -74,11 +84,11 @@
    "id": "6b1f45f4cc218f1d97dc87f1",
    "text": "Save a video from a web page and watch it offline on iPhone Save videos from web pages on iPhone and watch them offline on a flight or the subway. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/app",
    "dueAt": "2026-12-14T01:57:16.000Z",
-   "views": 195,
+   "views": 209,
    "likes": 4,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.12
+   "avgWatchSec": 1.66
   },
   {
    "id": "6b1df649cc218f1d977986c0",
@@ -124,7 +134,7 @@
    "id": "6b19f13dffb6fd582ec6eb1c",
    "text": "Save a video from a web page in one tap and watch it offline Gram Browser blocks ads and trackers, and saves videos from web pages to watch offline. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/a",
    "dueAt": "2026-12-10T00:54:29.000Z",
-   "views": 156,
+   "views": 158,
    "likes": 1,
    "shares": 0,
    "comments": 0,
@@ -193,34 +203,54 @@
  ],
  "tiktok:data.side.hustles": [
   {
-   "id": "6b29851a55f9eed0a5c52703",
-   "text": "Google's test: Fox News took 18s to load on mobile. Speed fixes sell from $30\n\nTool: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #webdesign #seo",
-   "dueAt": "2026-12-22T02:29:22.000Z",
-   "views": 29,
+   "id": "6b2ab5d6325413f17a65ae3b",
+   "text": "Plaid posted a job yesterday. Recruiters charge 18-25% to fill roles like it\n\nTool: https://apify.com/omarbbv/career-site-jobs-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #recruiting #recruiter #sidehustleideas",
+   "dueAt": "2026-12-23T00:09:34.000Z",
+   "views": 61,
    "likes": 2,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.75
+   "avgWatchSec": 2.03
+  },
+  {
+   "id": "6b2ab56bfa9d6c9e04963b99",
+   "text": "Airbnb got 94 reviews in 3 days. The newest had no reply\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #appdeveloper #indiedev",
+   "dueAt": "2026-12-22T18:07:47.000Z",
+   "views": 84,
+   "likes": 1,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.75
+  },
+  {
+   "id": "6b29851a55f9eed0a5c52703",
+   "text": "Google's test: Fox News took 18s to load on mobile. Speed fixes sell from $30\n\nTool: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #webdesign #seo",
+   "dueAt": "2026-12-22T02:29:22.000Z",
+   "views": 173,
+   "likes": 5,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 2.34
   },
   {
    "id": "6b2984599fbd59a0909f895d",
    "text": "400 Uber reviews in one run. The newest 25 had zero replies. Sell the fix\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #sidehustleideas #freelancing #appdeveloper",
    "dueAt": "2026-12-21T20:26:09.000Z",
-   "views": 83,
+   "views": 143,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.83
+   "avgWatchSec": 1.92
   },
   {
    "id": "6b27f9230a2e7b2b427ac324",
    "text": "Stop scrolling if you build websites: these startups filed for funding 2 days ago\n\nTool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #leadgeneration #webdesign",
    "dueAt": "2026-12-20T22:19:55.000Z",
-   "views": 112,
+   "views": 115,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.21
+   "avgWatchSec": 2.23
   },
   {
    "id": "6b27f863c7a6e541bd470f0b",
@@ -346,11 +376,11 @@
    "id": "6b1f4c9f5764005428b29ef7",
    "text": "NordVPN ranks #8 for vpn in the US but #12 in Germany. Sell that report Tool: https://apify.com/omarbbv/app-store-play-keyword-rank-tracker No income guarantee. AI voiceover. #sidehustle #makemoneyonline #aso #appmarketing #indiedev",
    "dueAt": "2026-12-14T02:25:42.000Z",
-   "views": 75,
+   "views": 76,
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.44
+   "avgWatchSec": 0.96
   },
   {
    "id": "6b1dfe0874fb13340927845b",
@@ -360,7 +390,7 @@
    "likes": 2,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.77
+   "avgWatchSec": 1.23
   },
   {
    "id": "6b1dfd412efac0defcee59c8",
@@ -588,7 +618,7 @@
    "id": "6b298459863ca9cf1ddc6ab6",
    "text": "400 Uber reviews in one run. The newest 25 had zero replies. Sell the fix #shorts\n\nSide hustle idea: a review alert and reply-draft service for small app developers. Even Uber's newest Google Play reviews were sitting without a developer reply. Review tools like AppFollow start at $29/month, so deve",
    "dueAt": "2026-12-21T20:26:09.000Z",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "shares": 0,
    "comments": 0,
