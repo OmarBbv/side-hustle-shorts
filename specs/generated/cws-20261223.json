@@ -1,0 +1,95 @@
+{
+  "id": "cws-20261223",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "EXIF Viewer Pro: 2.44 stars from 466 ratings, and the dev email is public #shorts",
+  "description": "Side hustle idea: look for Chrome extensions with low ratings and offer their developers small paid fixes, like bug fixes, a clearer store page, UI polish or translations. Their contact details are public on the Chrome Web Store. My Apify actor finds extensions by keyword or category and returns users, rating and the developer's public email, website and address.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Dec 23, 2026 (public Chrome Web Store listings, keyword \"productivity\"). Please follow anti-spam laws when you contact anyone.\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "lead generation",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "leadgeneration"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Four hundred sixty six ratings, averaging two point four four stars. That's EXIF Viewer Pro, and the developer's email is public.",
+      "kicker": "Free lead source",
+      "count": {
+        "from": 0,
+        "to": 466,
+        "format": "int"
+      },
+      "line": "ratings · EXIF Viewer Pro averages 2.44★"
+    },
+    {
+      "type": "cards",
+      "vo": "Same search, more unhappy users: TTV LOL PRO, Forest and Secure Browser. Each one lists a developer email.",
+      "cards": [
+        {
+          "name": "TTV LOL PRO",
+          "amount": "2.55★",
+          "meta": "367 ratings",
+          "extra": "developer email listed"
+        },
+        {
+          "name": "Forest",
+          "amount": "3.08★",
+          "meta": "1,424 ratings",
+          "extra": "support email listed"
+        },
+        {
+          "name": "Secure Browser",
+          "amount": "3.18★",
+          "meta": "929 ratings",
+          "extra": "developer email listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One productivity search returned thirty extensions, each with at least ten thousand users and a public developer email.",
+      "count": {
+        "from": 0,
+        "to": 30,
+        "format": "int"
+      },
+      "line": "productivity extensions with a public email",
+      "chips": [
+        "Keyword: productivity",
+        "10K+ users each",
+        "Email listed",
+        "Rating + count"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Low stars point to problems users complain about. Read the reviews, then pitch one small fix that matches them.",
+      "title": "Pitch one fix",
+      "tags": [
+        "Bug fixes",
+        "Store listing",
+        "UI polish",
+        "Translations"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}
