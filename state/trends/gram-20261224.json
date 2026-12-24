@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "TURN OFF these iPhone settings in iOS 26 ❌",
+   "why": "Viewers don't want to lose something, and the iOS version makes it feel current. Creators like @kaansanity use this exact pattern in top #iphonetips posts."
+  },
+  {
+   "template": "Your iPhone has a hidden [feature] and almost nobody uses it",
+   "why": "It opens a question viewers want answered. Privacy-screen versions of this hook were still spreading in iOS 26 posts as of October 2026."
+  },
+  {
+   "template": "If you use your phone in public, do this right now",
+   "why": "It speaks to a specific situation and plays on privacy worries, so viewers feel it's about them."
+  },
+  {
+   "template": "I was today years old when I learned your iPhone can [X]",
+   "why": "It's a familiar TikTok phrase that tells viewers there's a quick reveal coming. It shows up often under #iphonetips."
+  },
+  {
+   "template": "[N] iPhone tricks Apple won't tell you",
+   "why": "A list with a number tells viewers how long the video is and hints at insider knowledge. It's a common caption under #iphonetricks."
+  },
+  {
+   "template": "Still getting pop-up ads in Safari? Watch this",
+   "why": "It names a daily annoyance in the first second, which leads naturally to showing an ad blocker or private browser."
+  },
+  {
+   "template": "Flying soon with no Wi-Fi? Save your videos like this first",
+   "why": "It's tied to a moment and ready for holiday travel right now. It leads into the offline-viewing feature without sounding like an ad."
+  },
+  {
+   "template": "Stop scrolling if your iPhone battery is dead by 3pm",
+   "why": "It speaks to a common problem, so the right people stop scrolling. Battery-fix tip lists keep coming back in this niche."
+  }
+ ],
+ "formats": [
+  "Screen recording + text hook: show the result in frame 1 → 3–5 quick steps with tap highlights and zooms → end on the result again (or the app reveal) + 'save this'",
+  "Numbered listicle ('5 hidden iOS 26 tricks'): an on-screen counter, one tip per 3–5 seconds, best tip last; the app goes in as one of the tips, ideally the last one",
+  "Problem → fix: show the pain on screen (pop-ups, trackers, buffering with no signal) → 'so I switched to this' → quick demo of the real app → before/after split",
+  "Faceless photo slideshow (5–7 slides): slide 1 hook in big text → slides 2–5 one tip or app screen each with one caption → app name on the last slide"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "The first frame has to show the result already happening (ads gone, video playing in airplane mode, the hidden setting switched on), with big hook text on screen at the same time. No logo, no intro and no blank Settings screen. A sharp drop before 1 second means the first frame didn't work.",
+ "retention": [
+  "Pay off the hook's promise right after the 3-second mark (show the first step or result), then stack more steps so the video never stalls.",
+  "Use a visible counter ('1/5', '2/5'…) and save the most surprising tip or the app reveal for last so people stay to the end.",
+  "Put new on-screen text or a zoom/tap highlight every 1–2 seconds and burn in captions so the video works on mute.",
+  "Loop the ending back to the opening shot and add 'save this so you don't forget'. Replays and saves both help how far the video spreads."
+ ],
+ "topics": [
+  "Privacy on your iPhone in public: stopping people reading your screen over your shoulder, private browsing, blocking trackers. These keep getting views, but only show features that really exist.",
+  "iOS 26 settings to turn off for battery and privacy",
+  "Pop-up-free browsing: ad blocker, Picture-in-Picture and background play, split screen in a private browser",
+  "Saving videos to watch offline for flights, road trips and the subway (fits holiday travel right now)",
+  "New iPhone 17 setup tips for people who got one as a gift (December/January)",
+  "Little-known iOS tools like Live Text reading QR codes inside saved photos"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonehacks",
+  "ios26",
+  "techtips",
+  "iphone",
+  "apple",
+  "privatebrowser"
+ ],
+ "avoid": [
+  "Showing fake or unreleased features (like the fake 'iOS 26 Privacy Display' videos). Debunking articles and angry comments damage trust, and TikTok can label or remove misleading content.",
+  "Framing the app as a way to download or rip other people's, YouTube's or streaming services' videos. That's a copyright and IP-policy risk. Pitch it as saving your own content or watching offline instead.",
+  "Opening with the app logo or an ad-style pitch, or showing features the app doesn't have. People swipe away early, and misleading demos lead to bad App Store reviews.",
+  "Engagement bait ('comment LINK'), bought likes or views, and reposting clips with other platforms' watermarks. Fake engagement breaks the Community Guidelines and lowers reach."
+ ],
+ "evidence": [
+  {
+   "claim": "Viral TikToks with 10M+ views falsely claimed iPhones have Samsung's 'Privacy Display' feature. This is the main example of fake features drawing views and then debunks (dated March 6, 2026, so older than 3 months).",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "The privacy-screen trend was still active in October 2026: @alexeztechtips ('iPhone trick to hide your screen from the side', #iphonetips #iphonetricks #iphonehack #techtips) and several 'iOS 26.5 privacy screen' posts.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  },
+  {
+   "claim": "In 176,367 TikToks (Oct 2025–Oct 2026), median views were 58K–76K for every length bucket. TikToks with 100M+ views had a median length of 22 seconds, and 30–60s is recommended for educational videos.",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "A steep drop before 1 second means the first frame failed. A drop at 3–5 seconds is fixed by paying off the hook's promise right after the 3-second mark.",
+   "source": "https://hypenest.ai/blogs/tiktok-algorithm-2026-video-hooks-retention"
+  },
+  {
+   "claim": "Faceless app formats such as screen recording + voiceover, text over footage and slideshows work well. Put the app on the last slide, not the first (Nov 2026 guide).",
+   "source": "https://fayro.io/guides/faceless-tiktok-for-apps"
+  },
+  {
+   "claim": "Top #iphonetips posts use captions like 'TURN OFF these BAD iPhone settings in iOS 26 ❌' (@kaansanity) and 'I was today years old when I learned…', with stacked tags #iphonetricks #iphonetips #iphonehacks #ios26.",
+   "source": "https://www.tiktok.com/tag/iphonetips?lang=en"
+  }
+ ],
+ "notes": "My search tool hit its limit partway through, so this rests on 8 searches. I found no reliable view counts for named private-browser, ad-blocker or offline-video accounts in the last 3 months. The one hard view count (10M+) is from March 2026. The hooks are matched to captions currently visible on TikTok tag pages, but they haven't been measured against each other."
+}
