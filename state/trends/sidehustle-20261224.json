@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you [identity: have a laptop and 2 free hours / can use Google Maps], this is for you",
+   "why": "Identity-call hooks are one of 4 patterns that scored consistently high in a 2026 test of 30 TikTok hooks. They tell the right viewer this is for them in under a second."
+  },
+  {
+   "template": "Stop [common habit, e.g. 'cold DMing 100 businesses'], do this instead",
+   "why": "Contrarian hooks make a common habit look like wasted effort and promise a fix. That makes people curious enough to keep watching."
+  },
+  {
+   "template": "I found [number] local businesses on Google Maps with no website. Here's what I sent them",
+   "why": "A 'receipt' hook leads with proof you can see on screen, like a spreadsheet or a count. This style dominates in 2026 money content."
+  },
+  {
+   "template": "This free [tool / dataset] is replacing a [$X/month tool] and nobody's talking about it",
+   "why": "This open-loop hook names a specific object and leaves a curiosity gap, so viewers stay to see what it is."
+  },
+  {
+   "template": "I tested [N] side hustles from TikTok. Only [1] was actually worth it",
+   "why": "Showing effort plus a filtered list feels like a trustworthy shortcut. It also suits the current skeptical, myth-busting mood."
+  },
+  {
+   "template": "My biggest mistake selling [service] to small businesses (cost me [time/clients])",
+   "why": "Confession hooks build trust. They work well when 'guru' content gets met with suspicion."
+  },
+  {
+   "template": "Here's what gurus don't tell you about [lead gen / freelancing / AI agencies]",
+   "why": "This 'what they don't tell you' angle is common in 2026 finance hooks and fits the anti-hype mood."
+  },
+  {
+   "template": "[Odd specific number] [businesses / leads / emails] in [time]. Here's the exact sheet",
+   "why": "Odd, specific numbers shown on screen feel real and are easy to screenshot. That brings saves and rewatches."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook text on the first frame → zoom into the tool or spreadsheet → 3 fast steps with on-screen numbers → reveal the result → end on a frame that loops back to the start",
+  "Ranked list / tier list: 'I ranked N side hustles' → counter overlay (#5 to #1) → one stat per item → save the best for last so people watch to the end",
+  "Myth vs reality: claim from a viral video on screen → 'what actually happens' with real numbers, costs, hours and rejection rates → one honest takeaway",
+  "Mini case study / receipt: 'I sent [N] outreach messages' → show the template (blurred) → reply-rate numbers → what you'd change → comment-keyword CTA"
+ ],
+ "length_sec": [
+  21,
+  45
+ ],
+ "first_second": "The first frame has to be the hook. Show bold text plus something to look at (a spreadsheet, a Maps search, a number), and start the voiceover mid-sentence with no logo, no intro and no 'hey guys'. State the payoff within 3 seconds.",
+ "retention": [
+  "Change the visual every 1.5–2 seconds (zoom, cut, new overlay) and cut every pause",
+  "Use word-by-word dynamic captions, with the key numbers highlighted in a different color",
+  "Open a loop early ('the 3rd one is the one that worked') and hold the payoff until the end, but give one quick win in the first half",
+  "End on a line or frame that flows back into the opening so the video loops. Rewatches act as a reach multiplier on TikTok."
+ ],
+ "topics": [
+  "Finding local businesses with no website or bad reviews on Google Maps and offering a simple fix",
+  "AI tools that replace paid software for freelancers (free or cheap tool stacks)",
+  "Honest 'I tested viral side hustles' myth-busting with real hours and costs",
+  "Cold outreach teardowns: DM and email templates with reply-rate numbers",
+  "Faceless content as a service: making short videos for small businesses",
+  "Selling simple data or lead lists and research to small businesses, including what's legal or ethical and what isn't"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "passiveincome",
+  "moneytok",
+  "extraincome",
+  "howtomakemoney",
+  "facelessincome"
+ ],
+ "avoid": [
+  "Income claims or 'make $X/week' promises. They get flagged as misleading, kill trust and invite skeptical comments.",
+  "Slow intros, logos or talking before the point. Shorts first measures how many people swipe away.",
+  "Generic, robotic AI voiceovers over stock B-roll with no real screen proof. It reads as low-effort and gets swiped.",
+  "Padding past the point (60s+ when the idea fits in 30s). Completion rate decides reach, and 2026 reporting says about 70% completion is now needed."
+ ],
+ "evidence": [
+  {
+   "claim": "In a 2026 test of 30 TikTok hooks, only 4 patterns scored consistently high: Identity Call, Contrarian Strike, Open Loop and Confession (article ~205 days old, so outside the 3-month window)",
+   "source": "https://www.hookmafia.io/blog/i-tested-30-viral-tiktok-hooks-here-s-what-actually-works-in-2026"
+  },
+  {
+   "claim": "The 'Receipt' hook (open with proof of a purchase or result) dominates TikTok money/Shop content (~70 days old)",
+   "source": "https://www.hookmafia.io/blog/7-tiktok-side-hustles-ranked-what-actually-pays-in-2026"
+  },
+  {
+   "claim": "The Shorts algorithm tests swipe-away rate before anything else, so hook in the first 1–2 seconds; dynamic captioning is a high-retention technique (~42 days old)",
+   "source": "https://scalelab.com/en/41-tips-to-make-youtube-shorts-viral"
+  },
+  {
+   "claim": "Retention is decided in the first frame and second: open mid-action with a text hook, state the point within 3 seconds, cut pauses, and loop the ending (~67 days old)",
+   "source": "https://www.asendify.co/blog/short-form-retention-editing/"
+  },
+  {
+   "claim": "TikTok now tests videos with followers first, and follower engagement in the first ~30 minutes gates wider For You page reach (~41 days old)",
+   "source": "https://allgoodmarketing.com/algorithm-updates/tiktok/"
+  },
+  {
+   "claim": "Side-hustle TikToks updated 2026-10-19 use #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas (~66 days old)",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  }
+ ]
+}
