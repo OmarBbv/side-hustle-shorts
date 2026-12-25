@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It speaks to every iPhone owner and tells them to act. This exact line keeps showing up on top #iphonetips and #phonetip posts."
+  },
+  {
+   "template": "X hidden features you'll wish you knew sooner",
+   "why": "A numbered list tells viewers how long the video is and sets up a reveal. Creators like @letsdodiz use it and number the videos as an episode series."
+  },
+  {
+   "template": "This hidden feature might make you delete some of your third-party apps",
+   "why": "It suggests the viewer is paying for apps they don't need. It also works the other way: show what iOS can't do, then show your app doing it."
+  },
+  {
+   "template": "Your iPhone can do this and you never noticed",
+   "why": "This is the 'secret button' angle. The Back Tap video reached more than 1M views in its first day because most people didn't know the feature existed."
+  },
+  {
+   "template": "Watch this so it doesn't happen to you",
+   "why": "Fear of a privacy or security problem keeps people watching. It fits private-browser and ad-blocker apps well, and it's a recurring line in #iphonetips security posts."
+  },
+  {
+   "template": "Stop letting people see your screen / your history",
+   "why": "Privacy-screen tricks were among the most-watched iPhone topics of 2026. It moves straight into a private-browser demo."
+  },
+  {
+   "template": "No Wi-Fi on the flight? Do this before you board",
+   "why": "It names a specific situation the viewer recognizes, which makes the offline-video app the obvious fix. It also matches holiday travel right now."
+  },
+  {
+   "template": "Everyone's using the wrong way to [task] on iPhone",
+   "why": "It challenges how people already do something and promises a better way, which leads into a quick before-and-after comparison."
+  }
+ ],
+ "formats": [
+  "Screen demo with a text hook: text on screen in 0-1s, then the main action recorded at its best 8-15s, ending on the result",
+  "Numbered list episode ('X hidden features, Part N'): quick screen-recorded tips, with the app as the strongest tip near the end, then 'save + follow for Part N+1'",
+  "Problem → native iOS fails → app fixes it: show the annoyance (ads, saved video won't play offline), show the built-in option falling short, then show the app's one-tap fix",
+  "Silent speed demo or a calm voiceover tutorial: one task done start to finish with big captions on every step, built to replay"
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "first_second": "Show the result or the problem on screen right away (an ad-covered page, a 'no connection' error, a hidden setting being switched on) along with a large text hook. No logo, no intro, no 'hey guys'.",
+ "retention": [
+  "Pay off the hook within a few seconds after the 3-second mark, and keep the best tip for the end so people don't leave early",
+  "Fit 3+ quick actions into the first 2-3 seconds and cut on every tap or swipe so the screen recording never sits still",
+  "Turn videos into a numbered series ('Part 7… save this and follow for Part 8') so people save the video and come back",
+  "Put a caption on every step and zoom or highlight the exact button being tapped so viewers can follow without sound"
+ ],
+ "topics": [
+  "Privacy screen / side-view privacy using Reduce White Point plus a custom Shortcut, then the private browser as the next step",
+  "Blocking ads in Safari and other apps on iOS 26",
+  "Saving videos to watch offline for flights and commutes (holiday travel right now)",
+  "Hidden iOS 26 settings for battery health, alarm, and volume",
+  "Security warnings like 'how hackers get into your iPhone/iCloud' leading to private browsing",
+  "Built-in features vs. apps ('hidden features that replace apps'), with your app shown where iOS falls short"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphone",
+  "ios26",
+  "iphonetricks",
+  "techtok",
+  "techtips",
+  "privacy"
+ ],
+ "avoid": [
+  "Fake or exaggerated feature claims: the 'iPhone Privacy Display' videos with 10M+ views were publicly debunked as false",
+  "Reposted or lightly edited videos: TikTok now ranks original content higher and gives less reach to recycled clips",
+  "Slow intros, logos or talking before the demo: viewers who leave in the first 3 seconds drag down the completion rate",
+  "Showing or encouraging downloads of copyrighted or other creators' videos: keep offline demos to your own or properly licensed footage"
+ ],
+ "evidence": [
+  {
+   "claim": "Macworld (Mar 6, 2026) debunked viral TikToks falsely saying iPhones have a 'Privacy Display'. One had 10M+ views and 450K likes, which shows how big privacy-screen demand is.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "Recent viral iPhone tricks include a Reduce White Point plus Shortcut 'hidden privacy screen' (@amaspann.ai) and '4 unknown iOS 26 tips' (@neobyte76, 65.4K likes), tagged #iphone #iphonetips #iphonehacks #ios26 #techtok.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "A faceless app-promo guide (updated Nov 18, 2026) recommends recording the screen doing the main action and trimming it to the best 8-15 seconds, with a text hook on top.",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "@letsdodiz uses the line 'hidden features that might make you delete some of your third-party apps' in a numbered episode series ending with 'Save this video and follow for Part 8'.",
+   "source": "https://www.tiktok.com/@letsdodiz/video/7540886585819090231"
+  },
+  {
+   "claim": "Length studies put TikTok's 2026 sweet spot at 21-34 seconds and call anything under 15 seconds a dead zone. TikTok now ranks heavily on completion rate.",
+   "source": "https://poppify.ai/research/tiktok-video-length-sweet-spot"
+  },
+  {
+   "claim": "Hooks guide: pay off the hook's promise within the first few seconds after the 3-second mark.",
+   "source": "https://hypenest.ai/blogs/tiktok-algorithm-2026-video-hooks-retention"
+  }
+ ],
+ "notes": "Search limit reached before checking private-browser and ad-blocker videos specifically. Those two topics are inferred from the privacy and security trends above, not from named viral videos. The length range is a recommendation based on the 21-34s sweet spot and the 8-15s demo advice, not a measured number."
+}
