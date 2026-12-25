@@ -1,0 +1,111 @@
+{
+  "id": "formd-20261225",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "60 companies filed funding rounds in 3 days. Pitch them from a free list #shorts",
+  "description": "Side hustle idea: companies that just filed a funding round have fresh budget for websites, apps, ads and hiring. Every US private funding round is filed with the SEC as a Form D, and it's public. In one run covering 3 days of filings, my Apify actor turned 60 of them into a lead list: company, industry, location, phone and who runs it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings pulled 25 Dec 2026 (last 3 days, funds excluded). Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "leadgeneration",
+    "startups"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Sixty companies filed funding rounds with the SEC in just three days. It's a boring public list, and it's a free client list.",
+      "kicker": "Boring but real",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "funding filings in 3 days"
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase charges ninety nine dollars a month for funding data. Every US round is filed with the SEC as a Form D, free.",
+      "kicker": "Same idea, $0",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "cards",
+      "vo": "From this run: a health startup in New York, a Portland tech company, and a Texas tech firm. Each lists who runs it.",
+      "cards": [
+        {
+          "name": "Go Vitalize Inc.",
+          "amount": "Filed Dec 23",
+          "meta": "Other Health Care · New York, NY",
+          "extra": "SAFE round · 3 co-founders listed"
+        },
+        {
+          "name": "CleanHaus, Inc.",
+          "amount": "Filed Dec 23",
+          "meta": "Other Technology · Portland, OR",
+          "extra": "3 investors · CEO listed"
+        },
+        {
+          "name": "Wise Sovereign Technologies LLC",
+          "amount": "Filed Dec 23",
+          "meta": "Other Technology · Longview, TX",
+          "extra": "8 investors · Founder & CEO listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "One run covered three days of filings. Each lead comes with industry, address, phone, and the people in charge.",
+      "count": {
+        "from": 0,
+        "to": 3,
+        "format": "int"
+      },
+      "line": "days of filings in one run",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Investor count",
+        "Who runs it"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Then pitch what new money pays for next. A website, an app, ads, or hiring help. New money means new budget.",
+      "title": "What to pitch",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}

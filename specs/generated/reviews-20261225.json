@@ -1,0 +1,82 @@
+{
+  "id": "reviews-20261225",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "Boring side hustle: 120 fresh Duolingo reviews in one run, sold as a summary #shorts",
+  "description": "Side hustle idea: a boring but real service. Read new app reviews for small app developers and send them a summary, 1-star alerts and reply drafts. Review tools like AppFollow start at $29/month, so developers already pay for this. My Apify actor returns only the new App Store and Google Play reviews since the last run, with star filter, topics and developer-reply status.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real actor run on Duolingo (Dec 2026), posted Dec 25, 2026. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "app store",
+    "google play",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Nobody talks about this side hustle because it's boring. One run pulled a hundred and twenty fresh Duolingo reviews.",
+      "kicker": "Boring but real",
+      "count": {
+        "from": 0,
+        "to": 120,
+        "format": "int"
+      },
+      "line": "fresh Duolingo reviews in one run"
+    },
+    {
+      "type": "vs",
+      "vo": "Developers already pay for this. AppFollow starts at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Developers already pay",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Those reviews came from two countries, and each one shows the stars, topics, app version, and whether the developer replied.",
+      "title": "Every review shows",
+      "tags": [
+        "Stars",
+        "Topics",
+        "App version",
+        "Replied or not"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Sell small app developers a daily summary, one star alerts, reply drafts and bug reports, built from reviews like these.",
+      "title": "Sell this",
+      "tags": [
+        "Daily summary",
+        "1-star alerts",
+        "Reply drafts",
+        "Bug reports"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "appdeveloper",
+    "customersupport"
+  ]
+}
