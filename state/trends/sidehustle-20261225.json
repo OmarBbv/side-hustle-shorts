@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Stop scrolling if you have a laptop and 1 free hour a day: here's the boring service local businesses actually pay for",
+   "why": "It names a specific viewer and promises one concrete answer inside the 1–3 second window. Current Shorts guidance says the opening line should be a clear promise."
+  },
+  {
+   "template": "I looked at [N] side hustles going viral right now. Most of them are hype. This one isn't.",
+   "why": "Skeptical, myth-busting takes on side hustles are trending in 2026. They build trust and make people want to hear the verdict."
+  },
+  {
+   "template": "This [restaurant/dentist/plumber] near you has [specific gap on screen, e.g. 0 Google reviews answered]. That's a client.",
+   "why": "It opens on something real and visible, like a Maps listing, so the viewer sees the opportunity before any explanation."
+  },
+  {
+   "template": "Most people get [freelancing / cold outreach] wrong. Here's the 3-step fix.",
+   "why": "'Most people get this wrong' plus a numbered fix is one of the most-used Shorts openers in 2026, and the steps give people a reason to stay."
+  },
+  {
+   "template": "Here's the exact message I'd send a local business today. Copy it.",
+   "why": "It promises something the viewer can take away, which drives saves and shares, and the full script lands at the end so people finish the video."
+  },
+  {
+   "template": "[Number on screen, e.g. 47 businesses] in my city have no website. Here's how I found them in 5 minutes.",
+   "why": "A big number on screen in frame one works without sound. It teases a process instead of promising income."
+  },
+  {
+   "template": "I'm going to find a lead, write the pitch, and price the service before this video ends.",
+   "why": "It sets up a timed challenge. The viewer has a reason to wait for the payoff, which helps completion rate."
+  },
+  {
+   "template": "Nobody talks about this side hustle because it's boring: [service, e.g. updating Google Business Profiles]",
+   "why": "The 'boring but real' framing sets the video apart from flashy AI-income claims and draws curiosity comments."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook with a real gap on screen → find the business (Maps/site) → show the problem → the fix/service → outreach script → 'save this' CTA",
+  "Hype vs reality verdict: 'I tested/researched X' → hype claim on screen → what actually happens (time, skills, costs) → verdict card (Real / Overhyped) → next one teased",
+  "Numbered list (3 services / 3 tools / 3 mistakes): number counter stays on screen → one visual per item, 5–8 sec each → strongest item saved for last",
+  "Live challenge with a countdown: 'lead → pitch → price before the timer ends' → on-screen timer → each step as a quick cut → final card showing the finished pitch"
+ ],
+ "length_sec": [
+  25,
+  45
+ ],
+ "first_second": "Frame one is already the hook. Show a big on-screen number or a real-looking screenshot (a Maps listing, a site with a visible problem, a spreadsheet of leads) with bold text stating the promise, and start the voiceover mid-sentence. No logo, name card, 'hey guys' or slow intro.",
+ "retention": [
+  "Put a numbered list or step counter on screen (1/3, 2/3) so viewers always know how much is left, and save the most useful item (the copyable script or template) for last",
+  "Change the visual every 1.5–3 seconds (zoom, scroll, highlight box, cursor move) so there's never a static screen behind the voiceover",
+  "Open a loop early ('the pricing part is what everyone gets wrong. I'll show it at the end') and pay it off in the final 3 seconds",
+  "End without a goodbye. Cut straight from the payoff into a line that flows back into the hook so the video replays, and put the CTA (save/comment a keyword) on screen during the payoff, not after it"
+ ],
+ "topics": [
+  "Hype vs reality reviews of viral side hustles: which ones hold up and which don't",
+  "Selling simple content/social media services to restaurants and local businesses",
+  "Finding local businesses with no website, an unclaimed or outdated Google Business Profile, or unanswered reviews, and offering to fix it",
+  "Faceless content as a service: running faceless accounts or making UGC-style videos for small brands",
+  "AI tools for small-business admin services (lead lists, follow-up emails, review replies), shown honestly as a workflow, not a shortcut to money",
+  "Cold outreach teardowns: what a bad pitch looks like vs a good one, plus how to price a first small service"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "freelancelife",
+  "businesstok",
+  "smallbiztips",
+  "marketingtips",
+  "smallbusiness",
+  "entrepreneur",
+  "leadgeneration"
+ ],
+ "avoid": [
+  "Slow openings (logos, name cards, 'hey guys', context before the point). If fewer than about 70–80% of viewers get past second 3, distribution drops",
+  "Income promises or flashy money claims ('$5k/month with no skills'). This niche is getting skeptical of hype, and these claims risk platform penalties and low trust",
+  "Mass-produced, near-identical AI voiceover templates or reused clips with little original input. Faceless channels need real screen recordings, original examples and their own analysis to stay monetizable and recommended",
+  "Padding to hit a length. Longer videos only get pushed if completion holds, so a 60-second video at 40% retention loses to a tight 30-second one"
+ ],
+ "evidence": [
+  {
+   "claim": "Shorts intro retention (share of viewers who get past the first 3 seconds) should ideally be above 70%. Explainers should get to the point within the first three seconds. (OpusClip, published ~Dec 23, 2026)",
+   "source": "https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention"
+  },
+  {
+   "claim": "High-retention Shorts keep at least 80% of viewers through the first 3 seconds and have total retention above a 73% average benchmark. (GoFaceless, Sep 22, 2026)",
+   "source": "https://www.gofaceless.ai/en/blog/high-retention-youtube-shorts-attributes"
+  },
+  {
+   "claim": "TikTok doesn't automatically favor longer videos, but it increasingly distributes 1–3 minute content when completion and engagement stay high. Length itself is neutral. (Hootsuite, ~Nov 2026)",
+   "source": "https://blog.hootsuite.com/tiktok-algorithm/"
+  },
+  {
+   "claim": "Cut any logo, name card or 'hey guys' line from the first 2–3 seconds, because the opening frame is the hook. (aibrify retention playbook; older than 3 months, included as a supporting best practice)",
+   "source": "https://aibrify.com/blog/youtube-shorts-retention-curve-playbook"
+  },
+  {
+   "claim": "Selling content services to restaurants and local businesses is presented as a 2026 TikTok side hustle that works without becoming an influencer. (GetRemote, ~Dec 21, 2026)",
+   "source": "https://www.getremote.co.za/tiktok-side-hustles-that-still-work-in-2026-how-to-make-money/"
+  },
+  {
+   "claim": "Hashtags listed as working for business content in 2026 include BusinessTok, MarketingTips, SmallBizTips, SideHustle and FreelanceLife. (Creatorsfeel, ~Oct 2026)",
+   "source": "https://creatorsfeel.com/blog/tiktok-hashtags-that-actually-work/"
+  }
+ ]
+}
