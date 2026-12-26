@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It speaks straight to iPhone owners and sounds urgent. This exact style shows up in current #phonetip and #iphonetips posts about privacy settings."
+  },
+  {
+   "template": "Did you know you can block ads in Safari?",
+   "why": "A 'did you know' question that names the pain point. Jon Rettinger used it with a 'send this to someone' share prompt, and that drives shares."
+  },
+  {
+   "template": "No one talks about this hidden Safari setting",
+   "why": "It hints at insider knowledge and ties a well-known app to a fix. TechitEasy uses this pattern for pop-up ad blocking."
+  },
+  {
+   "template": "X hidden features that might make you delete some of your apps",
+   "why": "A numbered list sets clear expectations and holds viewers through each item. The 'delete your apps' angle creates tension. @letsdodiz runs this as a numbered series."
+  },
+  {
+   "template": "X unknown iOS 26 tips you need to turn on today",
+   "why": "Tying the tip to the current iOS version makes it feel new and gets it into version-related searches. NeoByte's '4 unknown iOS 26 tips' got about 65K likes."
+  },
+  {
+   "template": "Watch this so it doesn't happen to you (iPhone privacy)",
+   "why": "It leads with fear of losing something. Privacy and hacker-warning hooks get heavy use under #iphonehacks and #iphonetips."
+  },
+  {
+   "template": "Make a hidden privacy screen on your iPhone, no extra gear",
+   "why": "The payoff is clear and costs nothing. A Reduce White Point plus Shortcut privacy-screen video from about 33 days ago is listed on TikTok's tricks discover page."
+  },
+  {
+   "template": "Replying to @user: here's how to [watch videos offline / block ads / browse privately]",
+   "why": "Replying to a comment proves people want this and works as social proof. Peacetech uses it for 'no ads on Safari' videos."
+  }
+ ],
+ "formats": [
+  "Screen demo with text hook: start mid-action, never on the home screen, put a hook caption on top, add a short voiceover, cut to the best 8-15 seconds of action, end on the result and the app name.",
+  "Faceless listicle slideshow: 5-7 slides. Slide 1 is the hook, slide 2 states the problem in one line, slides 3-5 each show one app screen with one caption, and the last slide shows the result and the app name.",
+  "Reaction hook cut into demo: a 2-3 second clip of someone surprised or relieved with the hook on screen, then a hard cut to the screen recording. The app should be on screen by second 2.",
+  "Numbered episode series: 'Episode N of Things Your iPhone Can Do'. Show 3-5 quick tips, each one shown on screen, and end with 'save this and follow for Part N+1'."
+ ],
+ "length_sec": [
+  15,
+  34
+ ],
+ "first_second": "The problem or result has to be on screen right away, with large text naming the pain point, such as an ad-filled Safari page or a 'no Wi-Fi' moment. The recording should already be in the middle of the action, with the phone screen visible. No intro, no logo, no home screen.",
+ "retention": [
+  "Promise a number in the hook ('4 hidden features') and number each tip on screen so viewers stay to the last one. Save the strongest tip for last and say so.",
+  "Add a re-hook around 15 seconds (for example, 'but the next one is the one nobody knows') to stop the mid-video drop-off.",
+  "Show every tap path step by step with on-screen captions (Settings → Safari → Extensions). People rewatch and save to copy the steps, which adds watch time.",
+  "End on the before/after result, loop back to the opening frame, and add a save or share prompt ('send this to someone who hates ads')."
+ ],
+ "topics": [
+  "Blocking ads and pop-ups in Safari with content blockers and hidden settings",
+  "iOS 26 hidden features and the 'first things to do on your new iPhone 17/18' setup",
+  "Privacy screens and privacy settings (Reduce White Point shortcuts, settings to change now)",
+  "Security warnings: new ways hackers get into your phone or iCloud, and how to lock it down",
+  "Private browsing and hiding your activity (locked private tabs, private browser apps)",
+  "Saving your own or permitted content to watch offline on flights or commutes (built-in offline modes, Files app, picture-in-picture multitasking)"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios26",
+  "iphone",
+  "techtok",
+  "safari",
+  "privacysettings"
+ ],
+ "avoid": [
+  "Opening on the home screen or a slow intro. Guides say to start in the middle of the action with the app visible within 2-3 seconds.",
+  "Fake or exaggerated 'hacks' (for example, 'unlock any iPhone'). They get debunked in the comments and lose trust.",
+  "Showing or encouraging downloads of copyrighted third-party videos or ripped music in 'save offline' demos. Stick to the user's own files or platforms' built-in offline features.",
+  "Faceless videos that never clearly show the product, plus clips under about 15 seconds that are too short to carry a hook and a payoff."
+ ],
+ "evidence": [
+  {
+   "claim": "NeoByte (@neobyte76) post '4 unknown tips for your iPhone with iOS 26' reached about 65.4K likes; the TikTok discover page was updated in 2026.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "Jon Rettinger's 'Did you know you can actually block ads on webpages on Safari?' uses a share prompt and #iphonehacks #applehacks #lifehacks #iphonetips #appletips.",
+   "source": "https://www.tiktok.com/@jrettinger/video/7629436305998400782"
+  },
+  {
+   "claim": "Faceless app guide (updated Nov 18, 2026): screen demo with text hook, start mid-action, trim to the best 8-15 seconds, reaction hook gets the app on screen by second 2.",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "App promo guide (about 45 days old): show the problem being solved in the first 2-3 seconds, keep screen recordings under 30 seconds, 5-7 slide faceless slideshow structure.",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "21-34 seconds is the best length for completion rate; add re-hooks around 15 seconds and 30 seconds; absolute watch time also counts.",
+   "source": "https://www.opus.pro/blog/tiktok-length-format-retention-data"
+  },
+  {
+   "claim": "Since May 2026, TikTok lets creators suggest or block the keywords auto-assigned to their videos, so keyword-rich captions ('block ads Safari iPhone') help search discovery.",
+   "source": "https://blog.gainapp.com/social-media-updates/"
+  }
+ ]
+}
