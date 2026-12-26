@@ -1,0 +1,115 @@
+{
+ "hooks": [
+  {
+   "template": "Small businesses in your town are paying someone for this. Here's the exact service:",
+   "why": "It starts in the middle of the idea and promises a specific payoff right away, with no slow lead-in."
+  },
+  {
+   "template": "I looked at [N] local businesses on Google Maps. [X] of them have no website. Here's what that means:",
+   "why": "A real number on screen in the first frame builds trust and fits the voiceover-plus-numbers style."
+  },
+  {
+   "template": "Stop scrolling if you're good at spreadsheets but have never sold a service.",
+   "why": "It speaks to one clear viewer and names a gap they feel. Hooks aimed at a specific audience hold attention better than broad ones."
+  },
+  {
+   "template": "This side hustle went viral. I checked the real numbers.",
+   "why": "Reality checks are popular now because viewers are tired of hype. Real data also keeps you clear of income-claim problems."
+  },
+  {
+   "template": "3 boring services small businesses always need. Number 3 is the one nobody offers.",
+   "why": "A numbered list with a teased final item gives people a reason to watch to the end."
+  },
+  {
+   "template": "Here's the exact message I'd send a local business owner (copy it):",
+   "why": "Something people can save and reuse gets saves and shares, and the full script only appears at the end."
+  },
+  {
+   "template": "Everyone says 'start freelancing.' Nobody shows step one. Here it is:",
+   "why": "It pushes back on common advice, then pays off fast with a single concrete step."
+  },
+  {
+   "template": "POV: you found [N] leads in 10 minutes with a free tool",
+   "why": "A POV over screen footage shows visible progress, and the time limit adds tension. It works well without a face."
+  }
+ ],
+ "formats": [
+  {
+   "name": "Screen-recorded walkthrough",
+   "structure": "Hook number on screen (0-1s) → 3-4 fast steps with a zoom or cut every 2-3s → result screen → loop back to the first frame"
+  },
+  {
+   "name": "Hype vs. reality check",
+   "structure": "Viral claim on screen → 'I checked the data' → 2-3 real numbers in big text → honest verdict → question to drive comments"
+  },
+  {
+   "name": "Numbered list with a teased final item",
+   "structure": "'3 services local businesses need. #3 is underrated' → 5-8s per item with one stat each → #3 reveal → 'save this' CTA"
+  },
+  {
+   "name": "Copy-paste script or template",
+   "structure": "Problem in one line → the cold DM/email/offer shown on screen one line at a time → why each line works → full template on the last frame"
+  }
+ ],
+ "length_sec": [
+  15,
+  40
+ ],
+ "first_second": "The first frame has to be the hook: a big on-screen number or bold claim plus voiceover that starts on frame 1, already mid-action (spreadsheet, Google Maps, an open DM). No intro, logo, or 'hey guys'. Viewers decide in under 1.5 seconds.",
+ "retention": [
+  "Add a visual or audio change every 2-3 seconds: zoom, cut, number pop, highlight on the screen recording.",
+  "Before each natural exit point, add a small cliffhanger, like 'but the third one is why this works.'",
+  "Bring the hook number back on screen around the two-thirds mark so people remember why they're watching.",
+  "Write the last line so it leads back into the first frame. This encourages replays and lifts completion rate."
+ ],
+ "topics": [
+  "Finding local business leads from Google Maps and reviews (no website, bad reviews, no booking link)",
+  "Simple services to sell small businesses: Google Business Profile setup, review replies, basic one-page websites",
+  "AI-assisted freelancing: how to use AI tools to deliver a service faster, not 'AI makes money for you'",
+  "Reality checks on viral side hustles (Shorts automation, faceless channels) using real revenue screenshots",
+  "Cold outreach teardowns: what a good first message to a business owner looks like",
+  "Faceless content and UGC as a service for brands"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "moneytok",
+  "freelancing",
+  "smallbusiness",
+  "leadgeneration",
+  "extraincome"
+ ],
+ "avoid": [
+  "Income promises or lifestyle-flex hooks ('$10k/month passive'). They break your no-income-promise rule, tend to get limited reach on get-rich-quick content, and audiences no longer trust them.",
+  "Slow intros or giving context before the hook. Losing viewers in the first 1.5 seconds hurts distribution.",
+  "Mass-produced AI or reused stock-footage Shorts with no original screen work or data. That's the 'automation' model people are now debunking.",
+  "Running past one idea. Videos at 60-90 seconds were the weakest length bucket in recent Shorts data, so make each video the shortest length that fully covers one idea."
+ ],
+ "evidence": [
+  {
+   "claim": "In 10,827 Shorts posted Oct 13-31, 2026, Shorts under 15s got 1.08x the views of similar Shorts. 60-90s was the weakest length, and the median Short ran 25s.",
+   "source": "https://virlo.ai/data/how-long-should-a-youtube-short-be"
+  },
+  {
+   "claim": "A 16,537-video study found the 16-30 second range had the highest median views for Shorts.",
+   "source": "https://www.overseeros.com/blog/best-youtube-shorts-length"
+  },
+  {
+   "claim": "Dec 2026 guidance for TikTok: 11-18s for the best viral chance, 21-34s for more depth, up to 60s for educational content.",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Shorts retention advice: make the first frame the hook, add a visual or audio beat every 2-3s, end in a way that loops, and bring the hook back visually around seconds 24-26.",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "A TikTok discover page updated 2026-10-19 lists #SideHustle, #MakeMoneyOnline, #PassiveIncome and #SideHustleIdeas on top side-hustle videos.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Reality-check data for the 'hype vs. reality' angle: a June 2026 faceless channel post reported 986.9K views and $69.01 in estimated revenue. LIMITATION: I hit the search limit before I could verify named competitor accounts in this niche with dated view counts from the last 3 months. The hooks and topics here are built from 2026 retention and length studies plus side-hustle trend coverage, not from tested niche examples.",
+   "source": "https://hustlebrowser.com/hustle/faceless-youtube"
+  }
+ ]
+}
