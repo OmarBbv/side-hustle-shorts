@@ -1,0 +1,87 @@
+{
+  "id": "reviews-20261226",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "400 WhatsApp reviews in one run. The newest had no reply #shorts",
+  "description": "Side hustle idea: a review alert and reply-draft service for small app developers. My Apify actor pulls fresh App Store and Google Play reviews with star rating, topics and developer-reply status. You flag the 1-star reviews and draft replies. Review tools like AppFollow start at $29/month, so developers already pay for this kind of tracking.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Dec 26, 2026, WhatsApp on Google Play, US and UK, last 3 days, via my Apify actor. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "whatsapp",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "sidehustleideas",
+    "freelancing",
+    "appdeveloper"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Four hundred WhatsApp reviews in one run. No face, no calls. And the newest ones had no developer reply.",
+      "kicker": "Real run, today",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "WhatsApp reviews in one run"
+    },
+    {
+      "type": "stat",
+      "vo": "Of the twenty five newest, six were one star. Some were tagged bug or update. None had a reply yet.",
+      "count": {
+        "from": 0,
+        "to": 6,
+        "format": "int"
+      },
+      "line": "1-star in the 25 newest",
+      "chips": [
+        "Bug",
+        "Update",
+        "App version",
+        "No reply yet"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Tools like AppFollow start at twenty nine dollars a month. This actor costs about a cent per app check.",
+      "kicker": "Review monitoring",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Four hundred reviews is a lot to read. Offer small app developers one star alerts, reply drafts and a weekly summary.",
+      "title": "Sell this",
+      "tags": [
+        "1-star alerts",
+        "Reply drafts",
+        "Weekly summary",
+        "Bug reports"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
