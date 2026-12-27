@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It speaks to every iPhone owner and sounds urgent. This exact line is all over the #phonetip and #iphonetips tags, and the payoff can be shown in one screen."
+  },
+  {
+   "template": "You didn't know your iPhone could do this",
+   "why": "It creates a curiosity gap and pairs well with a 'pt 1' series label. Top #iphonetips videos updated in Dec 2026 use it."
+  },
+  {
+   "template": "3 hidden iPhone tricks you NEED to try",
+   "why": "A number promises a clear ending, so people stay to see all 3. It's a common listicle pattern among faceless tech accounts like @scrollify4."
+  },
+  {
+   "template": "Here are 5 hidden features that might make you delete some of your apps",
+   "why": "It suggests an app swap is coming and frames the list as 'Episode X of Things You Didn't Know Your iPhone Could Do' (@letsdodiz). For you, the payoff is that your browser or ad-blocker app replaces several others."
+  },
+  {
+   "template": "Stop letting people see your screen on the bus",
+   "why": "It opens on a pain the viewer already feels, not your app's name. Privacy-screen tricks (Reduce White Point + a shortcut) are trending on iOS 26 TikTok."
+  },
+  {
+   "template": "Tired of ads every 10 seconds in Safari? Watch this",
+   "why": "It names one specific annoyance and shows it fixed in under 3 seconds. App-marketing guides say to lead with the viewer's pain."
+  },
+  {
+   "template": "This one uses a built-in feature most people completely overlook",
+   "why": "It hints at secret knowledge without making false claims, and it bridges smoothly from a free tip to the app."
+  },
+  {
+   "template": "Your iPhone is doing this in the background and you didn't know",
+   "why": "It uses a privacy and data worry that works well in this niche. It only holds up if the payoff is true and shown on screen."
+  }
+ ],
+ "formats": [
+  "Screen demo with text hook: start in the middle of the action, not on the home screen, with a big text hook on top → show the problem (ads or a tracked tab) → the app fixes it → result → soft CTA. Optional short voiceover, under 30s.",
+  "Numbered 'hidden features' list: 'Pt X' series label → 3 fast tips (2 built-in iOS 26 tricks, then the app as tip #3) → 'save this & follow for part X+1'.",
+  "Before/after split: left side shows the cluttered, ad-filled or tracked browser, right side shows the same page in the app → one line on what changed → app name on the last frame.",
+  "Faceless slideshow: 5–7 slides at 1080x1920. Slide 1 is a numbered hook, slides 2–5 are one tip each with app screens, the last slide gives the result and app name. Built for saves and shares."
+ ],
+ "length_sec": [
+  11,
+  30
+ ],
+ "first_second": "The payoff screen (an ad-free page, a hidden private tab opening, a video saved for offline use) plus a big text hook that names the viewer's problem, already in motion in frame 1. No intro, no home-screen opening, no logo.",
+ "retention": [
+  "Promise a number in the hook ('3 tricks') and put the best one, usually your app, last. Show a progress label (1/3, 2/3) so people wait for the payoff.",
+  "Cut every 1–2 seconds with zooms and tap highlights on the exact button. Never leave a static menu on screen while you scroll through Settings.",
+  "End on a loop: the last frame cuts back to the first-frame result so replays count as watch time. Or add a 'Part 2 tomorrow' series label.",
+  "Check where the retention curve drops. A drop at second 3 means the visual didn't deliver what the hook promised, so test 3–5 hook versions on the same footage."
+ ],
+ "topics": [
+  "iOS 26 hidden privacy settings (side-view privacy screen, locked/hidden apps, background tracking) leading into a private browser",
+  "Blocking ads in Safari and apps (content blockers, 'block ads without another app') leading into an ad-blocker app",
+  "Private browsing that actually stays private: locked tabs, Face ID lock, no history left behind",
+  "Saving your own or permitted videos and articles to watch offline on flights, commutes or bad Wi-Fi",
+  "Freeing up iPhone storage and battery-health tricks paired with app recommendations",
+  "'Apps that replaced X for me' roundups and 'delete these apps, use this built-in feature instead'"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "iphonetipsandtricks",
+  "adblock"
+ ],
+ "avoid": [
+  "Misleading or scary claims ('delete all viruses on iPhone', eavesdropping or spy tricks, 'Apple doesn't want this going viral'). They invite reports, misinformation flags and comments calling out fakes.",
+  "Ideas for downloading copyrighted videos from YouTube, Netflix or TikTok, or for blocking TikTok's own ads. These risk takedowns and policy problems, so frame offline saving as your own or permitted content.",
+  "Slow openings: a logo, the home screen, 'Hey guys', or naming the app before showing the problem. Most viewers decide whether to keep watching in the first 1–3 seconds.",
+  "Reposting the same clip or watermarked footage from other apps, or spamming generic tags like #fyp #viral #foryou in place of niche keywords. Unoriginal content and vague tags weaken distribution and search ranking."
+ ],
+ "evidence": [
+  {
+   "claim": "Updated Nov 18, 2026: the main faceless format for apps is a screen demo with a text hook, trimmed to the best 8–15 seconds, starting in the middle of the action rather than on the home screen.",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "Screen recordings with a text hook plus short voiceover should stay under 30 seconds and start in the middle of the action. Guide published about 47 days before today.",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  },
+  {
+   "claim": "Dec 2026 app-marketing guide: rotate problem-first UGC, screen demos and slideshows, and win the first 3 seconds with the viewer's pain rather than the app name.",
+   "source": "https://viralgrow.ai/blog/tiktok-marketing-strategy"
+  },
+  {
+   "claim": "TikTok's 'iPhone tricks' discover page, updated 2026-12-21, is led by faceless accounts (@techify007, @scrollify4, @mrstickman) using 'You didn't know your iPhone could do this' / '3 hidden iPhone tricks' hooks with #iphone #iphonetips #iphonehacks.",
+   "source": "https://www.tiktok.com/discover/for-you-tricks-for-iphone?lang=en"
+  },
+  {
+   "claim": "Article from about 5 days ago: 11–18 seconds gives the best completion and replay loops for virality, 21–34 seconds suits hook-plus-payoff stories, and drop-off rises sharply after 35 seconds.",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Privacy-screen tricks are trending on iOS 26. @alexeztechtips ('Turn this iPhone Privacy Settings ON', page updated 2026-10-05) and @amaspann.ai (Reduce White Point + shortcut privacy screen, about 34 days ago) are examples.",
+   "source": "https://www.tiktok.com/discover/how-to-make-screen-display-privacy-on-ios-26"
+  }
+ ],
+ "notes": "Limits: the searches turned up very few dated view counts from the last 3 months in this niche. The one hard number found, @neobyte76's iOS 26 tips video with 65.4K likes, is about 6 months old, so it isn't included above. Private-browser and offline-video sub-niches weren't searched directly because the search limit was hit, so treat those angles as inferred and test them."
+}

@@ -1,6 +1,16 @@
 {
  "tiktok:grambrowser": [
   {
+   "id": "6b2fe4b26a8dfd2bf7486d38",
+   "text": "Save a video from a web page and watch it offline on a flight or the subway\n\nSave videos from web pages in one tap and watch them offline on a flight or the subway. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-generated.\n\nhttps:/",
+   "dueAt": "2026-12-26T16:30:48.000Z",
+   "views": 87,
+   "likes": 0,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.29
+  },
+  {
    "id": "6b2ea0bb3b7750b7eaa0f134",
    "text": "Phone screen too small? Play your saved videos on the TV 📺\n\nGram Browser saves videos from web pages to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month.\nSave only videos you have the right to save. Voiceover is AI-gener",
    "dueAt": "2026-12-25T17:28:35.000Z",
@@ -18,17 +28,17 @@
    "likes": 0,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.04
+   "avgWatchSec": 1.03
   },
   {
    "id": "6b2bfddf9861242f57525d1f",
    "text": "Saved videos don't belong in your photo gallery. Lock them with Face ID 🔒 Gram Browser saves videos from web pages to its own file manager, and you can lock your downloads with Face ID. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is A",
    "dueAt": "2026-12-23T17:29:11.000Z",
-   "views": 98,
+   "views": 103,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.11
+   "avgWatchSec": 1.1
   },
   {
    "id": "6b2ab14eebb2a1830b583aee",
@@ -54,11 +64,11 @@
    "id": "6b27f5240a2e7b2b42797281",
    "text": "Finish that lecture offline: background playback and playback speed on iPhone Save videos from web pages and play them offline, in the background, at your own speed. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https:/",
    "dueAt": "2026-12-20T16:02:52.000Z",
-   "views": 259,
+   "views": 308,
    "likes": 3,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.29
+   "avgWatchSec": 1.36
   },
   {
    "id": "6b269fbd71b6616dbb02fedd",
@@ -74,7 +84,7 @@
    "id": "6b2559361e0027272aa5b219",
    "text": "No Wi-Fi on your flight? Save videos from web pages in one tap Gram Browser saves videos from web pages to its own file manager so you can watch offline, and it blocks ads and trackers. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is A",
    "dueAt": "2026-12-18T16:33:02.000Z",
-   "views": 109,
+   "views": 110,
    "likes": 0,
    "shares": 0,
    "comments": 0,
@@ -84,11 +94,11 @@
    "id": "6b240990587a3358294bcfc6",
    "text": "Watch your saved videos on the big TV with Chromecast or AirPlay 📺 Gram Browser saves files to its own file manager and plays them on your TV with Chromecast or AirPlay. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. htt",
    "dueAt": "2026-12-17T16:40:56.000Z",
-   "views": 197,
+   "views": 199,
    "likes": 1,
    "shares": 0,
    "comments": 2,
-   "avgWatchSec": 1.65
+   "avgWatchSec": 1.22
   },
   {
    "id": "6b2227f93bd148c2c9b03477",
@@ -114,11 +124,11 @@
    "id": "6b1f45f4cc218f1d97dc87f1",
    "text": "Save a video from a web page and watch it offline on iPhone Save videos from web pages on iPhone and watch them offline on a flight or the subway. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/app",
    "dueAt": "2026-12-14T01:57:16.000Z",
-   "views": 247,
+   "views": 253,
    "likes": 4,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.87
+   "avgWatchSec": 1.89
   },
   {
    "id": "6b1df649cc218f1d977986c0",
@@ -164,7 +174,7 @@
    "id": "6b19f13dffb6fd582ec6eb1c",
    "text": "Save a video from a web page in one tap and watch it offline Gram Browser blocks ads and trackers, and saves videos from web pages to watch offline. Free on the App Store. Optional Gram Plus $5.99/month. Save only videos you have the right to save. Voiceover is AI-generated. https://apps.apple.com/a",
    "dueAt": "2026-12-10T00:54:29.000Z",
-   "views": 164,
+   "views": 165,
    "likes": 1,
    "shares": 0,
    "comments": 0,
@@ -233,34 +243,54 @@
  ],
  "tiktok:data.side.hustles": [
   {
-   "id": "6b2ea6243b7750b7eaa30954",
-   "text": "60 companies filed funding rounds in 3 days. Pitch them from a free list\n\nTool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #leadgeneration #startups",
-   "dueAt": "2026-12-25T23:51:39.000Z",
-   "views": 2,
+   "id": "6b2febaa3b7750b7ea106170",
+   "text": "Google's test: Costco scored 25/100 on mobile. Speed fixes sell from $30\n\nTool: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #webdesign #seo",
+   "dueAt": "2026-12-26T23:00:31.000Z",
+   "views": 0,
    "likes": 0,
    "shares": 0,
    "comments": 0,
    "avgWatchSec": 0
   },
   {
-   "id": "6b2ea5c46a8dfd2bf7dc70ae",
-   "text": "Boring side hustle: 120 fresh Duolingo reviews in one run, sold as a summary\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #appdeveloper #customersupport",
-   "dueAt": "2026-12-25T17:50:03.000Z",
-   "views": 86,
+   "id": "6b2fe9e29150bd720ac1ed0e",
+   "text": "400 WhatsApp reviews in one run. The newest had no reply\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #sidehustleideas #freelancing #appdeveloper",
+   "dueAt": "2026-12-26T16:52:58.000Z",
+   "views": 84,
+   "likes": 4,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.75
+  },
+  {
+   "id": "6b2ea6243b7750b7eaa30954",
+   "text": "60 companies filed funding rounds in 3 days. Pitch them from a free list\n\nTool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #leadgeneration #startups",
+   "dueAt": "2026-12-25T23:51:39.000Z",
+   "views": 219,
    "likes": 2,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.59
+   "avgWatchSec": 2.75
+  },
+  {
+   "id": "6b2ea5c46a8dfd2bf7dc70ae",
+   "text": "Boring side hustle: 120 fresh Duolingo reviews in one run, sold as a summary\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #freelancing #appdeveloper #customersupport",
+   "dueAt": "2026-12-25T17:50:03.000Z",
+   "views": 147,
+   "likes": 3,
+   "shares": 0,
+   "comments": 0,
+   "avgWatchSec": 1.92
   },
   {
    "id": "6b2d54ada2e9933895f72115",
    "text": "Pinterest got 400 reviews in 3 days. The 25 newest US ones had no reply\n\nTool: https://apify.com/omarbbv/app-store-google-play-review-monitor\nNo income guarantee. AI voiceover.\n\n#sidehustle #makemoneyonline #sidehustleideas #appdeveloper #freelancing",
    "dueAt": "2026-12-24T17:51:48.000Z",
-   "views": 103,
+   "views": 105,
    "likes": 2,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.38
+   "avgWatchSec": 2.34
   },
   {
    "id": "6b2d53ea9b795f9a8db2f6db",
@@ -276,7 +306,7 @@
    "id": "6b2c0341fed5c1156864c493",
    "text": "400 TikTok reviews in one run. 9 of the 25 newest UK ones had no reply Tool: https://apify.com/omarbbv/app-store-google-play-review-monitor No income guarantee. AI voiceover. #sidehustle #makemoneyonline #freelancing #appdeveloper #digitalmarketing",
    "dueAt": "2026-12-23T17:52:09.000Z",
-   "views": 95,
+   "views": 96,
    "likes": 1,
    "shares": 0,
    "comments": 0,
@@ -336,11 +366,11 @@
    "id": "6b27f9230a2e7b2b427ac324",
    "text": "Stop scrolling if you build websites: these startups filed for funding 2 days ago Tool: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper No income guarantee. AI voiceover. #sidehustle #makemoneyonline #freelancing #leadgeneration #webdesign",
    "dueAt": "2026-12-20T22:19:55.000Z",
-   "views": 120,
+   "views": 122,
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.26
+   "avgWatchSec": 2.23
   },
   {
    "id": "6b27f863c7a6e541bd470f0b",
@@ -390,7 +420,7 @@
    "likes": 8,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.96
+   "avgWatchSec": 1.59
   },
   {
    "id": "6b24160e6bf7ea72c23a24fb",
@@ -400,7 +430,7 @@
    "likes": 1,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 1.67
+   "avgWatchSec": 1.19
   },
   {
    "id": "6b240f494243e6bf301e2477",
@@ -410,7 +440,7 @@
    "likes": 3,
    "shares": 0,
    "comments": 0,
-   "avgWatchSec": 2.18
+   "avgWatchSec": 1.71
   },
   {
    "id": "6b2229a43bd148c2c9b0ea05",
@@ -708,7 +738,7 @@
    "id": "6b2ea5c56a8dfd2bf7dc70f9",
    "text": "Boring side hustle: 120 fresh Duolingo reviews in one run, sold as a summary #shorts\n\nSide hustle idea: a boring but real service. Read new app reviews for small app developers and send them a summary, 1-star alerts and reply drafts. Review tools like AppFollow start at $29/month, so developers alre",
    "dueAt": "2026-12-25T17:50:03.000Z",
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "shares": 0,
    "comments": 0,
@@ -718,7 +748,7 @@
    "id": "6b2d54aea2e9933895f72116",
    "text": "Pinterest got 400 reviews in 3 days. The 25 newest US ones had no reply #shorts\n\nSide hustle idea: review monitoring and reply drafts for small app developers. One run on Pinterest (Google Play, US and UK, last 3 days) returned 400 reviews, and the 25 newest US reviews had no developer reply. Review",
    "dueAt": "2026-12-24T17:51:48.000Z",
-   "views": 4,
+   "views": 2,
    "likes": 0,
    "shares": 0,
    "comments": 0,
@@ -728,7 +758,7 @@
    "id": "6b2c0341dd84ee16c20c9d01",
    "text": "400 TikTok reviews in one run. 9 of the 25 newest UK ones had no reply #shorts\n\nSide hustle idea: find the app reviews nobody answered and sell that list to small app developers, with one-star alerts and reply drafts. My Apify actor pulls App Store and Google Play reviews with stars, topics, app ver",
    "dueAt": "2026-12-23T17:52:09.000Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "shares": 0,
    "comments": 0,
