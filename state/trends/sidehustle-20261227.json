@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "Side hustles where you never show your face — part {N}",
+   "why": "A numbered, faceless-friendly series. A Feb 2026 TikTok asking for side hustles 'where fame is not required' went viral overnight, and part numbers pull viewers to binge the rest."
+  },
+  {
+   "template": "Most side hustles on TikTok are a lie. This one isn't — here's the math.",
+   "why": "Viewers have heard enough hype, so a myth-busting promise gets attention. Skeptical 'most of it is a lie' breakdowns are a popular 2026 angle."
+  },
+  {
+   "template": "{X} businesses in my city still don't have {website/booking/reviews reply}. Here's what that means.",
+   "why": "A specific number plus a local gap makes people curious right away. It also fits the voiceover + on-screen-numbers style."
+  },
+  {
+   "template": "I tested {method} for 30 days — real numbers, including what failed",
+   "why": "Opens with the result and promises proof. Admitting failures makes the claim more believable than income screenshots."
+  },
+  {
+   "template": "This one mistake is why your {cold emails/proposals} get zero replies",
+   "why": "A mistake-plus-quick-fix hook. Guides on 2026 Shorts hooks list it as a top pattern that stops people from swiping."
+  },
+  {
+   "template": "Stop scrolling if you have a laptop and one free hour a day",
+   "why": "Calls out the exact viewer in the first line. The low barrier makes it relevant to almost everyone in this audience."
+  },
+  {
+   "template": "Here's the exact {spreadsheet/script/prompt} I use to find {niche} clients",
+   "why": "Promises something concrete. People save and share it, which helps reach."
+  },
+  {
+   "template": "Your side hustle isn't failing because of {X}. It's because of {Y}.",
+   "why": "Takes a common belief and flips it. That opens a question the viewer can only close by watching to the end."
+  }
+ ],
+ "formats": [
+  "Screen-recording walkthrough: result on the first frame → 3 steps with cursor zooms and number overlays → payoff stat → last line that leads back into the first frame.",
+  "Viral side hustle tested: show the claim as on-screen text → real costs/time/replies as numbers → honest verdict (worth it / not worth it / it depends).",
+  "Ranked countdown: '5 services small businesses actually buy, ranked by difficulty' → tier labels on screen → #1 saved for last.",
+  "Comment reply: reply-to-comment sticker → answer with one data point or a short demo → end by asking a question that becomes the next video."
+ ],
+ "length_sec": [
+  21,
+  62
+ ],
+ "first_second": "Frame 0 shows the payoff: a big on-screen number or result (spreadsheet, map of businesses, reply rate) while the spoken hook has already started. No logo, no 'hey guys', no setup. The hook phrase should match the on-screen text and the first line of the caption.",
+ "retention": [
+  "Add a visual or audio change every 2–3 seconds: a zoom, a new number popping up, or a cut to the next screen.",
+  "Leave a question open early ('the #3 service is the one nobody offers') and only answer it in the last seconds.",
+  "Re-hook before natural drop-off points, e.g. 'but here's the part that actually matters' around the middle.",
+  "Write the last line so it flows into the first, so the video loops. Replays count toward Shorts watch time."
+ ],
+ "topics": [
+  "Using Google Maps to find local businesses with no website, bad reviews or no online booking, then pitching a simple fix",
+  "Building niche lead lists from public data and selling or using them for outreach",
+  "AI-assisted services for small businesses (review replies, FAQ chatbots, simple automations), shown honestly with time and costs",
+  "Myth-busting viral side hustles: testing them and showing real effort and results",
+  "Teardowns of freelance proposals and cold emails (before/after, reply-rate numbers)",
+  "Faceless side hustles and UGC: what they really take now that more people are doing them"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustleideas",
+  "freelancing",
+  "onlineincome",
+  "workfromhome",
+  "businesstok",
+  "smallbiztips",
+  "moneytok"
+ ],
+ "avoid": [
+  "Income promises or flashing earnings screenshots: they hurt trust and break platform rules against misleading get-rich-quick content.",
+  "Mass-producing near-identical templated videos: YouTube's inauthentic content policy targets faceless Shorts farms posting 10+ near-identical uploads a day.",
+  "Slow openings (logo animation, context, 'welcome back'): most viewers leave in the first 1–1.5 seconds.",
+  "Leaning only on hashtags with vague captions: in 2026, search ranking weighs keywords in the caption and on-screen text more than hashtags."
+ ],
+ "evidence": [
+  {
+   "claim": "A good YouTube Shorts retention rate is 70–85%. The advice: make the first frame the hook, add a beat every 2–3 seconds, and end in a way that loops back to the start.",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "TikTok engagement is strongest at 21–34 seconds, but monetized content has to run longer than 60 seconds.",
+   "source": "https://quso.ai/blog/best-video-length-for-tiktok"
+  },
+  {
+   "claim": "TikToks with over 100 million views have a median length of 22 seconds. For TikTok, Reels and Shorts, 15–45 seconds is recommended for conversion.",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "YouTube renamed its 'repetitious content' policy 'inauthentic content', aimed at faceless Shorts farms posting 10+ near-identical uploads a day. A dated timeline of further 2026–2027 changes is included.",
+   "source": "https://air.io/en/monetization/youtube-monetization-policy-changes-2026-a-complete-dated-timeline"
+  },
+  {
+   "claim": "In 2026, keywords in the caption rank better in TikTok search than keywords in hashtags, and longer captions (150–300 characters) rank better than short ones.",
+   "source": "https://metadatareactor.com/blog/tiktok-seo-complete-guide/"
+  },
+  {
+   "claim": "A TikTok discover page for side-hustle hashtags (updated 2026-10-19) shows creators using #sidehustle, #freelancing, #onlineincome and #workfromhome together.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  }
+ ],
+ "note": "Limits: I hit the search cap before I could check named competitor accounts with view counts from the last 3 months in this exact niche. Most evidence comes from 2026 platform and creator guides, not specific viral videos. The 'fame not required' example (@mackenzieemarsh) is from Feb 2026, outside the 3-month window. Hooks, formats and topics are drawn from the patterns above. Check view counts on TikTok and YouTube before copying any specific account."
+}
