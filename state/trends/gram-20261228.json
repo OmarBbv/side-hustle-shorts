@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Stop scrolling if you still watch ads on your iPhone",
+   "why": "Calls out one specific annoyance, so viewers who have it stop scrolling. Show the ad-free screen within 2 seconds to prove it."
+  },
+  {
+   "template": "Your iPhone can do this and nobody told you",
+   "why": "'Hidden feature' curiosity is the oldest working hook in iPhone-tips TikTok. The payoff has to be real and shown on screen."
+  },
+  {
+   "template": "Turn this setting off right now",
+   "why": "Gives an urgent action with a quick payoff. People watch to the end to find the toggle and save the video to do it later."
+  },
+  {
+   "template": "How to save videos to watch on a plane with no Wi-Fi",
+   "why": "Built around a real situation and worded the way people type it into TikTok search, so it keeps getting found after posting."
+  },
+  {
+   "template": "3 iPhone apps I'd never delete (number 3 is the one)",
+   "why": "A numbered list with a teased last item gives people a reason to watch the whole video."
+  },
+  {
+   "template": "Private browsing on iPhone isn't actually private. Do this instead",
+   "why": "Corrects something people believe and taps into privacy worries. Viewers stay for the fix."
+  },
+  {
+   "template": "iOS 26 [current version] tips Apple didn't put in the keynote",
+   "why": "Rides interest in the new iOS version and is searchable. Use the current version number in the text."
+  },
+  {
+   "template": "POV: you finally got rid of pop-ups on Safari",
+   "why": "A relatable relief moment that works as a faceless screen recording. The hook text acts as a second hook on top of the visuals."
+  }
+ ],
+ "formats": [
+  "Screen demo with text hook: start in the middle of the action (not on the home screen), hook text at the top, app doing the job by second 2, quick result, 1-line call to action (CTA)",
+  "Numbered slideshow ('5 apps/settings'): bold hook slide, one tip per slide with a screenshot, best tip last, final slide asks people to save the post",
+  "Before/after split: left side full of ads or pop-ups, right side clean with the app on, then a 3-step setup recording and the result shown again",
+  "Reaction cut to demo: 2–3 second surprised or relieved clip with the hook on screen, then a hard cut to the screen recording that delivers the promise, plus a voiceover"
+ ],
+ "length_sec": [
+  11,
+  34
+ ],
+ "first_second": "The payoff has to be visible: phone screen already mid-action (ad disappearing, video downloading, hidden toggle), with a large specific hook in the top third. No logo, intro, home screen or 'hey guys'.",
+ "retention": [
+  "Make the on-screen text a second hook (for example, 'wait for step 3'), not a copy of the voiceover, and keep it changing every 2–3 seconds",
+  "Cut every 1–2 seconds and zoom or circle the exact button, so viewers never have to search the screen",
+  "Save the best tip or the full result for the last 2 seconds, and end on a frame that loops back to the first so people rewatch",
+  "Open a question early and answer it only at the end (for example, 'the free one is last'), and keep the whole video under 35 seconds unless it's a full tutorial"
+ ],
+ "topics": [
+  "Blocking ads in Safari and apps on iPhone (content blockers, Filtr-style system-wide blocking)",
+  "Saving or downloading videos for offline watching on flights and commutes (legal, own-content or offline-mode framing)",
+  "Private browsing that's actually private: trackers, Face ID-locked tabs, private browsers compared with Safari Private",
+  "iOS 26 hidden features and settings to turn off now",
+  "iPhone security and privacy warnings ('watch this so it doesn't happen to you', iCloud and scam-awareness angle)",
+  "'Apps I'd never delete' and home-screen organization roundups"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphone",
+  "ios26",
+  "techtok",
+  "iphonetricks",
+  "adblock",
+  "privacy"
+ ],
+ "avoid": [
+  "Fake or misleading feature demos (for example, the viral fake iPhone 'Privacy Display' clips). They get debunked, damage trust and risk policy strikes",
+  "Slow openings (home screen, logo, talking intro). Under the 2026 'qualified view' model, people leaving before 5 seconds kills distribution",
+  "Reposted or watermarked clips from other creators or apps, and reused copyrighted footage in 'save videos' demos. Show only your own or royalty-free media",
+  "Hard-sell CTAs, link-in-bio spam or 'download now' as the main message instead of showing the problem being solved, plus overlong videos (over 35s) with no reason to stay"
+ ],
+ "evidence": [
+  {
+   "claim": "For app marketing, a faceless screen demo with a text hook (trimmed to the best 8–15s, starting mid-action, app on screen by second 2) is the top low-effort format (updated Nov 18, 2026). No specific accounts or view counts given.",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "As of Sept 2026, no ranking changes were announced. The signals that matter are completion rate and watch time first, then saves and shares, then likes. The US For You feed runs on a US-only model retrained by Oracle (since April 2026). Source is about 3 months old.",
+   "source": "https://www.socialpilot.co/blog/tiktok-algorithm"
+  },
+  {
+   "claim": "Best length for virality in 2026 is 11–18s, 21–34s for storytelling and up to 60s for education. Drop-off rises sharply after 35s (article from about 7 days ago).",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Third-party analyses recommend 21–34s on TikTok, and the platform publishes no official ideal length (article from about 23 days ago).",
+   "source": "https://zellahq.com/blog/how-long-should-a-tiktok-reel-or-short-be/"
+  },
+  {
+   "claim": "On-screen text should work as a second hook, not as subtitles (article from about 60 days ago).",
+   "source": "https://www.trendtrack.io/blog-post/10-tips-for-going-viral-on-tiktok-in-2026"
+  },
+  {
+   "claim": "Fake iPhone 'Privacy Display' TikToks (for example, @nxtcoreee3) reached more than 10M views and 450K likes before being debunked. This shows strong demand for privacy content and the risk of faking it. NOTE: dated Mar 6, 2026, older than the 3-month window; no verified named viral examples in this niche with view counts from the last 3 months turned up before the search limit was hit.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  }
+ ]
+}
