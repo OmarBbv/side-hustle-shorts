@@ -1,0 +1,87 @@
+{
+  "id": "reviews-20261228",
+  "actor": "App Store & Google Play Review Monitor",
+  "actorUrl": "apify.com/omarbbv/app-store-google-play-review-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "reviews.png",
+  "accent": "#EF4444",
+  "title": "Good at writing? 400 Netflix reviews in one run. Sell reply drafts to app devs #shorts",
+  "description": "Side hustle idea for people who write well: a review reply and alert service for small app developers. Review tools like AppFollow start at $29/month, so developers already pay to keep up with reviews. My Apify actor pulls App Store and Google Play reviews with star rating, topics, app version and developer-reply status, so you can draft replies and flag the bad ones.\n\nTry it: https://apify.com/omarbbv/app-store-google-play-review-monitor\n\nData: real run on Netflix (Google Play, US and UK), Dec 28, 2026, from the App Store & Google Play Review Monitor on Apify. AppFollow price from appfollow.io (Dec 2026, monthly billing).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "app reviews",
+    "google play",
+    "netflix",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "If you write well and want remote work, app reviews are a service you can sell. One run pulled four hundred Netflix reviews.",
+      "kicker": "For good writers",
+      "count": {
+        "from": 0,
+        "to": 400,
+        "format": "int"
+      },
+      "line": "Netflix reviews in one run"
+    },
+    {
+      "type": "stat",
+      "vo": "Of the newest twenty five, four were one or two stars, with topics like ads, pricing and login.",
+      "count": {
+        "from": 0,
+        "to": 4,
+        "format": "int"
+      },
+      "line": "low-star reviews in the newest 25",
+      "chips": [
+        "Ads",
+        "Pricing",
+        "Login",
+        "App version"
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Developers pay tools like AppFollow twenty nine dollars a month. This actor charges about a cent per app check.",
+      "kicker": "What devs already pay",
+      "left": {
+        "label": "AppFollow",
+        "price": "$29",
+        "note": "per month"
+      },
+      "right": {
+        "label": "This actor",
+        "price": "$0.01",
+        "note": "per app check"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Offer small app developers reply drafts for every one star review, instant alerts, and a short topic report.",
+      "title": "Sell this",
+      "tags": [
+        "Reply drafts",
+        "1-star alerts",
+        "Topic report",
+        "US + UK reviews"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search App Review Monitor on Apify. Link in the description.",
+      "title": "App Store & Play\nReview Monitor",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "sidehustleideas",
+    "appdeveloper",
+    "freelancewriting"
+  ]
+}
