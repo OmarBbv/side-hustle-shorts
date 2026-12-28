@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you're [specific person, e.g. 'good at Excel but stuck in a 9-5'], here's a service local businesses pay for",
+   "why": "Hooks that name exactly who the video is for scored highest for retention in 2026 tests, and they work especially well for small accounts."
+  },
+  {
+   "template": "Would you still pay a [lead gen agency / web designer] after seeing this?",
+   "why": "A question that challenges paying for something starts a debate in the comments. This exact pattern is currently in the #leadgeneration feed, paired with AI tools."
+  },
+  {
+   "template": "I found [number] businesses in [city] with no website in 10 minutes. Here's how.",
+   "why": "A specific number on screen plus a short time frame gives viewers instant proof. It shows the method without promising any income."
+  },
+  {
+   "template": "This is the side hustle nobody is talking about: [skill] for [business type]",
+   "why": "Presents an overlooked opportunity. It's still the main hook wording in faceless side-hustle videos."
+  },
+  {
+   "template": "3 things I'd tell myself before pitching my first client. The third one cost me.",
+   "why": "Opens a curiosity loop that only closes at the end, so people keep watching to item 3."
+  },
+  {
+   "template": "What a [service] for a local [plumber/dentist] actually takes: real hours, real tools",
+   "why": "Behind-the-scenes honesty beats hype. 'What it actually takes' hooks are popular because people are tired of fake income claims."
+  },
+  {
+   "template": "Stop [common mistake, e.g. 'sending cold DMs that start with Hi']. Do this instead.",
+   "why": "Calls out a mistake and promises a fix in one line, so the payoff comes quickly."
+  },
+  {
+   "template": "Why do [businesses] get reviews but no calls? (this is the gap you can fill)",
+   "why": "Starts from the client's problem, which turns the viewer into the person with the solution."
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook with the result number on screen, then 3-4 fast screen captures of the tool or process (Maps search, spreadsheet, outreach template), then the one-line takeaway, then a loop back to the opening frame",
+  "Numbered list: 'Top 3 services small businesses pay for', counting down with each item as text plus voiceover, saving the strongest for last and saying so up front",
+  "Hype vs. reality check: viral claim on screen, then 'here's what it actually involves' with time, cost and skill shown as plain numbers, then a verdict",
+  "Mini case breakdown: business type, the problem (missing website, no reviews, slow replies), the simple fix, what you'd pitch, with a split-screen before/after"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "Put the hook as large on-screen text with something in motion behind it, like a screen recording already scrolling or a number counting up. Start the voiceover on frame 1 with no intro, logo or 'hey guys', and name who it's for or show the key number right away.",
+ "retention": [
+  "Promise a numbered list early ('the 3rd one is the easiest') and save the best item for last so the curiosity loop only closes at the end",
+  "Change the visual every 1.5-3 seconds (zoom, cursor highlight, new number on screen) and keep each caption to 3-6 words",
+  "Write the last line so it runs into the first line, which makes the video loop and counts replays",
+  "Cut every pause and filler word. Aim for the 15-35 second range, where retention is highest, rather than stretching to hit a minute"
+ ],
+ "topics": [
+  "AI tools that replace or undercut lead gen agencies (Claude/ChatGPT workflows for finding and qualifying local leads)",
+  "Finding local businesses with no website or bad reviews on Google Maps and pitching a simple fix",
+  "AI receptionist / missed-call text-back / chatbot setups for small service businesses",
+  "Hype-vs-reality breakdowns of viral side hustles, especially faceless UGC and faceless channels",
+  "Phone-only or beginner-friendly freelance services (data cleanup, spreadsheet automation, review management)",
+  "Cold outreach teardown: what to send a local business owner, shown on screen"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "leadgeneration",
+  "smallbusinesstips",
+  "aiforbusiness",
+  "passiveincome",
+  "extraincome"
+ ],
+ "avoid": [
+  "Mass-produced template videos with no original script or angle. YouTube's 'inauthentic content' policy targets these, and more Shorts rules take effect Feb 1, 2027.",
+  "Income-screenshot or 'make CRAZY money' style claims. They lose trust, attract scam-hunting comments and risk policy flags.",
+  "Slow intros, logos, or a hook that only lands after 2-3 seconds",
+  "Reposted clips or compilations from other creators with nothing original added. YouTube excludes their views from Shorts monetization."
+ ],
+ "evidence": [
+  {
+   "claim": "Hooks that name exactly who the video is for scored highest in retention testing and work especially well for small accounts (Socialync hooks library, ~Oct 2026)",
+   "source": "https://www.socialync.io/viral-hooks-library"
+  },
+  {
+   "claim": "Optimal YouTube Shorts length for retention is 15-30 seconds (OpusClip, published ~Dec 2026)",
+   "source": "https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention"
+  },
+  {
+   "claim": "Many viral YouTube Shorts in 2026 fall between 25 and 35 seconds",
+   "source": "https://www.toptal.com/creator/post/youtube-shorts-length"
+  },
+  {
+   "claim": "#leadgeneration feed includes @growthwithkj's 'would you still pay a lead gen agency after this?' (#ai #claude) and AI-for-small-business videos tagged #SmallBusinessTips #LeadGeneration #AIForBusiness #SideHustleIdeas",
+   "source": "https://www.tiktok.com/tag/leadgeneration"
+  },
+  {
+   "claim": "TikTok's side-hustle hashtag page (updated 2026-10-19) shows #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas in use",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "YouTube clarified its inauthentic content policy on 16 July 2026; faceless channels stay eligible when each video has its own idea, script and narrative",
+   "source": "https://www.viibeo.com/blog/faceless-youtube-inauthentic-content-policy-2026"
+  }
+ ]
+}
