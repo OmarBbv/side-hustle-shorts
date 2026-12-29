@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you can use Google Sheets, this is your side hustle.",
+   "why": "It calls out one skill the viewer already has. A 2026 hook-testing library found identity-call hooks held viewers best, especially on small accounts."
+  },
+  {
+   "template": "This local business is losing customers every week and doesn't know it.",
+   "why": "It opens a problem without answering it. The viewer stays to see the fix, which is the service you'd sell."
+  },
+  {
+   "template": "I found 50 businesses with no website in 10 minutes. Here's how.",
+   "why": "A specific number and time make it concrete. The on-screen count also gives you a scroll-stopping first frame."
+  },
+  {
+   "template": "Stop cold DMing. Do this instead.",
+   "why": "It goes against common freelancing advice. The pattern break gets people to stop and see what the alternative is."
+  },
+  {
+   "template": "Nobody talks about this boring service small businesses pay for.",
+   "why": "'Boring' and 'nobody talks about' create curiosity without promising income."
+  },
+  {
+   "template": "How I'd find my first client with $0 and no followers.",
+   "why": "A first-person plan for the viewer's exact situation (beginner, no audience) matches how creator hook libraries frame 'how I'd do X' hooks."
+  },
+  {
+   "template": "3 tools. 1 spreadsheet. Your first lead list.",
+   "why": "Short beats you can count, and it tells the viewer how long the video will run, so they're more likely to stay to the end."
+  },
+  {
+   "template": "Everyone's selling AI agents. The real money is in this one boring workflow.",
+   "why": "It rides the AI automation trend while sounding contrarian. Change 'real money' to 'real demand' if you need zero income language."
+  }
+ ],
+ "formats": [
+  "Screen-recorded walkthrough: hook with the result on screen (0-2s), then 3 quick steps with zoom-ins and a live counter (2-35s), then a one-line recap that loops back to the opening frame.",
+  "Teardown of a real (anonymized) local business: blurred screenshot of the problem (bad reviews, no booking link, slow site), then the service that fixes it, then how to pitch it in one sentence.",
+  "Tier list or ranked countdown: 'Side hustles using data, ranked'. Each item gets 4-6s with a big on-screen label, and the top pick is saved for last.",
+  "Myth vs reality split screen: a common claim ('you need followers to freelance') on the left and a data-backed counterpoint with numbers on the right, then one actionable tip."
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "Start mid-sentence with the voiceover already talking. Show the most interesting frame first (the finished lead list, a big number, or a before/after) with bold hook text on screen. No intro, logo, silence, or 'hey guys'.",
+ "retention": [
+  "Use word-by-word captions synced to the voiceover, with the key number highlighted. Change something on screen every 1.5-2 seconds (zoom, cut, or a counter ticking up).",
+  "Save the payoff (the tool name, the pitch script, or the #1 pick) for the last 3 seconds, and say so early: 'the last one is the one I'd actually use'.",
+  "Write the last line so it leads back into the first line, so the video loops and people rewatch.",
+  "Cut every dead second from the middle. Then check the retention graph, find the biggest drop, and re-edit or re-upload with a stronger first 3 seconds."
+ ],
+ "topics": [
+  "AI automation for local businesses: selling one specific workflow (like lead follow-up or appointment reminders) instead of general consulting",
+  "Building lead lists for small businesses with free data sources (maps listings, directories, review sites) and a spreadsheet",
+  "Finding 'invisible' businesses (no website, no booking link, unanswered reviews) and pitching one simple fix",
+  "AI-assisted freelancing that's 'boring but in demand': data cleanup, CRM setup, review-response management",
+  "Honest reality checks on viral side hustles (what's oversaturated vs. what still works), which builds trust and gets shares",
+  "Faceless business breakdowns: how a simple service business finds customers, explained with on-screen numbers"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "onlinebusiness",
+  "smallbusiness",
+  "digitalmarketing",
+  "freelancing",
+  "leadgeneration"
+ ],
+ "avoid": [
+  "Income claims and 'get rich' framing, such as screenshots of earnings or '$10k/month' hooks. This niche is full of hype that audiences now call out, and income claims also risk platform penalties and lost trust.",
+  "Slow openings: logo stings, 'in this video...', silent static first frames. Shorts are judged on swipe-away rate before anything else.",
+  "Mass-produced, near-identical AI-voice template videos with stock B-roll and no real screen recording or data. They look unoriginal and lose to videos showing real work.",
+  "Stuffing 15-20 generic hashtags or unrelated trending tags. Use 3-5 relevant ones and put searchable keywords in the caption and on-screen text instead."
+ ],
+ "evidence": [
+  {
+   "claim": "YouTube Shorts tests swipe-away rate before anything else. Advice: hook in the first 1-2 seconds, start mid-sentence, cut dead air in the first second, delay the payoff to the end, use dynamic captions; a lean 15s video beats a bloated 30s one (ScaleLab, ~Nov 2026).",
+   "source": "https://scalelab.com/en/41-tips-to-make-youtube-shorts-viral"
+  },
+  {
+   "claim": "Identity-call hooks ('If you're a ___ who ___') scored highest in retention testing and work especially well for small accounts (Socialync hook library, ~Oct 2026).",
+   "source": "https://www.socialync.io/viral-hooks-library"
+  },
+  {
+   "claim": "TikTok's side-hustle discover page (updated 2026-10-19) shows creators like @businessmindset543 tagging #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas, with guidance not to spray 20 random hashtags.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Length benchmarks: 30-60s for educational content and 15-45s for conversion on TikTok, Reels and Shorts (Revid, ~Nov 2026). A Dec 2026 article puts maximum TikTok virality at 11-18s; the 20-45s range above is a compromise between the two for multi-step tutorials.",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "Pattern-break hooks (changing the visual in the first second so the frame doesn't feel static) and specific-number hooks are among the top hook types to test on Shorts (Lunabloom, ~Oct 2026).",
+   "source": "https://blog.lunabloomai.com/how-to-go-viral-on-youtube-shorts/"
+  },
+  {
+   "claim": "An AI side-hustle tier list posted Sep 2026 (by an account claiming $20M+ agency revenue) ranks 'AI automation agency' A-tier, framed as packaging specific workflows rather than consulting a whole business. This supports the workflow-for-local-business angle.",
+   "source": "https://x.com/aiedge_/status/2098214967627665444"
+  }
+ ]
+}
