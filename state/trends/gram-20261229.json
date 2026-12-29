@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "It speaks to every iPhone owner and sounds urgent. Top #iphonetips and #phonetip videos open with this line."
+  },
+  {
+   "template": "Here are [N] hidden features that might make you delete some of your apps",
+   "why": "It promises to save the viewer apps or money, which suits ad-blocker and private-browser pitches. @letsdodiz uses it in a numbered series."
+  },
+  {
+   "template": "[N] iOS 26 tips you didn't know your iPhone could do",
+   "why": "Naming the iOS version makes it feel current and helps search. @neobyte76's '4 unknown tips for iOS 26' got 65.4K likes."
+  },
+  {
+   "template": "This uses a built-in feature most people completely overlook",
+   "why": "It makes people curious about something they already own, and it's a common opener under #iphonehacks."
+  },
+  {
+   "template": "Stop letting [ads / tracking / buffering] ruin your [YouTube / Safari / flight]",
+   "why": "It starts with a problem the viewer has, not the app's name. App-marketing guides from 2026 say this wins the first 3 seconds."
+  },
+  {
+   "template": "How to make a hidden privacy screen on your iPhone (double-tap)",
+   "why": "Privacy plus a 'secret' gesture is a strong combination. @amaspann.ai posted this about 5 weeks ago."
+  },
+  {
+   "template": "Your iPhone can [download / watch offline / block ads] and nobody told you",
+   "why": "Feeling like nobody told you creates a light sense of missing out and gets saves and shares."
+  },
+  {
+   "template": "Do this before your next flight",
+   "why": "It's tied to a real situation and leads straight into saving videos to watch offline. Good for holiday and New Year travel. This one is my suggestion, not taken from a source."
+  }
+ ],
+ "formats": [
+  "Silent screen recording: hook text on screen in the first second → 3–5 quick taps with zoomed cuts → result on screen → 'save this' (7–15s)",
+  "Numbered list series: 'Episode X of Things You Didn't Know Your iPhone Could Do' → tips one after another, each with a quick before/after → 'follow for part X+1'",
+  "Problem then fix with an app: show the problem (ad pop-ups, a video that won't play offline, a visible tab history) → one-line voiceover → app fixes it in one take → show the result side by side",
+  "Swipeable photo slideshow: slide 1 is a bold hook ('5 iPhone settings to change now') → one tip per slide with a screenshot → last slide says 'save for later' (photo mode, not a video)"
+ ],
+ "length_sec": [
+  9,
+  35
+ ],
+ "first_second": "The hook text and the action on screen start together in the first frame: a finger already tapping in Settings or Safari, or the problem already visible (an ad pop-up, a 'no connection' screen). No logo, no intro, no app name, no 'hey guys'. Cut on every movement in the first 2–3 seconds so the video feels fast.",
+ "retention": [
+  "Show the result early (within about 3 seconds, right after the hook) but leave the last step for the end, so viewers stay to see how it's done.",
+  "Put the tip count on screen and number each tip ('3/5') so viewers know how far along they are. Save the best tip for last and say so ('the last one is the best').",
+  "Zoom in and cut on every tap, add a highlight ring or arrow where the finger goes, and don't hold any shot longer than about 1.5 seconds.",
+  "Make the ending loop: the last frame should match the first frame or line, or end on 'save this, you'll need it' and cut abruptly so the video replays."
+ ],
+ "topics": [
+  "Using iOS 26 / iPhone 17 hidden settings (alarm, volume, battery health, Home Screen) to lead into app recommendations",
+  "Privacy tricks: hidden privacy screen, locking apps with Face ID, private browsing that leaves no history",
+  "Blocking ads in Safari and video apps: side-by-side comparisons of the same page with and without ads",
+  "Getting ready to travel: saving videos and playlists to watch offline before a flight or commute",
+  "Built-in features that replace an app ('delete these apps'), then 'but for X you still need this one'",
+  "Shortcuts and Back Tap automations (double-tap gestures) that turn on privacy or downloads"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonehacks",
+  "iphone",
+  "ios26",
+  "iphonetricks",
+  "techtok",
+  "appleuser",
+  "privacy"
+ ],
+ "avoid": [
+  "Opening with the app name or logo, or anything that looks like an ad. Lead with the viewer's problem instead.",
+  "Reposting other creators' tip videos or iPhone clips you didn't make. Record your own screen.",
+  "Click-bait that the video doesn't deliver, like fake 'unlock any iPhone' tricks. Viewers call it out and the comments turn negative.",
+  "Slow intros, long talking, or anything over about 45 seconds for a single tip. Completion rate drops."
+ ],
+ "evidence": [
+  {
+   "claim": "A faceless app post, a 12-second screen recording with one short line of text on top, had 36M views (@snugglyboop, checked Sept 2026).",
+   "source": "https://offcamera.ai/guides/faceless-tiktok-ideas"
+  },
+  {
+   "claim": "@neobyte76's '4 unknown tips for your iPhone with iOS 26' got 65.4K likes and 302 comments. The top tags on the page are #iphone #iphonetips #iphonehacks #ios26 #techtok.",
+   "source": "https://www.tiktok.com/discover/iphone-tricks"
+  },
+  {
+   "claim": "@letsdodiz runs a numbered series ('Episode 7 of Things You Didn't Know Your iPhone Could Do') with the hook '5 hidden features that might make you delete some of your third-party apps' and the call to action 'Save this video and follow for Part 8'.",
+   "source": "https://www.tiktok.com/@letsdodiz/video/7540886585819090231"
+  },
+  {
+   "claim": "A 2026 guide on app marketing recommends rotating problem-first UGC, screen demos and slideshows, and opening with the viewer's pain rather than the app's name.",
+   "source": "https://viralgrow.ai/blog/tiktok-marketing-strategy"
+  },
+  {
+   "claim": "Hook guide (Nov 2026): fit three or more quick actions into the first 2–3 seconds and cut on every movement.",
+   "source": "https://www.creatorsjet.com/blog/tiktok-hooks"
+  },
+  {
+   "claim": "A Dec 2026 article puts the best length for virality at 11–18 seconds, with 21–34 seconds for story-driven videos.",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  }
+ ],
+ "caveat": "My search budget ran out before I could find viral videos specifically about private-browser, ad-blocker or offline-video apps. Those angles are inferred from the general iPhone-tips and app-marketing results above. The travel hook is my own idea and isn't backed by a source."
+}
