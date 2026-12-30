@@ -79,6 +79,10 @@ jobs:
           want = [a.strip() for a in "${{ github.event.inputs.actors }}".split(",") if a.strip()] or auto
           yt_in = [a.strip() for a in "${{ github.event.inputs.youtube }}".split(",") if a.strip()]
           yt = yt_in or [want[0]]   # Buffer counts 2 YouTube posts per rolling 24 h; cron start drifts, so 1/day
+          # Buffer Free plan stopped auto-publishing to YouTube (29.12.2026). Scheduled runs go to TikTok only
+          # until repo variable YOUTUBE_ENABLED=1 is set; a manual "youtube" input still forces YouTube.
+          if not yt_in and "${{ vars.YOUTUBE_ENABLED }}" != "1":
+              yt = []
           publish = "${{ github.event_name }}" == "schedule" or "${{ github.event.inputs.publish }}" == "1"
           inc = []
           for i, a in enumerate(want):
