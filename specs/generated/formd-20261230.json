@@ -1,0 +1,112 @@
+{
+  "id": "formd-20261230",
+  "actor": "SEC Form D Funding Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/sec-form-d-funding-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "formd.png",
+  "accent": "#22C55E",
+  "title": "Can you use Google Sheets? 60 fresh funding leads, free from the SEC #shorts",
+  "description": "Side hustle idea: if you can use Google Sheets, you can build lead lists of companies that just raised money. New money means new budget for websites, apps, ads and hiring. Every US private funding round is filed with the SEC as a Form D, and it's public. My Apify actor turns those filings into a lead list: company, industry, location, phone and who runs it.\n\nTry it: https://apify.com/omarbbv/sec-form-d-funding-leads-scraper\n\nData: real SEC EDGAR filings from the last 3 days, pulled 30 Dec 2026. Crunchbase Pro price from crunchbase.com (Nov 2026, monthly billing). No income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "lead generation",
+    "startup funding",
+    "SEC Form D",
+    "google sheets",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "leadgeneration",
+    "freelancing",
+    "sidehustleideas"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Stop scrolling if you can use Google Sheets. One run pulled sixty funding filings from the last three days. Free and public.",
+      "kicker": "Can you use Google Sheets?",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "funding filings from the last 3 days"
+    },
+    {
+      "type": "cards",
+      "vo": "Filed today: FinLocker in Missouri, Toggle Bio in North Carolina, Scalafai in Texas. Each one just told the SEC it raised money.",
+      "cards": [
+        {
+          "name": "FinLocker, Inc.",
+          "amount": "Filed Dec 30",
+          "meta": "Other Technology · Clayton, MO",
+          "extra": "12 investors · CEO listed"
+        },
+        {
+          "name": "Toggle Bio",
+          "amount": "Filed Dec 30",
+          "meta": "Biotechnology · Durham, NC",
+          "extra": "SAFE round · 3 execs & directors"
+        },
+        {
+          "name": "Scalafai, Inc.",
+          "amount": "Filed Dec 30",
+          "meta": "Other Technology · Austin, TX",
+          "extra": "1 investor · CEO listed"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Crunchbase charges ninety nine dollars a month for funding data. Form D filings are public, so this list costs nothing.",
+      "kicker": "Funding data",
+      "left": {
+        "label": "Crunchbase Pro",
+        "price": "$99",
+        "note": "per month"
+      },
+      "right": {
+        "label": "SEC Form D",
+        "price": "$0",
+        "note": "public filings"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "New money means new budget. Offer what they need next: a website, an app, ads, or hiring help.",
+      "title": "What to pitch",
+      "tags": [
+        "Websites",
+        "Apps",
+        "Ads",
+        "Hiring help"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Sixty leads with industry, address, phone, and who runs each company. Paste them into Google Sheets and start your outreach.",
+      "count": {
+        "from": 0,
+        "to": 60,
+        "format": "int"
+      },
+      "line": "funding leads in one run",
+      "chips": [
+        "Industry",
+        "Address & phone",
+        "Who runs it",
+        "Filing date"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search SEC Form D Funding Leads on Apify. Link in the description.",
+      "title": "SEC Form D\nFunding Leads",
+      "sub": "on Apify Store"
+    }
+  ]
+}

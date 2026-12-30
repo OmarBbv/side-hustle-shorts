@@ -1,0 +1,111 @@
+{
+  "id": "pagespeed-20261230",
+  "actor": "PageSpeed Insights & Core Web Vitals Monitor",
+  "actorUrl": "apify.com/omarbbv/pagespeed-core-web-vitals-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "pagespeed.png",
+  "accent": "#F97316",
+  "title": "Target scored 59/100 on Google's mobile speed test. Fixes sell from $30 #shorts",
+  "description": "Side hustle idea: website speed fixes. Even Target failed Google's Core Web Vitals on mobile today. Freelancers sell speed optimization on Fiverr starting around $30 per gig. My Apify actor runs Google PageSpeed Insights on every site in your list, flags the slow ones and lists the top fixes, so you know which local businesses to pitch and what to offer.\n\nTry it: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\n\nData: real PageSpeed Insights mobile scores for bbc.com and target.com, run on Dec 30, 2026 with the PageSpeed Insights & Core Web Vitals Monitor actor. Fiverr price from fiverr.com speed optimization gigs (Dec 2026).\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "website speed",
+    "pagespeed",
+    "core web vitals",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "webdesign",
+    "seo"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Fifty-nine out of a hundred. That's Target's score on Google's mobile speed test today, and it failed Core Web Vitals.",
+      "kicker": "Google's speed test today",
+      "count": {
+        "from": 100,
+        "to": 59,
+        "format": "int"
+      },
+      "line": "target.com mobile score: Core Web Vitals failed"
+    },
+    {
+      "type": "cards",
+      "vo": "BBC scored seventy-one and passed. Target scored fifty-nine and failed. Its top fix alone could save almost one and a half seconds.",
+      "cards": [
+        {
+          "name": "bbc.com",
+          "amount": "71",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals passed"
+        },
+        {
+          "name": "target.com",
+          "amount": "59",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals failed"
+        },
+        {
+          "name": "Top fix",
+          "amount": "1,490 ms",
+          "meta": "Render-blocking requests",
+          "extra": "Est. savings on target.com"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Speed fixes sell on Fiverr starting around thirty dollars a gig. Finding the slow sites costs you nothing.",
+      "kicker": "What it pays",
+      "left": {
+        "label": "Speed fix gig",
+        "price": "$30+",
+        "note": "on Fiverr"
+      },
+      "right": {
+        "label": "Finding leads",
+        "price": "$0",
+        "note": "Google's own data"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "The report lists the exact fixes. For Target: render-blocking requests, unused JavaScript, main-thread work and unused CSS.",
+      "title": "Target's fix list",
+      "tags": [
+        "Render-blocking requests",
+        "Unused JavaScript",
+        "Main-thread work",
+        "Unused CSS"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Paste a list of local business websites. A thousand pages cost about three dollars, and every slow one is a pitch.",
+      "count": {
+        "from": 0,
+        "to": 1000,
+        "format": "int"
+      },
+      "line": "pages audited for about $3",
+      "chips": [
+        "Lighthouse scores",
+        "Core Web Vitals",
+        "Top fixes",
+        "HTML report"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search PageSpeed and Core Web Vitals Monitor on Apify. Link in the description.",
+      "title": "PageSpeed &\nWeb Vitals Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
