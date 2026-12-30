@@ -1,0 +1,108 @@
+{
+ "hooks": [
+  {
+   "template": "5 iPhone settings you need to change right now",
+   "why": "Numbered settings lists are the best-documented winner I found. One got 155x a small account's usual views."
+  },
+  {
+   "template": "First 3 things to do on your new iPhone [current model]",
+   "why": "Works because of new-device timing. 'First 24 hours' and 'things to do first' posts hit 12-31x their accounts' usual views."
+  },
+  {
+   "template": "Apple buried this setting and most people never find it",
+   "why": "The 'settings Apple hides on purpose' format got a median of 26x usual views. Only use it when the setting is real and actually hard to find."
+  },
+  {
+   "template": "I found a simple trick that blocks MOST ads on iPhone",
+   "why": "This exact wording is common on #adblocker posts. 'MOST' sounds honest, and the DNS method is free. Only promise what the video actually shows."
+  },
+  {
+   "template": "Your iPhone has a hidden privacy screen that works on every model",
+   "why": "Privacy-screen interest was still strong in November 2026. The real version is Reduce White Point + Back Tap, which beats the fake clips."
+  },
+  {
+   "template": "This browser has a built-in ad blocker AND a free VPN?!",
+   "why": "Stacking two benefits as a surprised question, then showing the app right away. Branded posts in this style carry #ad."
+  },
+  {
+   "template": "Stop thieves from turning off Find My on your iPhone",
+   "why": "A fear-of-loss security hook with a fix you can show step by step. Shows up on iPhone tips discovery pages."
+  },
+  {
+   "template": "Comment 'LINK' and I'll send you the app",
+   "why": "Putting the link behind a one-word comment got a median of 31x usual views in tech formats, and it creates comments. Use it at the end, not as the opening hook."
+  }
+ ],
+ "formats": [
+  "Screen demo + text hook: open in the middle of the action, not the home screen → hook text on screen in second 0-1 → 8-15s of the core action → result → short call to action",
+  "Numbered settings list: '5 settings…' text → one fast screen recording per tip with a number on screen → save the best tip for last → 'follow for part 2'",
+  "Photo-mode slideshow (5-7 slides): hook slide → problem in one line → 3 app or setting screens with one caption each → result + app name",
+  "Reaction clip + demo: 2-3s of a surprised hands-on-phone moment with the hook written on it → straight cut to a screen recording that delivers what the hook promised by second 2"
+ ],
+ "length_sec": [
+  15,
+  35
+ ],
+ "length_note": "Sources disagree: 11-18s for virality, 21-34s for tutorials, 30-90s for educational content. The length sources are agency/tool blogs, not platform data. Test single-tip videos around 15s against multi-step tutorials around 30s.",
+ "first_second": "The phone screen showing the result or the start of the action, with a big text hook naming the viewer's problem (not the app's name). No intro, logo, or home screen.",
+ "retention": [
+  "Number the tips on screen ('3/5') and save the strongest one for last so people stay to see it",
+  "Cut the screen recording to only the taps that matter and zoom in on each toggle. Fill the app with realistic sample data beforehand so it looks clean",
+  "Show the 'after' first (ad-free page, black side view, saved file playing offline), then rewind to how it's done",
+  "End on a clean loop or a 'part 2' / comment-keyword teaser instead of a long outro"
+ ],
+ "topics": [
+  "DIY privacy screen (Reduce White Point + Back Tap), done honestly as a fix that actually exists",
+  "System-wide ad blocking on iPhone with DNS (e.g. AdGuard DNS), plus 'does your ad blocker actually work?' tests",
+  "Browsers with a built-in ad blocker and VPN: side-by-side comparisons (I found no direct evidence for private-browser videos specifically, so this is my inference)",
+  "New iPhone 18 setup: first settings to change, battery and camera settings",
+  "Security: stopping thieves from turning off Find My, privacy settings to turn on",
+  "Saving videos to watch offline (e.g. a flight or commute setup with the Files app). I couldn't verify this one before hitting the search limit, so test it before betting on it"
+ ],
+ "hashtags": [
+  "iphone",
+  "iphonetips",
+  "iphonehacks",
+  "ios26",
+  "techtok",
+  "iphonetricks",
+  "adblocker",
+  "privacytips"
+ ],
+ "avoid": [
+  "Fake or staged feature demos (like the fake 'Privacy Display' clips). They got 10M+ views but were publicly debunked by Macworld, which damages trust",
+  "Opening on the app logo, splash screen, or home screen instead of the problem or result",
+  "Long setup before the payoff, or one slow, uncut screen recording",
+  "Not disclosing paid or affiliate app promotion (branded posts in this niche use #ad), and showing copyrighted movies or shows as the 'offline' content"
+ ],
+ "evidence": [
+  {
+   "claim": "A 'settings Apple hides on purpose' format got a median of 26x usual views across 4 accounts. @imvickyko (7K followers) got 155x usual views with '5 iPhone settings you need to know about'. Numbers are relative to each account's own usual reach, not absolute view counts.",
+   "source": "https://tryvolume.app/working/tech-and-ai/settings-to-change-on-a-brand-new-device"
+  },
+  {
+   "claim": "TikTok discovery page (updated 2026-11-02): many current privacy-screen videos use #iphone #ios26 #privacyscreen #iphonehack, and some teach the real Reduce White Point + Back Tap method",
+   "source": "https://www.tiktok.com/discover/how-to-make-your-phone-dark-from-the-side-for-privacy"
+  },
+  {
+   "claim": "Macworld debunked fake iPhone 'Privacy Display' TikToks. One had 10M+ views and 450K likes. This is from March 2026, older than the 3-month window, but it's still the clearest warning against fake demos.",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "#adblocker posts use hooks like 'blocks MOST ads… hidden iPhone DNS setup', and Opera's sponsored iOS promo used 'built-in ad blocker and a FREE VPN?!' with #ad",
+   "source": "https://www.tiktok.com/tag/adblocker?lang=en"
+  },
+  {
+   "claim": "Nov 18, 2026 guide: for faceless app videos, start in the middle of the action, trim the demo to 8-15s, and have the app on screen by second 2",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "An agency blog from December 2026 says 11-18s is best for virality and drop-off rises sharply after 35s. It gives no dataset, and other sources suggest longer lengths (21-34s, 30-90s).",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Coverage gap: I hit the search limit before checking private-browser and offline-video content, and I didn't find any named competitor accounts with absolute view counts in this niche. Topics without evidence above are my inferences.",
+   "source": "n/a"
+  }
+ ]
+}
