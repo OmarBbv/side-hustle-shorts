@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "I found [N] local businesses with [specific problem] in 10 minutes — here's the exact search",
+   "why": "A specific number on screen plus a clear process stops the scroll better than a vague promise, and it fits the 'show the data' format"
+  },
+  {
+   "template": "This side hustle isn't saturated because nobody wants to do [boring task]",
+   "why": "Goes against the overhyped 'easy money' videos, and viewers have become skeptical of hype in this niche"
+  },
+  {
+   "template": "Stop scrolling if you can use Google Sheets",
+   "why": "Calls out one skill the viewer already has, so they qualify themselves in under 1.5 seconds"
+  },
+  {
+   "template": "[Business type] owners are begging for this and you can do it from your phone",
+   "why": "Leads with what small businesses want, which works better than leading with what the viewer gets paid"
+  },
+  {
+   "template": "I tested [side hustle] for 30 days. Here's the real spreadsheet.",
+   "why": "A dated experiment with receipts builds trust and creates a 'what happened?' gap that keeps people watching"
+  },
+  {
+   "template": "Most people quit this at step 2. Here's step 3.",
+   "why": "Drops the viewer into the middle of the action and plants a cliffhanger before the point where they'd usually leave"
+  },
+  {
+   "template": "The 3 messages I send to get a 'yes' from a [local business]",
+   "why": "Promises a concrete, copyable result with a countdown structure that holds attention"
+  },
+  {
+   "template": "Everyone says [popular hustle]. The numbers say [less obvious one].",
+   "why": "A data-backed contrarian take makes people want to comment, and the on-screen numbers fit faceless voiceover"
+  }
+ ],
+ "formats": [
+  "Screen-record walkthrough: hook with the result on screen (0-2s) → 3 numbered steps shown live in Maps, Sheets or a browser (2-25s) → closing line that loops back to the hook",
+  "Data countdown: '[N] services small businesses pay for', ranked from 5 to 1 with an on-screen number and one proof screenshot each, best one saved for last",
+  "Myth vs. numbers: viral claim on screen → red X → your own data or spreadsheet → one practical takeaway, no income promises",
+  "Experiment or series log: 'Day X of finding clients with only [tool]', same layout every episode, ending on an open question for the next part"
+ ],
+ "length_sec": [
+  20,
+  45
+ ],
+ "first_second": "The first frame has to be the hook: a big on-screen number or result (e.g. '47 businesses with no website'), with the voiceover starting on frame one. No intro, logo or context. The frame should also make sense with the sound off.",
+ "retention": [
+  "Change something every 2-3 seconds: zoom, highlight, new number or cut",
+  "Plant a small cliffhanger right before each natural exit point, e.g. 'but the third one is the reason it works'",
+  "Show the result again around 75-80% of the way through, then end on a line that runs straight back into the first frame so the video loops",
+  "Use a countdown or numbered steps, keep the best item for last, and keep captions large and burned in for people watching muted"
+ ],
+ "topics": [
+  "Finding local businesses with no or broken websites using Google Maps, then offering to fix it",
+  "Selling simple short-form video or social media services to restaurants and local shops",
+  "Lead lists and data enrichment as a freelance service (scraping, cleaning, verifying contacts)",
+  "Freelancing in e-commerce support (listings, store setup, product data), the most visible side-hustle category on TikTok",
+  "Reality checks on viral side hustles: exposing hype with real numbers",
+  "Using AI or no-code tools to deliver a service faster, framed as a workflow rather than a get-rich system"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "sidehustleideas",
+  "makemoneyonline",
+  "sidehustles",
+  "facelessincome",
+  "moneytok",
+  "financetips",
+  "smallbusinessowner"
+ ],
+ "avoid": [
+  "Reposting or lightly remixing other creators' clips. Since Oct 1, 2026, YouTube Shorts gives less reach to unoriginal re-uploads",
+  "Slow intros, background context or a logo before the hook. Viewers drop in the first 1-2 seconds and the video never gets pushed",
+  "Income screenshots, 'I made $X' claims and passive-income hype. Viewers increasingly distrust them and they risk misleading-claims enforcement",
+  "Generic AI voice over stock footage with no real screen proof or data. It reads as low-effort, unoriginal content in a crowded faceless space"
+ ],
+ "evidence": [
+  {
+   "claim": "Since October 1, 2026, YouTube Shorts recommendations favor original content and cut the reach of re-uploads; this is the only confirmed ranking change of 2026",
+   "source": "https://outlierkit.com/resources/youtube-shorts-algorithm/"
+  },
+  {
+   "claim": "Revid analyzed 176,367 TikToks: median length of videos with 100M+ views is 22s, median views are similar across lengths, and only videos of 1 minute or more earn Creator Rewards",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "Shorts retention advice: make the first frame the hook, add a visual or audio beat every 2-3 seconds, and write endings that loop back to the start",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "TikTok's side-hustle discover page (updated 2026-10-19) shows top videos using #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "By hashtag post counts (May 2026), e-commerce freelancing is the most visible side-hustle category on TikTok (~3.59M posts), with growing concern about how honestly creators show their earnings",
+   "source": "https://www.diyinvestor.net/report-ranks-tiktoks-most-popular-side-hustles-with-8-of-10-claiming-six-figure-annual-earnings/"
+  },
+  {
+   "claim": "December 2026: TikTok lets creators suggest or block the search keywords auto-assigned to their videos, so spoken words and on-screen text now matter for search discovery",
+   "source": "https://blog.gainapp.com/social-media-updates/"
+  }
+ ]
+}
