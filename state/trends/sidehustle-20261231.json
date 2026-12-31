@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "Local businesses are paying for this and almost nobody offers it: [service]",
+   "why": "It points to a gap in the market, and you show proof right away with a screenshot of a business that doesn't have it. Viewers expect the answer, so they keep watching."
+  },
+  {
+   "template": "I checked [50] local [dentists/plumbers] on Google Maps. [31] of them have [problem].",
+   "why": "Your own count shows on screen in the first frame. Real data feels original, which helps with YouTube's inauthentic-content rules, and it beats a generic list."
+  },
+  {
+   "template": "Stop scrolling if you can use [Google Sheets/Canva] but have never made money with it",
+   "why": "It names the skill the viewer already has, so they know right away this is for them."
+  },
+  {
+   "template": "Try to find an easier side hustle than this: [one-line service]",
+   "why": "This challenge wording is used by creators who rank on the #sidehustle hashtag pages. It invites comments arguing that something else is easier."
+  },
+  {
+   "template": "Here's the exact message I'd send a [roofer] to land the first client (step 1 of 3)",
+   "why": "It promises something specific the viewer can copy. 'Step 1 of 3' sets up open loops and can turn into a series."
+  },
+  {
+   "template": "This side hustle is all over TikTok. Here's the part nobody shows: [hidden step]",
+   "why": "It pushes back on hype. 'Is this real or not' content is trending because viewers are getting more skeptical."
+  },
+  {
+   "template": "Before / after: a [restaurant] Google profile, fixed in 20 minutes",
+   "why": "Two images side by side in frame one give an instant visual payoff. Hook guides recommend starting on a before/after or surprising result."
+  },
+  {
+   "template": "3 boring businesses that still need [lead lists/booking pages/review replies]. #1 surprised me.",
+   "why": "The 'boring business' angle is trending, the number tells viewers how long it will take, and the ranking keeps them waiting for #1."
+  }
+ ],
+ "formats": [
+  "Screen-recorded walkthrough: 0-2s on-screen result → 3-step demo (find the business on Maps → spot the problem → show the fix) → loop back to the opening frame",
+  "Data reveal: bold number on screen ('31/50') → how you collected it → what it means → one action the viewer can take → a question in the comments",
+  "Myth vs reality split-screen: viral claim on top, your test underneath → 2-3 checkpoints with real numbers → honest verdict with no income promise",
+  "Numbered series episode: 'Part X: turning [skill] into a service' → one step only → a cliffhanger into the next part, pinned in a playlist"
+ ],
+ "length_sec": [
+  25,
+  45
+ ],
+ "first_second": "The opening frame already shows the hook as big text plus the payoff visual, like a before/after, a Google Maps screen with a number on top, or a spreadsheet result. Motion or the voiceover starts on frame one. No intro, no logo, no 'hey guys'.",
+ "retention": [
+  "Change something every 2-3 seconds: a zoom, a cut, a number popping up, or a sound effect on each new data point.",
+  "Use animated captions that highlight the key number or word as you say it, since many people watch with the sound off and read instead.",
+  "Re-hook just before each spot where people tend to leave, e.g. 'but step 3 is where most people mess up…'",
+  "Make the last line lead back into the first frame so the video loops, and save the most useful step (the outreach script or template) for the end."
+ ],
+ "topics": [
+  "Modernizing 'boring' local businesses (laundromats, car washes, trades) with online booking and Google profiles",
+  "Building lead lists from Google Maps and offering them as a service",
+  "Simple AI services sold to small businesses (review replies, FAQ bots, short ad videos)",
+  "Fact-checking viral side hustles (myth vs reality)",
+  "Freelance skills for beginners and people over 50 or retirees (digital marketing, Canva, spreadsheets)",
+  "Making short-form videos for local businesses that want TikTok customers but don't want to film themselves"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "facelessmarketing",
+  "digitalmarketing",
+  "sidehustlesforbeginners",
+  "smallbusinessowner",
+  "freelancing"
+ ],
+ "avoid": [
+  "Template videos mass-produced with AI (same voice, stock clips, same script pattern). YouTube's inauthentic-content policy makes these ineligible for monetization, and they are easy to spot as low-effort.",
+  "Income claims and '$X per day' hooks. They break the no-promises rule, attract scrutiny and skeptical comments, and the niche is already flooded with them.",
+  "Slow intros, a logo, or a static first frame without the hook text on screen",
+  "Stuffing in 15+ generic tags like #fyp or #viral instead of 3-5 relevant niche tags, and putting links or 'DM me' sales pitches in the video, which reads as spam"
+ ],
+ "evidence": [
+  {
+   "claim": "Revid looked at 176,367 TikToks with 1,000+ likes (Oct 2025 to Oct 2026). Median views were 58K-76K in every length bucket, so length matters less than retention. Their suggested Shorts length is about 45s. Caveat: TikTok's Creator Rewards Program only pays for videos over 1 minute.",
+   "source": "https://www.revid.ai/blog/social-media-video-length-best-practices"
+  },
+  {
+   "claim": "Shorts retention guidance: make the first frame the hook, add a visual or audio beat every 2-3 seconds, and write endings that lead back to the start so the video loops.",
+   "source": "https://prepublish.ai/guides/youtube-shorts-retention"
+  },
+  {
+   "claim": "Dynamic animated captions that flash key terms are a top retention technique, because people often read Shorts instead of watching them (article dated about Nov 2026).",
+   "source": "https://scalelab.com/en/41-tips-to-make-youtube-shorts-viral"
+  },
+  {
+   "claim": "Under YouTube's inauthentic-content policy, mass-produced, repetitive, or templated videos can't earn money. Faceless channels are still eligible if the content is original.",
+   "source": "https://milesinsights.com/youtube-shorts-monetization-2026/"
+  },
+  {
+   "claim": "Faceless digital marketing creators like @dirtywatermillionaire (Outlaw Creative CO) were showing up on TikTok's discover page as of Oct 2026, tagging #sidehustle #facelessmarketing #digitalmarketing. Their '$X/day' framing is an example of what NOT to copy.",
+   "source": "https://www.tiktok.com/discover/faceless-digital-marketing-videos"
+  },
+  {
+   "claim": "TikTok's side-hustle hashtag page (updated 2026-10-19) shows videos like @businessmindset543's using #SideHustle #MakeMoneyOnline #SideHustleIdeas, and the 'Try to find an easier side hustle' hook format (@lucyhusytle).",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  }
+ ],
+ "notes": "Search was limited (tool quota hit). Evidence comes from dated 2026 guides and TikTok discover pages. No verified per-video view counts were found for lead-gen or local-service accounts in the last 90 days, so check hooks against your own analytics."
+}
