@@ -1,0 +1,111 @@
+{
+  "id": "pagespeed-20261231",
+  "actor": "PageSpeed Insights & Core Web Vitals Monitor",
+  "actorUrl": "apify.com/omarbbv/pagespeed-core-web-vitals-monitor",
+  "ctaUrl": "Link in description",
+  "icon": "pagespeed.png",
+  "accent": "#F97316",
+  "title": "Walmart scored 55/100 on Google's mobile speed test. Fixes sell from $30 #shorts",
+  "description": "Side hustle idea: website speed fixes. Today Google's PageSpeed test gave walmart.com 55/100 and homedepot.com 53/100 on mobile. Freelancers sell speed optimization on Fiverr starting around $30 per gig. My Apify actor audits sites in bulk, finds the slow ones and lists the top fixes, so you know who to pitch and what to say.\n\nTry it: https://apify.com/omarbbv/pagespeed-core-web-vitals-monitor\n\nData: real PageSpeed Insights mobile scores for walmart.com and homedepot.com, checked Dec 31, 2026 with this Apify actor. Fiverr price from fiverr.com speed optimization gigs (Dec 2026).\n\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "website speed",
+    "pagespeed",
+    "core web vitals",
+    "apify"
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "webdesign",
+    "seo"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Walmart scored fifty-five out of a hundred on Google's mobile speed test today. Home Depot scored fifty-three.",
+      "kicker": "Google's speed test, today",
+      "count": {
+        "from": 100,
+        "to": 55,
+        "format": "int"
+      },
+      "line": "Walmart's mobile speed score out of 100"
+    },
+    {
+      "type": "cards",
+      "vo": "Walmart failed Core Web Vitals. Home Depot passed, but still scored fifty-three. Each report lists the top fixes.",
+      "cards": [
+        {
+          "name": "walmart.com",
+          "amount": "55",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals: failed"
+        },
+        {
+          "name": "homedepot.com",
+          "amount": "53",
+          "meta": "Mobile performance score",
+          "extra": "Core Web Vitals: passed"
+        },
+        {
+          "name": "Top fix: walmart.com",
+          "amount": "1,654 KiB",
+          "meta": "Unused JavaScript to cut",
+          "extra": "Listed in the report"
+        }
+      ]
+    },
+    {
+      "type": "vs",
+      "vo": "Speed fixes sell on Fiverr starting around thirty dollars a gig. Finding sites that need them costs you nothing.",
+      "kicker": "What it pays",
+      "left": {
+        "label": "Speed fix gig",
+        "price": "$30+",
+        "note": "on Fiverr"
+      },
+      "right": {
+        "label": "Finding leads",
+        "price": "$0",
+        "note": "Google's own data"
+      }
+    },
+    {
+      "type": "tags",
+      "vo": "Run the same check on local business sites, then pitch the exact fixes the report lists.",
+      "title": "Pitch these fixes",
+      "tags": [
+        "Main-thread work",
+        "Render-blocking requests",
+        "Unused JavaScript",
+        "Cache lifetimes"
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Paste a sitemap, and it audits every page. A thousand pages cost about three dollars.",
+      "count": {
+        "from": 0,
+        "to": 1000,
+        "format": "int"
+      },
+      "line": "pages audited for about $3",
+      "chips": [
+        "Lighthouse scores",
+        "Core Web Vitals",
+        "Top fixes",
+        "HTML report"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search PageSpeed and Core Web Vitals Monitor on Apify. Link in the description.",
+      "title": "PageSpeed &\nWeb Vitals Monitor",
+      "sub": "on Apify Store"
+    }
+  ]
+}
