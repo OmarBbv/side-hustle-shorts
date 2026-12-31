@@ -1,0 +1,104 @@
+{
+ "hooks": [
+  {
+   "template": "If you have an iPhone, change this setting right now",
+   "why": "Talks straight to iPhone owners and sounds urgent. Top #phonetip posts with #privacysettings use this exact wording."
+  },
+  {
+   "template": "Turn on this iPhone feature and thank me later",
+   "why": "Promises a payoff you only get by watching to the end. It shows up often in #iphonehack and #techtok posts."
+  },
+  {
+   "template": "Apple quietly added a hidden setting that [makes your screen invisible / blocks X]...",
+   "why": "Mixes a secret Apple never announced with a privacy benefit. This is the wording used in the privacy-display videos that spread widely in late 2026."
+  },
+  {
+   "template": "Most people still think this is fake...",
+   "why": "Doubt makes people watch until they see proof on screen. It was used on top privacy-feature videos (Discover page updated Nov 2026)."
+  },
+  {
+   "template": "You didn't know your iPhone could do this",
+   "why": "A classic curiosity hook that is still used a lot on #applehack posts."
+  },
+  {
+   "template": "If you're on public Wi-Fi / share your phone / hate Safari ads, watch this",
+   "why": "Naming exactly who the video is for scores highest for retention in 2026 hook tests and helps small accounts."
+  },
+  {
+   "template": "Stop [watching ads before every video / losing your downloads on a flight] — do this instead",
+   "why": "Starts with a problem people feel and solves it in seconds. It suits ad blockers and offline video apps."
+  },
+  {
+   "template": "[N] iOS 26 settings every iPhone user must know",
+   "why": "A numbered list tied to the current iOS version brings in search traffic and makes people stay to finish the list."
+  }
+ ],
+ "formats": [
+  "Screen demo + text hook: start in the middle of the action (not on the home screen) → 8–15s showing the app doing its main job → result on screen → short call to action",
+  "Reaction-to-demo: 2–3s reaction clip with the hook written on screen → cut to a screen recording of the fix → before/after",
+  "Numbered hidden-settings list: '3 settings to change now' → one screen recording per tip with a big number on screen → save the best tip for last",
+  "Before/after comparison: the same page in Safari full of ads vs. in the private/ad-free browser, or streaming vs. offline playback in airplane mode, side by side or split"
+ ],
+ "length_sec": [
+  11,
+  25
+ ],
+ "first_second": "Show the payoff or the problem right away, with no intro, greeting or logo. Put a big text hook on screen that matches the voiceover, over a screen recording already in motion (for example, a pop-up ad appearing or the setting being toggled).",
+ "retention": [
+  "Change something every 2–4 seconds: a jump cut, zoom on the tap, or a sound effect.",
+  "Open a loop early ('the last one is the best') and don't pay it off until the final second.",
+  "Make sure the on-screen text and the voiceover say the same thing, so muted and sound-on viewers both follow along.",
+  "End on the finished result so it loops back into the start, and check the retention graph in analytics to cut the parts where people leave."
+ ],
+ "topics": [
+  "iOS 26/27 hidden privacy features, such as side-angle privacy screens and locking or hiding apps",
+  "iPhone settings to change for privacy and safety (tracking, Wi-Fi, Face ID locks on apps)",
+  "Blocking ads in Safari and in apps on iPhone (no tool can block TikTok's own ads on iOS, so don't claim it)",
+  "Watching videos offline for flights and commutes (only your own or properly licensed content)",
+  "Private browsing that goes further than Safari's Private mode",
+  "iOS 26 shortcuts and Apple Intelligence tricks"
+ ],
+ "hashtags": [
+  "iphone",
+  "iphonetips",
+  "iphonehacks",
+  "iphonetricks",
+  "ios26",
+  "techtok",
+  "apple",
+  "privacysettings"
+ ],
+ "avoid": [
+  "Fake or staged feature demos. Macworld called out fake iOS 26.4 'Privacy Display' videos, and this kind of thing costs you trust and risks enforcement.",
+  "Intros like 'Hey guys', a logo, or a slow home-screen start. Viewers leave in the first 3 seconds.",
+  "Reposted or unoriginal clips, or demos that download copyrighted videos from YouTube or Netflix, which risks takedowns and lost reach.",
+  "Videos that are vague and never actually show the app working, or that run long with filler instead of one idea per video."
+ ],
+ "evidence": [
+  {
+   "claim": "Top privacy-feature videos used the hooks 'Most people still think it's fake' and 'BEST iPhone feature of 2026' (Discover page updated 2026-11-02)",
+   "source": "https://www.tiktok.com/discover/how-to-make-your-phone-dark-from-the-side-for-privacy"
+  },
+  {
+   "claim": "Fake iOS 26.4 Privacy Display videos fooled many TikTok viewers (Macworld)",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  },
+  {
+   "claim": "Faceless app videos work best as screen recordings that start mid-action, trimmed to the best 8–15s (Nov 18, 2026)",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "11–18 seconds gives the best chance of going viral; 21–34s for more depth (Dec 2026)",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Identity-call hooks score highest for retention, especially for small accounts",
+   "source": "https://www.socialync.io/viral-hooks-library"
+  },
+  {
+   "claim": "Top iPhone-tip posts use #iphone #iphonetips #iphonehacks #ios26 #techtok, with hooks like 'If you have an iPhone change this setting'",
+   "source": "https://www.tiktok.com/tag/phonetip?lang=en"
+  }
+ ],
+ "notes": "Search hit its limit before I could find viral examples with exact view counts for private-browser, ad-blocker or offline-video apps specifically, and no named competitor accounts in those categories. The hooks and formats for those topics are adapted from the iPhone-tips and faceless app-video evidence above."
+}
