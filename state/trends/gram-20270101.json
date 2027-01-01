@@ -1,0 +1,104 @@
+{
+ "_note": "The search tool hit its usage limit after 4 queries, so the evidence is thinner than requested. The sources below are dated guides from late 2026 about faceless app marketing and video length. I could not check named competitor accounts or recent view counts. Treat the hashtags and topics as informed estimates, not verified data from the last 3 months. Check them in TikTok search before you use them.",
+ "hooks": [
+  {
+   "template": "Stop scrolling if you have an iPhone",
+   "why": "Calls out a huge audience in the first second and uses a 'pattern interrupt' (something that breaks the scroll)"
+  },
+  {
+   "template": "Your iPhone can do this and you had no idea",
+   "why": "Opens a curiosity gap that only the demo closes, so people watch to the payoff"
+  },
+  {
+   "template": "Delete [common app] and use this instead",
+   "why": "A bold swap creates tension and debate in the comments, which boosts comment rate"
+  },
+  {
+   "template": "I'm mad nobody told me this sooner",
+   "why": "An emotional reaction line, and the text can sit over a screen recording that starts instantly"
+  },
+  {
+   "template": "3 iPhone settings you need to turn off right now",
+   "why": "A numbered list promises a clear end, which raises completion. Urgency helps too"
+  },
+  {
+   "template": "How I watch videos on a plane with zero Wi-Fi",
+   "why": "A concrete situation people relate to, with the problem and outcome stated in one line"
+  },
+  {
+   "template": "POV: you finally found a browser with no ads",
+   "why": "A relatable POV written as text over a screen recording. It suits faceless accounts"
+  },
+  {
+   "template": "Apple hid this in Settings for a reason",
+   "why": "The 'secret/hidden' framing reliably drives saves and shares in iPhone-tips content"
+  }
+ ],
+ "formats": [
+  "Text hook + screen recording: a problem line on screen (0-1s), then a cut straight to the app solving it, one result, and a soft CTA",
+  "Numbered tip list: 'X hidden iPhone features', with one tip every 2-4s, the best tip last, and a loop back to the start",
+  "Hands-on-phone demo: phone held in hand or filmed over the shoulder with the screen visible, a fast before/after, and a text caption per step",
+  "Tip slideshow/carousel: slide 1 is the hook, slides 2-5 are steps with screenshots, and the last slide shows the app or setting name"
+ ],
+ "length_sec": [
+  11,
+  30
+ ],
+ "first_second": "The hook text is on screen and the phone screen is already moving (the result or the problem) in frame 1. No logo, no intro, no 'hey guys'. Viewers should see what they'll get before they can swipe.",
+ "retention": [
+  "Show the best payoff last in list videos, and tease it in the hook ('the last one is insane')",
+  "Cut every 1.5-3s by zooming or punching in on the tapped area, so the screen recording never sits still",
+  "Build a seamless loop: make the last frame lead back into the first line, so replays count toward watch time",
+  "Put step-by-step text on screen in sync with taps so it works muted, and hold back the app or setting name until near the end"
+ ],
+ "topics": [
+  "Watching saved videos offline for flights and commutes (frame it around your own content or content you're allowed to save)",
+  "Browsing without ads or pop-ups: ad-blocking browsers and Safari content blockers",
+  "Private browsing and privacy settings: stopping app tracking, hiding photos, locking apps",
+  "Hidden features in the latest iOS update and new settings to change right after updating",
+  "Battery, storage and speed fixes ('turn these off')",
+  "App swaps: 'stop using X, use this free alternative'"
+ ],
+ "hashtags": [
+  "iphonetips",
+  "iphonetricks",
+  "iphonehacks",
+  "iphone",
+  "ios",
+  "techtok",
+  "apple",
+  "appsyouneed"
+ ],
+ "avoid": [
+  "Showing downloads of copyrighted or third-party platform videos (for example, saving other creators' TikToks or YouTube videos). This risks removal and reduced reach. Show only your own or permitted files",
+  "Slow intros, logos or talking before the demo. Early swipes kill distribution",
+  "Hard-sell ad language and repeated 'link in bio' pushes in every video. Content that reads like an ad gets pushed less",
+  "Reposting watermarked clips from other platforms, or reusing the same clip across accounts. Originality signals drop"
+ ],
+ "evidence": [
+  {
+   "claim": "The top faceless app format is a text hook over a screen recording: the on-screen line states the problem and the app solves it in the same shot",
+   "source": "https://traffictail.com/how-to-market-your-app-on-tiktok/"
+  },
+  {
+   "claim": "Faceless app videos work best as a short opener that cuts straight into a clean screen recording of the app",
+   "source": "https://topped.ai/guides/faceless-tiktok-marketing-for-apps"
+  },
+  {
+   "claim": "After the hook, cut straight to a screen recording of the app doing what the hook promised",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "11-18s is cited as best for virality (completion and replays), 21-34s for storytelling, and up to 60s for educational content",
+   "source": "https://trivisionstudios.com/best-length-for-tiktok-video-in-2026/"
+  },
+  {
+   "claim": "Retention targets by length: above 60% for videos under 15s, 50% at 15-30s, 40% at 30-60s",
+   "source": "https://retensis.com/blog/tiktok-retention-rate-benchmarks-2026"
+  },
+  {
+   "claim": "Faceless slideshows and screen recordings with text and voiceover are common formats for promoting apps",
+   "source": "https://snappai.co/blog/promote-your-app-on-tiktok"
+  }
+ ]
+}
