@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "If you [specific identity, e.g. 'know basic Excel' / 'have 1 free hour a night'], this is for you",
+   "why": "A hook that calls out one specific type of viewer scored highest in a 2026 test of 30 hooks. The more specific the group, the better it filters for people who will keep watching."
+  },
+  {
+   "template": "[Show the finished result first]: 'This is the lead list I built for a local plumber in 20 minutes'",
+   "why": "Showing the result in the first 2 seconds was the top-performing hook type in OpusClip's study of 34,635 clips. The viewer sees the payoff right away."
+  },
+  {
+   "template": "Stop [common advice, e.g. 'cold emailing 500 businesses']. Do this instead",
+   "why": "Hooks that push back on common advice keep scoring high. They also stand out against the flood of generic side-hustle videos."
+  },
+  {
+   "template": "There's a free tool/setting nobody uses that [specific task, e.g. 'pulls every dentist in your city into a spreadsheet']",
+   "why": "It opens a curiosity gap and ties it to a real, concrete data task, so it doesn't feel like hype."
+  },
+  {
+   "template": "3 services small businesses actually pay for. The third one surprised me",
+   "why": "An open loop with a numbered list. Saying the third item is the surprise gives people a reason to stay to the end."
+  },
+  {
+   "template": "I tested [side hustle] for 30 days. Here's the honest breakdown",
+   "why": "Confession and test-style hooks score high. Honesty also works because viewers are tired of side-hustle claims they see as fake."
+  },
+  {
+   "template": "Why is nobody talking about [specific gap, e.g. 'how many local businesses still have no website']?",
+   "why": "A question that suggests the viewer is missing something. An on-screen number makes it believable."
+  },
+  {
+   "template": "Before you [buy a course / start freelancing], watch this",
+   "why": "A warning hook in the 'Before you X, watch this' style that appears in OpusClip's 2026 list. It promises to save the viewer a mistake instead of promising money."
+  }
+ ],
+ "formats": [
+  "Screen-recording walkthrough: result shown first (0-2s) → 3-5 fast steps with zoom-ins on the tool/spreadsheet → final result again → loops back to the opening.",
+  "Numbered list ('3 services local businesses pay for'): number in the hook → one item every 5-8s, each with a new visual → best item saved for last → prompt to comment which one to cover next.",
+  "Myth vs reality / honest test: popular claim on screen → 'I tested it' → dated numbers shown on screen (time spent, replies, costs) → plain verdict.",
+  "Before/after service demo: an ugly Google listing or website on screen → the fix (new site, cleaned lead list, automated reply) → side-by-side comparison → how the service gets pitched."
+ ],
+ "length_sec": [
+  25,
+  45
+ ],
+ "first_second": "The first frame has to be the hook itself. Show the result or the key number (a spreadsheet of leads, a before/after website, a big on-screen stat) with burned-in text that makes sense with the sound off. Start the voiceover right away with no intro, logo or 'hey guys'.",
+ "retention": [
+  "Change something every 2-3 seconds: a zoom, a new screen, a text pop or a cut. Staying on one static screen recording for the whole video kills retention.",
+  "Tell viewers what's coming early (e.g. 'the third one is the mistake everyone makes') and keep the best item for last.",
+  "Burn captions in from the first frame and cut every pause and repeated point. If the middle drags, shorten the whole video.",
+  "Make the last line lead back into the first frame so the video loops smoothly. Replays count toward watch time."
+ ],
+ "topics": [
+  "Building and selling lead lists for local businesses from public data (Google Maps and directory scraping shown step by step)",
+  "Selling simple websites or Google Business Profile fixes to local businesses that have none",
+  "AI automation services for small businesses (missed-call text-back, review replies, appointment reminders)",
+  "Reality checks on faceless channels: honest breakdowns of what faceless side hustles actually involve, and myth-busting",
+  "Freelancing with data skills (Excel/Sheets cleanup, dashboards, data entry) and how to find first clients",
+  "Low-cost tool stacks: '$0 tools to start a [service] this week', with real costs shown on screen"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "passiveincome",
+  "moneytok",
+  "facelessincome",
+  "extraincome",
+  "howtomakemoney"
+ ],
+ "avoid": [
+  "Income promises and screenshots of fake-looking earnings. They lower trust in a niche viewers already see as full of hype, and they attract policy problems.",
+  "Reuploaded, clipped or lightly edited content from other creators. Since October 1, 2026, YouTube ranks original Shorts higher and gives reuploads less reach.",
+  "Slow openings (intros, logos, 'in this video I'll…') and very short clips under about 15s, which struggle to build enough watch time.",
+  "Deleting and reposting videos that flopped. YouTube may read this as spam. Rework the hook and post a new version instead."
+ ],
+ "evidence": [
+  {
+   "claim": "OpusClip analyzed 34,635 clips. The highest-performing hook type was the Product/Outcome Showcase (result shown in the first 2s), and the Expert Explainer storyline was the most common structure (2,626 clips).",
+   "source": "https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026"
+  },
+  {
+   "claim": "Shorts retention advice: cut pauses and repeated points, show something new before the last shot gets old, tell people what's coming, and add captions for sound-off viewing. The best performers usually had a 70-90% 'stayed to watch' rate.",
+   "source": "https://www.shortimize.com/blog/youtube-shorts-retention-rate"
+  },
+  {
+   "claim": "YouTube's Shorts lead has said there is no ideal length, posting time or daily quota. Since Oct 1, 2026, original Shorts rank higher and reuploads get less reach, and deleting and reposting can be read as spam.",
+   "source": "https://outlierkit.com/resources/youtube-shorts-algorithm/"
+  },
+  {
+   "claim": "Metricool's 2026 YouTube study found Shorts views up 127% year over year, with more than 6 in 10 organic views coming from the Shorts feed.",
+   "source": "https://metricool.com/faceless-youtube-channel/"
+  },
+  {
+   "claim": "TikTok's side-hustle discover page (updated 2026-10-19) shows #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas in use. The #facelessincome tag has about 17.8K posts.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "Under 60% 'stayed to watch' is a warning sign. If many viewers stay but the average percentage viewed is low, the middle is sagging: cut the slowest section or promise a payoff up front.",
+   "source": "https://www.vidpal.ai/blog/good-retention-rate-for-youtube-shorts-benchmarks-2026"
+  }
+ ]
+}
