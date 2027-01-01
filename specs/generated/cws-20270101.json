@@ -1,0 +1,108 @@
+{
+  "id": "cws-20270101",
+  "actor": "Chrome Web Store Developer Leads Scraper",
+  "actorUrl": "apify.com/omarbbv/chrome-web-store-developer-leads-scraper",
+  "ctaUrl": "Link in description",
+  "icon": "chrome-web-store.png",
+  "accent": "#EAB308",
+  "title": "Loom has 2.65 stars on Chrome. 30 screenshot extensions, public dev emails #shorts",
+  "description": "Side hustle idea: screenshot extensions with low ratings have unhappy users and problems to fix. Offer their developers bug fixes, UI work, support replies, translations or a better store listing. My Apify actor finds extensions by keyword and returns users, rating and the developer's public email and website.\n\nTry it: https://apify.com/omarbbv/chrome-web-store-developer-leads-scraper\n\nData: real run of the actor, Jan 1, 2027 (public Chrome Web Store listings, keyword: screenshot). Please follow anti-spam laws when you contact anyone.\nNo income guarantee: results depend on your offer and outreach. Voiceover is AI-generated (text-to-speech).",
+  "tags": [
+    "side hustle",
+    "make money online",
+    "freelancing",
+    "chrome extension",
+    "screenshot extension",
+    "lead generation",
+    "apify"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "vo": "Loom sits at two point six five stars on the Chrome Web Store. I pulled thirty screenshot extensions, each with a public developer email.",
+      "kicker": "Loom: 2.65★ on Chrome",
+      "count": {
+        "from": 0,
+        "to": 30,
+        "format": "int"
+      },
+      "line": "screenshot extensions with public developer emails"
+    },
+    {
+      "type": "cards",
+      "vo": "Gyazo has three point two eight, Video Screenshot three point four three. Low ratings mean unhappy users and real problems to fix.",
+      "cards": [
+        {
+          "name": "Loom",
+          "amount": "2.65★",
+          "meta": "Chrome extension · 10,240 ratings",
+          "extra": "support email listed"
+        },
+        {
+          "name": "Gyazo",
+          "amount": "3.28★",
+          "meta": "Chrome extension · 248 ratings",
+          "extra": "contact email listed"
+        },
+        {
+          "name": "Video Screenshot",
+          "amount": "3.43★",
+          "meta": "Chrome extension · 796 ratings",
+          "extra": "support email listed"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "vo": "Every one has at least ten thousand users, plus a public developer email you can contact.",
+      "count": {
+        "from": 0,
+        "to": 10000,
+        "format": "int"
+      },
+      "line": "users minimum per extension in this run",
+      "chips": [
+        "10K+ users",
+        "Public email",
+        "Rating",
+        "Keyword: screenshot"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Pitch what those users complain about: bug fixes, a cleaner UI, support replies, translations, or a better store listing.",
+      "title": "What to pitch",
+      "tags": [
+        "Bug fixes",
+        "UI redesign",
+        "Support replies",
+        "Translations",
+        "Store listing"
+      ]
+    },
+    {
+      "type": "tags",
+      "vo": "Start with one extension. Read its low reviews, offer one small paid fix, and follow anti-spam laws when you email.",
+      "title": "Start small",
+      "tags": [
+        "One extension",
+        "Read low reviews",
+        "One small fix",
+        "Follow anti-spam laws"
+      ]
+    },
+    {
+      "type": "cta",
+      "vo": "Search Chrome Web Store Developer Leads on Apify. Link in the description.",
+      "title": "Chrome Web Store\nDeveloper Leads",
+      "sub": "on Apify Store"
+    }
+  ],
+  "hashtags": [
+    "sidehustle",
+    "makemoneyonline",
+    "freelancing",
+    "chromeextension",
+    "webdev"
+  ]
+}
