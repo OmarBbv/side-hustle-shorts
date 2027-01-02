@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "template": "Apple quietly added a hidden setting that [benefit]… almost nobody knows yet",
+   "why": "Secrecy plus recency. Versions of this line are all over the iOS 26 'privacy screen' videos that TikTok's discover pages were still surfacing in Oct–Nov 2026"
+  },
+  {
+   "template": "Block pop-up ads permanently on your iPhone in [iOS version]",
+   "why": "Names one specific pain and the current OS version. Used in captions by ad-block accounts like @appletipsdaily and @leeprotech"
+  },
+  {
+   "template": "I found a simple trick that blocks MOST ads using a hidden iPhone setting",
+   "why": "First-person discovery plus an honest 'most' makes it believable, and it opens a curiosity gap. Used by @jashifydxb"
+  },
+  {
+   "template": "Stop scrolling if you still [watch ads / lose videos when you're offline]",
+   "why": "Calls out the viewer's own habit in the first second. Guides say to hook on the viewer's pain, not on the app's name"
+  },
+  {
+   "template": "[N] hidden iPhone features you didn't know about",
+   "why": "A numbered list promises a payoff and makes people stay for the count. The classic @thebeekid format has 504K likes"
+  },
+  {
+   "template": "Your iPhone can do this and you've never turned it on",
+   "why": "Puts the viewer's own phone on trial, so they feel they're missing out and tend to save and try it"
+  },
+  {
+   "template": "Turn this on before your next flight / road trip (no Wi-Fi needed)",
+   "why": "Ties offline video saving to a situation people know. The urgency pushes saves"
+  },
+  {
+   "template": "The person next to you can see everything on your screen… fix it in 5 seconds",
+   "why": "Privacy anxiety plus a fast fix. It's the same emotional trigger behind the viral privacy-display videos, pointed at a private browser or real settings instead"
+  }
+ ],
+ "formats": [
+  "Screen demo + text hook: start in the middle of the action (not on the home screen), show the wow moment by second 2, trim to the best 8–15s, add a short voiceover",
+  "Reaction hook into demo: a 2–3s surprised or relieved clip with the hook as on-screen text, then a hard cut to the screen recording delivering what was promised",
+  "Numbered slideshow/listicle: 5–7 slides (hook slide, one tip or app per slide, last slide as a recap or 'save this'), upbeat trending sound",
+  "Before/after split: the old way (ad-filled Safari, video buffering with no signal) vs. the app's way side by side, with the outcome shown in under 20s"
+ ],
+ "length_sec": [
+  12,
+  35
+ ],
+ "first_second": "Show the problem or the result on screen (for example, a page full of ads vanishing, or a video playing in airplane mode), with a large text hook naming the viewer's pain. No logo, no intro, no home screen.",
+ "retention": [
+  "Number the tips ('3 of 5') and save the strongest one for last so people stay for the payoff",
+  "Deliver what the hook promises within a couple of seconds after the 3-second mark. Strong hooks keep 80–90% of viewers past 3s, and around 65–70% is the minimum",
+  "Cut roughly every 1–2s with zooms or highlights on the exact toggle or tap, and never show dead navigation time",
+  "Build a loop: end on the same screen as the opening frame, or tease the next part, so people rewatch and finish"
+ ],
+ "topics": [
+  "Hidden iOS 26 privacy settings (real ones only) and side-angle screen privacy, pitched toward private browsing",
+  "Blocking pop-up and in-app ads via Safari content blockers or DNS (AdGuard-style)",
+  "Saving videos to watch offline on flights, commutes and road trips",
+  "Private browsing that locks with Face ID, so nobody opens your tabs when they borrow your phone",
+  "Numbered 'iPhone features you didn't know' roundups for iPhone 17 / iOS 26",
+  "Before/after: normal Safari vs. ad-free private browser, speed and clutter compared"
+ ],
+ "hashtags": [
+  "iphone",
+  "iphonetips",
+  "iphonehacks",
+  "ios26",
+  "techtok",
+  "iphonetricks",
+  "adblocker",
+  "privacy"
+ ],
+ "avoid": [
+  "Faking features or using misleading demos (e.g., the fake iOS 26.4 Privacy Display videos Macworld called out). It hurts trust, drives 'fake' comments and risks moderation",
+  "Opening on the app logo, app name or home screen instead of the problem. The hook has to be about the viewer's pain",
+  "Slow setup and dead air in the first 3 seconds. Losing more than 35% of viewers by 3s tanks distribution",
+  "Hard-sell ad language or content that suggests getting around copyright, paywalls or platform rules (for example 'download any movie'). Keep the framing on saving videos you're allowed to save"
+ ],
+ "evidence": [
+  {
+   "claim": "Faceless app demos work best when they start mid-action and are trimmed to the best 8–15s (Updated Nov 18, 2026)",
+   "source": "https://www.trystratos.ai/blog/faceless-tiktoks-that-show-your-app"
+  },
+  {
+   "claim": "For apps, rotate problem-first UGC, screen demos and slideshows, and hook on the viewer's pain, not the app name (Dec 2026)",
+   "source": "https://viralgrow.ai/blog/tiktok-marketing-strategy"
+  },
+  {
+   "claim": "iOS 26 hidden privacy-screen videos kept trending on TikTok (discover page updated 2026-11-02), tagged #iphone #ios26 #apple #privacy",
+   "source": "https://www.tiktok.com/discover/how-to-make-your-phone-dark-from-the-side-for-privacy"
+  },
+  {
+   "claim": "iPhone ad-block videos (@appletipsdaily, @peacetech_ with 6,218 likes, @jashifydxb) use 'block pop-up ads permanently in iOS 26' hooks and #adblocker #ios26 tags",
+   "source": "https://www.tiktok.com/discover/how-to-enable-ad-blocker-on-iphone"
+  },
+  {
+   "claim": "Top iPhone-tip videos consistently stack #iphone #iphonetips #iphonehacks, plus #ios26 and #techtok",
+   "source": "https://www.tiktok.com/discover/iphone-tips-and-tricks?lang=en"
+  },
+  {
+   "claim": "Fake iOS 26.4 Privacy Display videos went viral and drew backlash, a warning against misleading demos (Mar 2026, older than 3 months)",
+   "source": "https://www.macworld.com/article/3077080/fake-iphone-privacy-display-videos-are-fooling-everyone-on-tiktok.html"
+  }
+ ]
+}
