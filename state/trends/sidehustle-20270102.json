@@ -1,0 +1,103 @@
+{
+ "hooks": [
+  {
+   "hook": "If you can use Google Sheets, watch this.",
+   "why": "It names the viewer by a skill they already have. Identity-call hooks scored highest for retention in 2026 hook tests, and narrow targeting helps small accounts most."
+  },
+  {
+   "hook": "I searched Google Maps for [plumbers in X]. 7 of 10 had no website.",
+   "why": "It opens with a real number on screen and a concrete task. Faceless voiceover works well with a live screen recording."
+  },
+  {
+   "hook": "This is exactly what I'd send a [dentist] to get my first client.",
+   "why": "It promises a template people can copy, which gets saves. Creators are using the same 'how I'd pitch' wording in other hustle niches right now."
+  },
+  {
+   "hook": "Stop scrolling if you've sent 50 cold DMs and got zero replies.",
+   "why": "It names a pain the viewer has felt and calls out the exact person it's for in the first second."
+  },
+  {
+   "hook": "3 boring services small businesses pay for (the last one surprised me).",
+   "why": "A numbered list opens a loop. Holding the best item for last keeps people watching to the end and gets rewatches."
+  },
+  {
+   "hook": "Everyone says start an agency. Here's what they don't show you.",
+   "why": "A contrarian take builds trust. Viewers are tired of side hustle hype, so honest and skeptical angles are getting engagement."
+  },
+  {
+   "hook": "Day 1 of trying to land a client using only free tools.",
+   "why": "It starts a series, so people come back for the next part. The 'free tools' limit makes it feel doable."
+  },
+  {
+   "hook": "Why do so many local businesses ignore this? [screen of unanswered Google reviews]",
+   "why": "Showing the problem on screen right away, with a question, gets people curious and commenting."
+  }
+ ],
+ "formats": [
+  "Screen-recorded walkthrough: hook line over the result → 3–5 fast steps on a real screen (Maps, Sheets, scraper, email) with numbers overlaid → final result → CTA to comment a keyword",
+  "Numbered list ranking: 'X services ranked by difficulty/startup cost' → one on-screen card per item with the key number → best item last → question to spark comments",
+  "Myth vs. reality / honest teardown: popular hustle claim on screen → 'what actually happens' with steps and real constraints → balanced verdict",
+  "Episodic challenge series: 'Day N of getting a client with $0' → yesterday's result in 1 line → today's action on screen → cliffhanger for the next episode"
+ ],
+ "length_sec": [
+  20,
+  40
+ ],
+ "first_second": "Burned-in text and voiceover say the same specific claim or question at the same moment (e.g., '7 of 10 had no website'). The screen should already be moving on the proof (Maps, spreadsheet, inbox), with no intro, logo or 'hey guys'.",
+ "retention": [
+  "Tease the payoff early ('the 3rd one is the one I'd actually do') and hold it for the last 5 seconds",
+  "Change something on screen every 1.5–2 seconds (zoom, highlight, new number, cursor jump) and keep captions big and centered",
+  "End so it loops back into the opening line, which gets rewatches. Rewatch rate and completion are reported as key ranking signals.",
+  "Give a copyable asset that rewards watching to the end (the exact DM or email script on screen for 2 seconds). This drives saves and shares."
+ ],
+ "topics": [
+  "Finding local businesses with no website or bad reviews on Google Maps and offering a simple fix",
+  "Selling basic AI automation (auto-replies, booking, review requests) to small businesses, with the build shown step by step",
+  "Lead-list building and data cleaning as a freelance service (scraping, enrichment, spreadsheets)",
+  "Cold outreach teardowns: real DM or email scripts, reply rates, and what to change",
+  "Honest debunks of viral side hustles (what actually works, time required, real hurdles)",
+  "Pricing and packaging a first simple service (how to quote, what to include), shown with on-screen numbers and no earnings claims"
+ ],
+ "hashtags": [
+  "sidehustle",
+  "makemoneyonline",
+  "sidehustleideas",
+  "passiveincome",
+  "moneytok",
+  "freelancing",
+  "smallbusiness",
+  "financetips"
+ ],
+ "avoid": [
+  "Reused or templated content (reposted clips, read-aloud articles, generic AI slideshows). YouTube excludes non-original Shorts views from the Creator Pool, and the policy applies to the whole channel.",
+  "Income screenshots, 'make $X/week' promises and get-rich framing. They lower trust, trigger skepticism in comments and risk financial-claim moderation.",
+  "Slow intros, logo stingers or vague openers ('here's a side hustle for you') instead of a specific claim in the first second",
+  "Hashtag stuffing and off-niche trending tags. Use 3–5 relevant tags and put searchable keywords in the caption and on-screen text instead."
+ ],
+ "evidence": [
+  {
+   "claim": "Identity-call hooks ('If you're a ___ who...') scored highest in retention testing and work especially well for small accounts (Oct 2026).",
+   "source": "https://www.socialync.io/viral-hooks-library"
+  },
+  {
+   "claim": "Many viral YouTube Shorts in 2026 are 25–35 seconds long. A Dec 2026 OpusClip analysis puts the best retention at 15–30 seconds.",
+   "source": "https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention"
+  },
+  {
+   "claim": "TikTok's 2026 ranking is described as based on watch time, completion rate, shares and saves, and new posts are shown to followers first before wider distribution.",
+   "source": "https://highstyle.ai/insights/tiktok-algorithm-2026"
+  },
+  {
+   "claim": "YouTube does not count views of non-original Shorts (unedited clips, reuploads, compilations) as eligible for the Creator Pool. Faceless is fine; unoriginal is not (Oct 2026).",
+   "source": "https://autoshort.org/en/blog/how-to-make-money-with-faceless-youtube-shorts-2026"
+  },
+  {
+   "claim": "TikTok's side hustle hashtag discover page (updated 2026-10-19) shows top posts using #SideHustle #MakeMoneyOnline #PassiveIncome #SideHustleIdeas.",
+   "source": "https://www.tiktok.com/discover/trending-hashtags-for-side-hustles"
+  },
+  {
+   "claim": "TubeMind's State of YouTube 2026 report found 43% of indexed channels were faceless, and 520 faceless channels under a year old already had a video at 5x their usual views.",
+   "source": "https://tubemind.io/blog/faceless-youtube-channels"
+  }
+ ]
+}
